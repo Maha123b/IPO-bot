@@ -1,0 +1,4327 @@
+[
+  {
+    "statement": "Which base-unit combination represents one joule?",
+    "subject": "experimental_physics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$\\mathrm{kg\\,m/s^2}$",
+      "B": "$\\mathrm{kg\\,m/s}$",
+      "C": "$\\mathrm{kg\\,m^2/s^3}$",
+      "D": "$\\mathrm{kg\\,m^2/s^2}$"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Work along a displacement is force times distance. Multiplying the newton by another meter gives $\\mathrm{kg\\,m^2/s^2}$.",
+    "hints": [
+      "Start with work done by a constant force.",
+      "A newton is one kilogram times one meter per second squared."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "1"
+      }
+    ]
+  },
+  {
+    "statement": "A cart moves horizontally to the right. A constant nonzero force does no work on it. Which way could that force point?",
+    "subject": "mechanics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Right",
+      "B": "Left",
+      "C": "Vertically up",
+      "D": "Diagonally up and right"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The force must be perpendicular to the displacement for its dot product to vanish. A vertical force meets that condition.",
+    "hints": [
+      "Consider the component along the path.",
+      "Use $W=Fd\\cos\\theta$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "2"
+      }
+    ]
+  },
+  {
+    "statement": "A brick at 3 m/s and a pebble at 5 m/s have equal kinetic energies. Find brick mass divided by pebble mass.",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "25/9",
+      "B": "9/25",
+      "C": "5/3",
+      "D": "3/5"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "With masses $M$ and $m$, equality gives $9M=25m$. Dividing by $9m$ gives $25/9$.",
+    "hints": [
+      "The slower object must be heavier.",
+      "Equate the two values of $mv^2/2$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "3"
+      }
+    ]
+  },
+  {
+    "statement": "A large open water tank develops a circular leak of radius 1 mm, 15 m beneath the surface. Neglect viscosity and contraction. For $g=9.8$ m/s$^2$, estimate the initial flow in cubic centimeters per second.",
+    "subject": "fluids",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "17",
+      "B": "13.5",
+      "C": "54",
+      "D": "216"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The speed is $\\sqrt{294}=17.15$ m/s. The area is $\\pi\\times10^{-6}$ m$^2$, so the flux is $5.39\\times10^{-5}$ m$^3$/s, about 54 cubic centimeters per second.",
+    "hints": [
+      "Find the ideal exit speed from the water depth.",
+      "Multiply $\\sqrt{2gh}$ by the area of the opening."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "5"
+      }
+    ]
+  },
+  {
+    "statement": "Who shared the 1956 physics Nobel for transistor research and the 1972 prize for superconductivity?",
+    "subject": "modern_physics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "John Bardeen",
+      "B": "Richard Feynman",
+      "C": "William Shockley",
+      "D": "Leon Cooper"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "Bardeen shared the transistor prize with Brattain and Shockley. He later shared the superconductivity prize with Cooper and Schrieffer.",
+    "hints": [
+      "One laureate contributed to both fields.",
+      "His surname supplies the first letter in BCS theory."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "6"
+      }
+    ]
+  },
+  {
+    "statement": "Crane A lifts 8000 N through 40 m in 20 minutes. Crane B lifts 6400 N through 50 m in 16 minutes. Which comparison of average output power is correct?",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "B delivers 25 percent more",
+      "B": "A delivers 25 percent more",
+      "C": "They are equal",
+      "D": "B delivers twice as much"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "Both lift through 320000 J of work. Thus $P_B/P_A=20/16=1.25$, giving B a 25 percent advantage.",
+    "hints": [
+      "Compare their work first.",
+      "For equal work, power varies inversely with time."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "7"
+      }
+    ]
+  },
+  {
+    "statement": "A spinning skater draws in her arms with negligible external torque. Which statement explains the resulting change in rotational energy?",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "External torque supplies energy",
+      "B": "Her angular momentum increases",
+      "C": "Her rotational energy stays fixed",
+      "D": "She does positive work on pulling inward"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "At fixed angular momentum, reducing inertia raises kinetic energy. The extra energy comes from muscular work during the inward pull.",
+    "hints": [
+      "Identify the conserved angular quantity.",
+      "Write kinetic energy as $L^2/(2I)$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "8"
+      }
+    ]
+  },
+  {
+    "statement": "A 12 kg stone slides on level ground with 24 J of initial kinetic energy. Constant friction of 0.50 N is the only horizontal force. How far does it slide in meters?",
+    "subject": "mechanics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "48",
+      "B": "12",
+      "C": "24",
+      "D": "96"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "Friction removes 0.50 J each meter. The stopping distance is $24/0.50=48$ m.",
+    "hints": [
+      "Track the energy dissipated per meter.",
+      "Set the friction work magnitude equal to 24 J."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "9"
+      }
+    ]
+  },
+  {
+    "statement": "A half-liter blood sample has density 1060 kg/m$^3$. What is its mass in grams?",
+    "subject": "experimental_physics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "530",
+      "B": "53",
+      "C": "1060",
+      "D": "2120"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "Half a liter is $0.0005$ m$^3$. Multiplication by 1060 gives 0.530 kg or 530 g.",
+    "hints": [
+      "Convert the volume to cubic meters.",
+      "Use $m=\\rho V$ before converting to grams."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "10"
+      }
+    ]
+  },
+  {
+    "statement": "An object starts from rest with a constant nonzero acceleration. Which quantity is directly proportional to elapsed time?",
+    "subject": "mechanics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Distance traveled",
+      "B": "Speed",
+      "C": "Kinetic energy",
+      "D": "Acceleration magnitude"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "Velocity is $\\mathbf{a}t$, so speed grows as $at$. Distance and kinetic energy both grow as $t^2$.",
+    "hints": [
+      "Identify the slope of the velocity graph.",
+      "Integrate a constant acceleration once."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "11"
+      }
+    ]
+  },
+  {
+    "statement": "A damp fingertip sliding around a wineglass rim produces a strong sustained note. What accounts for the glass responding most strongly at a natural frequency?",
+    "subject": "waves_optics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Refraction",
+      "B": "Doppler shift",
+      "C": "Resonance",
+      "D": "Polarization"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Friction drives vibrations of the glass. Energy builds preferentially in a natural mode, the characteristic response of resonance.",
+    "hints": [
+      "The glass supports normal modes.",
+      "Repeated impulses feed a mode when their timing matches its vibration."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "12"
+      }
+    ]
+  },
+  {
+    "statement": "An object is 20 cm in front of a thin positive lens of focal length 30 cm. How far apart are the object and its image in centimeters?",
+    "subject": "waves_optics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "60",
+      "B": "80",
+      "C": "40",
+      "D": "12"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The image distance is $1/(1/30-1/20)=-60$ cm. The virtual image is on the object side, so the separation is $60-20=40$ cm.",
+    "hints": [
+      "The object lies inside the focal length.",
+      "Use $1/v=1/f-1/u$ with positive real-object distance."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "13"
+      }
+    ]
+  },
+  {
+    "statement": "A dog produces 65 dB at a listener 5 m away. A second equally loud dog barks independently beside it. What combined level in dB does the listener hear?",
+    "subject": "waves_optics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "130",
+      "B": "65",
+      "C": "68",
+      "D": "71"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Doubling intensity increases the level by $10\\log_{10}2\\approx3.01$ dB. The total is about 68 dB.",
+    "hints": [
+      "Independent sources add in intensity.",
+      "Find the level change using $10\\log_{10}(I_2/I_1)$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "14"
+      }
+    ]
+  },
+  {
+    "statement": "In a Millikan experiment, a charged oil droplet is held still between horizontal plates. Neglect buoyancy. What balances its weight?",
+    "subject": "electromagnetism",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Viscous drag",
+      "B": "Magnetic force on a stationary charge",
+      "C": "Surface tension from the plates",
+      "D": "Electric force on its charge"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The voltage sets up a field. Its force $q\\mathbf{E}$ points upward for the selected charge and field direction, with magnitude $mg$ at balance.",
+    "hints": [
+      "At zero velocity there is no drag.",
+      "Consider what changes when the plate voltage changes."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "15"
+      }
+    ]
+  },
+  {
+    "statement": "A uniform 10 cm by 6 cm by 2 cm block rests flat on any one face. Find its largest possible average contact pressure divided by its smallest.",
+    "subject": "fluids",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "3",
+      "B": "30",
+      "C": "5",
+      "D": "1.67"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Pressure is weight divided by area. The ratio is $60/12=5$ because the smallest face gives the largest pressure.",
+    "hints": [
+      "The block's weight is fixed.",
+      "Compare the areas of the smallest and largest faces."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "16"
+      }
+    ]
+  },
+  {
+    "statement": "At a common absolute temperature, how does the rms molecular speed of an ideal gas depend on molecular mass $m$?",
+    "subject": "thermodynamics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$m^{-1/2}$",
+      "B": "$m^{-1}$",
+      "C": "$m^{1/2}$",
+      "D": "Independent of mass"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "Equal temperatures imply equal mean translational energies. Taking the square root gives $v_{\\rm rms}=\\sqrt{3k_BT/m}$, hence inverse square-root scaling.",
+    "hints": [
+      "Compare mean translational kinetic energies.",
+      "Use $m v_{\\rm rms}^2=3k_BT$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "17"
+      }
+    ]
+  },
+  {
+    "statement": "One ball rolls uphill as an identical ball starts rolling downhill from rest on the same straight incline. Both roll without slipping. With uphill positive, how do their velocity versus time graphs compare before either leaves the incline?",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Parallel lines with negative slope",
+      "B": "Lines with opposite slopes",
+      "C": "Parallel lines with positive slope",
+      "D": "One horizontal and one sloping line"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The balls have the same downhill acceleration, independent of velocity. Both velocities decrease linearly at the same rate from different starting values.",
+    "hints": [
+      "Gravity acts down the incline in both cases.",
+      "Initial velocities determine intercepts, not slopes."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "19"
+      }
+    ]
+  },
+  {
+    "statement": "Two equally charged balloons are held vertically 30 cm apart. The scale under the lower balloon registers an extra 0.32 g. Treat them as point charges with $k=9\\times10^9$ in SI units and $g=10$ m/s$^2$. Estimate each charge magnitude in nC.",
+    "subject": "electromagnetism",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "20",
+      "B": "2",
+      "C": "2000",
+      "D": "200"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The force is $0.00032(10)=0.0032$ N. Thus $q=\\sqrt{0.0032(0.30)^2/(9\\times10^9)}\\approx1.8\\times10^{-7}$ C, closest to 200 nC.",
+    "hints": [
+      "Convert the apparent mass increase into force.",
+      "Equate $kq^2/r^2$ to that extra force."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "21"
+      }
+    ]
+  },
+  {
+    "statement": "A jet levels out at 250 m/s at the bottom of a vertical arc. The seat may exert at most seven times the pilot's weight. With $g=10$ m/s$^2$, find the smallest safe radius in meters.",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "893",
+      "B": "6250",
+      "C": "1042",
+      "D": "781"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The net upward force may reach $6mg$. Consequently $r_{\\min}=250^2/(6\\times10)\\approx1042$ m.",
+    "hints": [
+      "Distinguish the seat force from the net radial force.",
+      "At the bottom, $N-mg=mv^2/r$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "22"
+      }
+    ]
+  },
+  {
+    "statement": "Model Mars as a sphere of radius 3395 km and mass $6.40\\times10^{23}$ kg. Estimate its average density in kg/m$^3$.",
+    "subject": "gravitation",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "1300",
+      "B": "5200",
+      "C": "3900",
+      "D": "15600"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Dividing $6.40\\times10^{23}$ kg by $(4\\pi/3)(3.395\\times10^6)^3$ m$^3$ gives about 3900 kg/m$^3$.",
+    "hints": [
+      "Convert kilometers to meters before cubing.",
+      "Use the volume of a sphere."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "23"
+      }
+    ]
+  },
+  {
+    "statement": "You may use any subset of three 6 ohm resistors in a series or parallel network. Which equivalent resistance in ohms is impossible?",
+    "subject": "electromagnetism",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "9",
+      "B": "4",
+      "C": "2",
+      "D": "15"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "One or two resistors give 6, 12 or 3 ohms. Three give 18, 2, 9 or $12(6)/(12+6)=4$ ohms. None gives 15.",
+    "hints": [
+      "List networks with all three first.",
+      "One in series with a parallel pair gives 9 ohms."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "27"
+      }
+    ]
+  },
+  {
+    "statement": "To the nearest power of ten, how many times greater is the energy per kilogram of fissile fuel than that of coal? Take about $8\\times10^{13}$ and $3\\times10^7$ J/kg respectively.",
+    "subject": "modern_physics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$10^3$",
+      "B": "$10^9$",
+      "C": "$10^6$",
+      "D": "$10^{12}$"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The ratio is $(8/3)10^6$. On a logarithmic scale this lies closer to $10^6$ than to $10^7$.",
+    "hints": [
+      "Use the same fuel mass for both.",
+      "Subtract powers of ten when dividing."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "28"
+      }
+    ]
+  },
+  {
+    "statement": "In a spinning vertical drum a rider stays at constant height. An accelerometer reads a steady proper acceleration of 27.7 m/s$^2$. For $g=9.8$ m/s$^2$, find the horizontal centripetal acceleration in m/s$^2$.",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "18",
+      "B": "28",
+      "C": "37",
+      "D": "26"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The vertical component supports the rider and equals $g$. The horizontal component is $\\sqrt{27.7^2-9.8^2}=25.9$ m/s$^2$.",
+    "hints": [
+      "The sensor measures contact force per unit mass.",
+      "Its upward and horizontal components are perpendicular."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "29"
+      }
+    ]
+  },
+  {
+    "statement": "A stone is dropped from a bridge. The splash is heard 2.50 s later. For sound speed 340 m/s and $g=10$ m/s$^2$, estimate the height in meters, ignoring drag.",
+    "subject": "waves_optics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "31.3",
+      "B": "25",
+      "C": "29",
+      "D": "42"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The positive root is about 2.414 s. The stone drops $5(2.414)^2\\approx29.1$ m.",
+    "hints": [
+      "The delay includes the sound's return journey.",
+      "For fall time $t$, set $t+5t^2/340=2.50$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "30"
+      }
+    ]
+  },
+  {
+    "statement": "A child starts from rest on a 3 m slide and reaches the base at 2.52 m/s. Using the base as zero potential and $g=10$ m/s$^2$, what percentage of initial mechanical energy remains?",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "21.2",
+      "B": "10.6",
+      "C": "89.4",
+      "D": "42.0"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The fraction is $2.52^2/(2\\times10\\times3)=0.10584$. That is approximately 10.6 percent.",
+    "hints": [
+      "Compare final kinetic to initial potential energy.",
+      "Mass cancels in $v^2/(2gh)$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "32"
+      }
+    ]
+  },
+  {
+    "statement": "A projectile must travel 25 m horizontally between platforms at the same elevation. Ignoring air resistance and using $g=10$ m/s$^2$, find the lowest possible launch speed in m/s.",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "11.2",
+      "B": "22.4",
+      "C": "15.8",
+      "D": "25.0"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The sine reaches one for a 45 degree launch. The required speed is therefore at least $\\sqrt{25(10)}=15.8$ m/s.",
+    "hints": [
+      "Choose the launch angle giving maximum range at fixed speed.",
+      "The range is $v^2\\sin(2\\theta)/g$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "34"
+      }
+    ]
+  },
+  {
+    "statement": "A motorcycle has total mass 150 kg, including two uniform disk wheels of 10 kg each. As it rolls without slip, what is the ratio of wheel rotational energy to translational energy of the whole motorcycle?",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "0.033",
+      "B": "0.067",
+      "C": "0.133",
+      "D": "0.267"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "Each wheel contributes $10v^2/4$ J in SI units. The ratio for the pair is $5v^2/(75v^2)=1/15$.",
+    "hints": [
+      "Use $I=mR^2/2$ for each wheel.",
+      "Replace angular speed by $v/R$ and count both wheels."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "35"
+      }
+    ]
+  },
+  {
+    "statement": "A horizontal launcher uses a Hookean spring to fire a ball at 4 m/s. With the same ball and negligible losses, what speed in m/s follows from twice the compression?",
+    "subject": "shm",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "4",
+      "B": "16",
+      "C": "5.66",
+      "D": "8"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Equating the energies gives $v=x\\sqrt{k/m}$. Doubling compression thus doubles speed to 8 m/s.",
+    "hints": [
+      "Spring energy grows with compression squared.",
+      "Compare $kx^2/2$ with $mv^2/2$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "36"
+      }
+    ]
+  },
+  {
+    "statement": "Three identical resistors each have a power rating $P$. Two in series form one branch, with the third alone in parallel. What maximum total power can the network dissipate safely?",
+    "subject": "electromagnetism",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$3P$",
+      "B": "$3P/2$",
+      "C": "$2P$",
+      "D": "$5P/4$"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "Power scales as voltage squared for equal resistances. At the limit the lone resistor dissipates $P$ and each other one $P/4$, totaling $3P/2$.",
+    "hints": [
+      "Which resistor has the full applied voltage?",
+      "Each member of the series pair gets half the full voltage."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "37"
+      }
+    ]
+  },
+  {
+    "statement": "A person of mass $m$ jumps horizontally off a boat of mass $M$. Both start at rest and the boat recoils at speed $v$. Neglect water resistance. What kinetic energy does the pair gain?",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$Mv^2/2$",
+      "B": "$(M+m)v^2/2$",
+      "C": "$Mmv^2/[2(M+m)]$",
+      "D": "$(M+M^2/m)v^2/2$"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Add the boat's $Mv^2/2$ and the person's $m(Mv/m)^2/2$. Their sum is $(M+M^2/m)v^2/2$.",
+    "hints": [
+      "Conserve horizontal momentum.",
+      "The person's speed relative to shore is $Mv/m$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "38"
+      }
+    ]
+  },
+  {
+    "statement": "A monatomic ideal gas expands adiabatically and does positive work on a piston. What happens to its temperature?",
+    "subject": "thermodynamics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "It falls",
+      "B": "It rises",
+      "C": "It stays constant",
+      "D": "It must reach absolute zero"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "With $Q=0$, the internal energy changes by $-W<0$. Since $U=3nRT/2$, its temperature falls.",
+    "hints": [
+      "There is no heat transfer.",
+      "Apply the first law with work by the gas positive."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "39"
+      }
+    ]
+  },
+  {
+    "statement": "An insulated black collector absorbs sunlight at 600 W/m$^2$ and exchanges thermal radiation over the same area with surroundings at 293 K. For $\\sigma=5.67\\times10^{-8}$ in SI units, find its equilibrium temperature in degrees Celsius.",
+    "subject": "thermodynamics",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "73",
+      "B": "93",
+      "C": "107",
+      "D": "154"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The fourth root of $293^4+600/\\sigma$ is about 366 K. Subtracting 273 gives 93 degrees Celsius.",
+    "hints": [
+      "Account for infrared radiation received from the surroundings.",
+      "Set $\\sigma(T^4-293^4)=600$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "40"
+      }
+    ]
+  },
+  {
+    "statement": "Which mobile carriers are in the majority in a p-type semiconductor in equilibrium?",
+    "subject": "modern_physics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Free electrons",
+      "B": "Protons",
+      "C": "Acceptor ions",
+      "D": "Holes"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Acceptor atoms leave vacancies in the valence band. Electrons can fill neighboring vacancies, so these holes behave like mobile positive charges.",
+    "hints": [
+      "The dopant accepts electrons from the valence band.",
+      "A missing valence electron behaves as a positive carrier."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "41"
+      }
+    ]
+  },
+  {
+    "statement": "A sealed sample starts with 10000 unstable nuclei of half-life 100 s. About how many parent nuclei remain after 250 s?",
+    "subject": "modern_physics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "1250",
+      "B": "2500",
+      "C": "1770",
+      "D": "625"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The elapsed time is 2.5 half-lives. Thus $N=10000/(4\\sqrt{2})\\approx1768$, closest to 1770.",
+    "hints": [
+      "Count the elapsed half-lives, including fractions.",
+      "Use $N=N_0 2^{-t/T}$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "42"
+      }
+    ]
+  },
+  {
+    "statement": "A 20 km conducting tether moves at 8 km/s through a field of 0.5 gauss. Tether, velocity and field are mutually perpendicular. What is the nearest order of magnitude of the induced voltage? One gauss is $10^{-4}$ T.",
+    "subject": "electromagnetism",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "10 V",
+      "B": "100 V",
+      "C": "1000 V",
+      "D": "10000 V"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The emf is $(5\\times10^{-5})(20000)(8000)=8000$ V, of order $10^4$ V.",
+    "hints": [
+      "Convert the length and speed to SI units.",
+      "For this geometry the motional emf is $BLv$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "45"
+      }
+    ]
+  },
+  {
+    "statement": "A reversible heat engine takes 2000 J from a reservoir at 727 degrees Celsius and rejects heat at 527 degrees Celsius. How many joules of work does it deliver?",
+    "subject": "thermodynamics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "400",
+      "B": "200",
+      "C": "550",
+      "D": "1600"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The reservoir temperatures are approximately 1000 K and 800 K. The efficiency is 0.20, giving $0.20(2000)=400$ J.",
+    "hints": [
+      "Use absolute temperatures for the efficiency.",
+      "Apply $\\eta=1-T_c/T_h$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "46"
+      }
+    ]
+  },
+  {
+    "statement": "In an ideal LC oscillator of period $T$, all the energy initially resides in the inductor. How long until it is first entirely in the capacitor?",
+    "subject": "shm",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$T/2$",
+      "B": "$T$",
+      "C": "$T/4$",
+      "D": "$T/8$"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The current varies as $\\cos(2\\pi t/T)$. It first vanishes at $T/4$, when no magnetic energy remains and capacitor energy is maximal.",
+    "hints": [
+      "Initially the current is maximal.",
+      "Find the first current zero for a cosine oscillation."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "47"
+      }
+    ]
+  },
+  {
+    "statement": "Two identical 0.20 g beads with equal charges hang on 30 cm threads from one point. The threads make a 20 degree angle with each other. For $g=10$ m/s$^2$ and $k=9\\times10^9$ in SI units, estimate each charge in nC.",
+    "subject": "electromagnetism",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "11",
+      "B": "31",
+      "C": "21",
+      "D": "42"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The separation is 0.104 m and the force is about 0.000353 N. Coulomb's law gives $q=r\\sqrt{F/k}\\approx2.06\\times10^{-8}$ C or 21 nC.",
+    "hints": [
+      "Each thread makes 10 degrees with vertical.",
+      "The separation is $2L\\sin10^\\circ$ and the repulsion is $mg\\tan10^\\circ$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "48"
+      }
+    ]
+  },
+  {
+    "statement": "Two positive thin lenses expand a parallel 1 mm beam into a parallel 10 mm beam. The first focal length is 1.5 cm. Which pair gives the second focal length and lens separation in cm?",
+    "subject": "waves_optics",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "15 and 15",
+      "B": "10 and 11.5",
+      "C": "1.5 and 3",
+      "D": "15 and 16.5"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Similar triangles give $f_2=10(1.5)=15$ cm. A shared focus requires separation $f_1+f_2=16.5$ cm.",
+    "hints": [
+      "The focal planes must coincide between the lenses.",
+      "The beam expansion factor equals $f_2/f_1$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "49"
+      }
+    ]
+  },
+  {
+    "statement": "An electron has total energy 1.5 MeV and rest energy 0.5 MeV. Estimate its momentum in MeV/$c$.",
+    "subject": "modern_physics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "1.0",
+      "B": "1.5",
+      "C": "1.4",
+      "D": "2.0"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The relation $E^2=(pc)^2+(mc^2)^2$ gives $pc=\\sqrt{1.5^2-0.5^2}=\\sqrt{2}$ MeV, so the momentum is about 1.4 MeV/$c$.",
+    "hints": [
+      "Use the relativistic energy relation.",
+      "Subtract the squared rest energy from the squared total energy."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2021",
+        "source_problem": "50"
+      }
+    ]
+  },
+  {
+    "statement": "Which expression has the smallest numerical value?",
+    "subject": "experimental_physics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$15\\times10^{-3}$",
+      "B": "$0.15\\times10^0$",
+      "C": "$0.0015\\times10^3$",
+      "D": "$150\\times10^{-1}$"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The first expression equals 0.015. The other values are 0.15, 1.5 and 15, so 0.015 is the minimum.",
+    "hints": [
+      "Write each value as a decimal.",
+      "A negative exponent moves the decimal point left."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "1"
+      }
+    ]
+  },
+  {
+    "statement": "Put these contributions to gravitation in time order, earliest first. Use G for Galileo's falling bodies, N for Newton's law and C for Cavendish's torsion balance.",
+    "subject": "gravitation",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "N, G, C",
+      "B": "C, G, N",
+      "C": "G, N, C",
+      "D": "G, C, N"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Galileo studied falling bodies in the early 1600s. Newton's gravitation law followed in 1687 and Cavendish reported his experiment in 1798.",
+    "hints": [
+      "Distinguish the early motion studies from the later force measurement.",
+      "Newton published the Principia in 1687."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "2"
+      }
+    ]
+  },
+  {
+    "statement": "An isolated conducting sphere of radius $R$ has surface potential $V$ in electrostatic equilibrium. Find the potential halfway from its center to its surface.",
+    "subject": "electromagnetism",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Zero",
+      "B": "$V/2$",
+      "C": "$V$",
+      "D": "$2V$"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The interior field vanishes, so the potential difference from the surface to any interior point is zero. The potential is $V$ throughout.",
+    "hints": [
+      "Consider the field inside a conductor.",
+      "Potential differences are integrals of the electric field."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "3"
+      }
+    ]
+  },
+  {
+    "statement": "A moving particle has nonzero acceleration always perpendicular to its velocity. What must happen?",
+    "subject": "mechanics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Its speed rises",
+      "B": "Its speed falls",
+      "C": "It moves in a straight line",
+      "D": "Its direction changes at fixed speed"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Since $d(v^2)/dt=2\\mathbf{v}\\cdot\\mathbf{a}=0$, the speed stays fixed. The perpendicular acceleration turns the velocity vector.",
+    "hints": [
+      "Consider the component of acceleration along the motion.",
+      "Differentiate the squared speed."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "4"
+      }
+    ]
+  },
+  {
+    "statement": "An astronaut travels from Earth to the Moon, where surface gravity is weaker. What changes for the astronaut standing still on the surface?",
+    "subject": "gravitation",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Lower mass and lower weight",
+      "B": "Same mass and lower weight",
+      "C": "Same mass and same weight",
+      "D": "Lower mass and same weight"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "Changing location leaves the astronaut's mass unchanged. A smaller local $g$ reduces the gravitational force.",
+    "hints": [
+      "Separate inertia from gravitational force.",
+      "Weight is $mg$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "5"
+      }
+    ]
+  },
+  {
+    "statement": "A 100 kg climber rises 5 km above sea level. Take Earth radius 6400 km and surface gravity 10 m/s$^2$. Approximately how many newtons of weight are lost? Ignore rotation.",
+    "subject": "gravitation",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "0.8",
+      "B": "5.0",
+      "C": "1.6",
+      "D": "16"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The decrease is $1000[1-(6400/6405)^2]\\approx1.56$ N, about 1.6 N.",
+    "hints": [
+      "Use the inverse square of distance from Earth's center.",
+      "The fractional drop for small altitude $h$ is about $2h/R$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "7"
+      }
+    ]
+  },
+  {
+    "statement": "A candle and screen are 72 cm apart. Exactly one position of a thin converging lens between them produces a focused image. Find its focal length in cm.",
+    "subject": "waves_optics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "12",
+      "B": "18",
+      "C": "24",
+      "D": "36"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The unique position has $u=v=36$ cm. The lens formula gives $1/f=2/36$, so $f=18$ cm.",
+    "hints": [
+      "Interchanging object and image distances gives another valid position.",
+      "A unique position requires equal distances."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "8"
+      }
+    ]
+  },
+  {
+    "statement": "A device draws 1 W all year in standby mode. At 10 cents per kilowatt-hour, roughly how many cents does this cost over 365 days, to the nearest power of ten?",
+    "subject": "electromagnetism",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "1",
+      "B": "10",
+      "C": "100",
+      "D": "1000"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Energy use is $0.001(365)(24)=8.76$ kWh. The cost is 87.6 cents, closest to 100 cents.",
+    "hints": [
+      "Count the hours in one year.",
+      "Convert watts to kilowatts before multiplying by time."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "9"
+      }
+    ]
+  },
+  {
+    "statement": "A ball lands at launch height in still air with negligible drag. Its range is $R$. Keeping the nonzero launch angle fixed, what range results from doubling launch speed?",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$R$",
+      "B": "$2R$",
+      "C": "$8R$",
+      "D": "$4R$"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The range $v^2\\sin(2\\theta)/g$ contains the square of speed. Doubling speed multiplies the range by four.",
+    "hints": [
+      "Determine how the flight time scales.",
+      "Horizontal speed and flight time both scale with launch speed."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "11"
+      }
+    ]
+  },
+  {
+    "statement": "A mass $m$ circles on a smooth horizontal disk, attached to the axis by a radial spring of stiffness $k$ and relaxed length $d$. At what angular speed is its length $2d$?",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$\\sqrt{k/m}$",
+      "B": "$\\sqrt{k/(2m)}$",
+      "C": "$\\sqrt{2k/m}$",
+      "D": "$\\sqrt{k/(4m)}$"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The extension is $d$ but the radius is $2d$. Thus $kd=m\\omega^2(2d)$ and $\\omega=\\sqrt{k/(2m)}$.",
+    "hints": [
+      "Distinguish the extension from the orbital radius.",
+      "The spring provides the centripetal force."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "12"
+      }
+    ]
+  },
+  {
+    "statement": "A 4 m$^2$ glass pane 3 mm thick conducts 4000 kcal outward in an hour. Its conductivity is 0.0002 kcal per second per meter per kelvin. With the inside at 20 degrees Celsius, estimate the outside temperature in degrees Celsius.",
+    "subject": "thermodynamics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "4",
+      "B": "8",
+      "C": "13",
+      "D": "16"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The temperature drop is $(4000/3600)(0.003)/(0.0002\\times4)=4.17$ K. Outside it is about $20-4.17=15.83$ degrees Celsius.",
+    "hints": [
+      "Convert heat loss to energy per second.",
+      "Use $\\dot Q=kA\\Delta T/L$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "13"
+      }
+    ]
+  },
+  {
+    "statement": "What atomic process directly produces the red light of a neon discharge tube?",
+    "subject": "modern_physics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Atoms absorbing red photons",
+      "B": "Excited atoms dropping to lower levels",
+      "C": "Nuclear fission",
+      "D": "Nuclear fusion"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "Collisions excite neon atoms. As electrons return to lower energy levels, some transitions release photons in the red part of the spectrum.",
+    "hints": [
+      "Electrons in the gas collide with neon atoms.",
+      "A photon carries away an energy difference."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "14"
+      }
+    ]
+  },
+  {
+    "statement": "Who shared the 2018 Nobel Prize in Physics for developing chirped pulse amplification with Gérard Mourou?",
+    "subject": "modern_physics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Marie Curie",
+      "B": "Donna Strickland",
+      "C": "Maria Goeppert Mayer",
+      "D": "Lise Meitner"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "Strickland and Mourou developed a method of stretching a pulse before amplification and recompressing it afterward. They shared half the 2018 prize.",
+    "hints": [
+      "The technique amplifies ultrashort laser pulses.",
+      "The co-inventor worked on the method as a doctoral student in the 1980s."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "15"
+      }
+    ]
+  },
+  {
+    "statement": "Water leaves a pipe horizontally at 120 kg/min and falls 3.20 m. The ground removes its vertical velocity without rebound. Find the downward force in newtons due to the impact alone. Use $g=10$ m/s$^2$.",
+    "subject": "fluids",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "8",
+      "B": "32",
+      "C": "64",
+      "D": "16"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The impact speed component is $\\sqrt{2(10)(3.2)}=8$ m/s. The flow is 2 kg/s, giving $2(8)=16$ N.",
+    "hints": [
+      "Calculate the vertical impact speed.",
+      "Force is the rate of vertical momentum transfer."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "16"
+      }
+    ]
+  },
+  {
+    "statement": "A sphere has measured radius $1.96\\pm0.01$ m. Estimate the absolute uncertainty in its volume in cubic meters.",
+    "subject": "experimental_physics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "0.01",
+      "B": "0.16",
+      "C": "0.96",
+      "D": "0.48"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The uncertainty is approximately $4\\pi r^2\\Delta r=4\\pi(1.96)^2(0.01)=0.483$ cubic meters.",
+    "hints": [
+      "Use a first-order change of spherical volume.",
+      "The derivative of volume with respect to radius is surface area."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "17"
+      }
+    ]
+  },
+  {
+    "statement": "A block slides up a rough straight slope, stops briefly and slides back. Taking uphill as positive, compare the velocity graph slopes during the two sliding phases.",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Both negative, steeper on descent",
+      "B": "Both negative, steeper on ascent",
+      "C": "Positive then negative",
+      "D": "Equal and negative"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "Uphill acceleration is $-g(\\sin\\theta+\\mu\\cos\\theta)$. Downhill it is $-g(\\sin\\theta-\\mu\\cos\\theta)$. Both are negative, with greater magnitude uphill.",
+    "hints": [
+      "Friction reverses when the velocity reverses.",
+      "Gravity always acts down the incline."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "18"
+      }
+    ]
+  },
+  {
+    "statement": "A 0.500 kg ball hits a wall normally at 4.80 m/s and returns at 3.60 m/s. Find the impulse magnitude in N s.",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "0.60",
+      "B": "2.40",
+      "C": "8.40",
+      "D": "4.20"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The velocities have opposite signs. The impulse magnitude is $0.500(4.80+3.60)=4.20$ N s.",
+    "hints": [
+      "Use signed velocities along the line of impact.",
+      "Multiply the velocity change by mass."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "19"
+      }
+    ]
+  },
+  {
+    "statement": "A string fixed at both ends shows three antinodes at 12 Hz. At unchanged tension, what frequency in Hz gives four antinodes?",
+    "subject": "waves_optics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "9",
+      "B": "16",
+      "C": "24",
+      "D": "48"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The fundamental is $12/3=4$ Hz. Four antinodes correspond to the fourth harmonic, $4(4)=16$ Hz.",
+    "hints": [
+      "Each loop contains half a wavelength.",
+      "Frequency is proportional to harmonic number."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "20"
+      }
+    ]
+  },
+  {
+    "statement": "Which placement of a real object gives signed transverse magnification strictly between negative one and zero for an ideal thin lens?",
+    "subject": "waves_optics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Inside the focus of a converging lens",
+      "B": "At twice the focal length of a converging lens",
+      "C": "Anywhere before a diverging lens",
+      "D": "Beyond twice the focal length of a converging lens"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "For $u>2f$ a positive lens gives $f<v<2f$. The image is inverted with $v/u<1$, so $-1<M<0$.",
+    "hints": [
+      "The image must be inverted and smaller.",
+      "For real images $M=-v/u$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "21"
+      }
+    ]
+  },
+  {
+    "statement": "Masses of 0.60 and 0.40 kg hang from opposite ends of a light cord over an ideal pulley. For $g=10$ m/s$^2$, find the smaller mass's acceleration magnitude in m/s$^2$.",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "1",
+      "B": "4",
+      "C": "2",
+      "D": "6"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The driving force is $(0.60-0.40)10=2$ N. Dividing by 1 kg gives $2$ m/s$^2$.",
+    "hints": [
+      "Consider both masses as one system along the cord.",
+      "Divide the weight difference by the total mass."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "22"
+      }
+    ]
+  },
+  {
+    "statement": "A 30 N block dropped from rest falls 10 m and reaches 7 m/s. For $g=10$ m/s$^2$, what is the distance-averaged drag in newtons?",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "22.65",
+      "B": "7.35",
+      "C": "15.0",
+      "D": "29.3"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "Mass is 3 kg, so kinetic energy rises by $3(7^2)/2=73.5$ J. Drag removes $300-73.5=226.5$ J over 10 m, giving 22.65 N.",
+    "hints": [
+      "Find the actual kinetic energy gain.",
+      "Subtract it from the gravitational work."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "23"
+      }
+    ]
+  },
+  {
+    "statement": "Which SI unit measures magnetic flux through a loop?",
+    "subject": "electromagnetism",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Tesla",
+      "B": "Henry",
+      "C": "Farad",
+      "D": "Weber"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "One tesla through one square meter at normal incidence gives one weber of magnetic flux.",
+    "hints": [
+      "Flux combines normal field and area.",
+      "Multiply teslas by square meters."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "27"
+      }
+    ]
+  },
+  {
+    "statement": "A frictionless road curves with radius 80 m and banking angle 45 degrees. For $g=10$ m/s$^2$, find the speed in m/s that requires no sliding across the bank.",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "9",
+      "B": "14",
+      "C": "40",
+      "D": "28"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The ratio gives $v=\\sqrt{rg\\tan\\theta}=\\sqrt{800}\\approx28.3$ m/s.",
+    "hints": [
+      "Resolve the normal force vertically and radially.",
+      "Divide $N\\sin\\theta=mv^2/r$ by $N\\cos\\theta=mg$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "28"
+      }
+    ]
+  },
+  {
+    "statement": "A thin positive lens of focal length 50 mm forms a virtual image three times as tall as a real object. How far from the lens is the object in mm?",
+    "subject": "waves_optics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "33",
+      "B": "17",
+      "C": "67",
+      "D": "150"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "From $1/50=1/u-1/(3u)=2/(3u)$, the distance is $100/3\\approx33$ mm.",
+    "hints": [
+      "The virtual image has positive magnification.",
+      "Use $v=-3u$ in the thin-lens equation."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "29"
+      }
+    ]
+  },
+  {
+    "statement": "An isotropic point speaker gives 60 dB at 15 m in free space. What sound level in dB is expected at 2 m?",
+    "subject": "waves_optics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "67.0",
+      "B": "75.5",
+      "C": "42.5",
+      "D": "77.5"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Intensity increases by $(15/2)^2$. The level becomes $60+20\\log_{10}(7.5)=77.5$ dB.",
+    "hints": [
+      "Intensity varies inversely with squared distance.",
+      "Use $10\\log_{10}$ of the intensity ratio."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "31"
+      }
+    ]
+  },
+  {
+    "statement": "Two wooden blocks float as a stack, the upper one dry. Both are then allowed to float separately. What happens to the water level, neglecting absorption?",
+    "subject": "fluids",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "It rises",
+      "B": "It falls",
+      "C": "No change",
+      "D": "It depends on their mass ratio"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Both arrangements displace water weighing as much as the two blocks together. The displaced volume and water level are unchanged.",
+    "hints": [
+      "Compare the buoyant forces before and after.",
+      "The same total weight must be supported."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "32"
+      }
+    ]
+  },
+  {
+    "statement": "A car starts from rest with acceleration 3 m/s$^2$. Another leaves the same point 2 s later at 12 m/s$^2$ from rest in the same direction. How many seconds after the first start do they meet?",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "Taking the positive square root gives $t=2(t-2)$. Thus the faster car catches the first at $t=4$ s.",
+    "hints": [
+      "Write both distances using the first start as time zero.",
+      "For $t>2$ set $3t^2=12(t-2)^2$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "33"
+      }
+    ]
+  },
+  {
+    "statement": "In-phase 680 Hz point speakers are side by side. A detector 1 m directly in front of A is at the first interference minimum as B moves sideways away from A. How much farther in meters must B move for the next maximum? Use sound speed 340 m/s and the path-difference model.",
+    "subject": "waves_optics",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "0.368",
+      "B": "0.250",
+      "C": "0.500",
+      "D": "0.750"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "By Pythagoras the lateral positions are $\\sqrt{1.25^2-1}=0.75$ m and $\\sqrt{1.5^2-1}=1.118$ m. Their difference is 0.368 m.",
+    "hints": [
+      "The wavelength is 0.50 m.",
+      "The two required distances from B to the detector are 1.25 m and 1.50 m."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "39"
+      }
+    ]
+  },
+  {
+    "statement": "A thermometer contains 100 cubic millimeters of mercury. Its capillary area is 0.012 mm$^2$. How many millimeters does the column rise on warming by 30 K? Use volume expansivity 0.00018 per K and neglect glass expansion.",
+    "subject": "thermodynamics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "4.5",
+      "B": "0.45",
+      "C": "450",
+      "D": "45"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Expansion gives $100(0.00018)(30)=0.54$ cubic millimeters. Dividing by 0.012 gives 45 mm.",
+    "hints": [
+      "Compute the increase in volume first.",
+      "The extra mercury fills a cylinder of the capillary's area."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "40"
+      }
+    ]
+  },
+  {
+    "statement": "A 200-turn coil gains 39 square centimeters of area per turn in 1.8 s. A 50 microtesla field makes 28 degrees with the coil plane. Estimate the average induced emf magnitude in microvolts.",
+    "subject": "electromagnetism",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "19.1",
+      "B": "21.7",
+      "C": "34.4",
+      "D": "10.2"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The area change is 0.0039 square meters. Using microteslas gives $200(50)\\sin28^\\circ(0.0039)/1.8=10.17$ microvolts.",
+    "hints": [
+      "Identify the field perpendicular to the coil.",
+      "Use $N B\\sin28^\\circ\\,\\Delta A/\\Delta t$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "41"
+      }
+    ]
+  },
+  {
+    "statement": "Equal samples of ideal monatomic gas double their absolute temperature. A is heated by adiabatic compression, B at constant pressure and C at fixed volume. Order the heat inputs from smallest to largest.",
+    "subject": "thermodynamics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "A, B, C",
+      "B": "A, C, B",
+      "C": "C, A, B",
+      "D": "B, C, A"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "A receives no heat. For temperature rise $\\Delta T$, C takes $3nR\\Delta T/2$ and B takes $5nR\\Delta T/2$, so $Q_A<Q_C<Q_B$.",
+    "hints": [
+      "Their internal energy changes are equal.",
+      "An isobaric expansion also does work on the surroundings."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "42"
+      }
+    ]
+  },
+  {
+    "statement": "A block of mass $m$ sits on a block of mass $3m$ on a smooth level table. A horizontal force $F$ pulls the lower block. Find the least static friction coefficient between them for joint motion.",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$F/(4mg)$",
+      "B": "$F/(3mg)$",
+      "C": "$F/(2mg)$",
+      "D": "$F/(mg)$"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The pair accelerate at $F/(4m)$. The top block needs friction $F/4$, so $\\mu_s mg$ must reach $F/4$.",
+    "hints": [
+      "First accelerate both blocks together.",
+      "Only friction accelerates the upper block."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "43"
+      }
+    ]
+  },
+  {
+    "statement": "A heat engine between 380 and 40 degrees Celsius achieves 60 percent of Carnot efficiency. If it absorbs 60 kW, how many kW of heat does it reject?",
+    "subject": "thermodynamics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "19",
+      "B": "41",
+      "C": "36",
+      "D": "48"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The actual efficiency is $0.60(1-313/653)=0.312$. Rejected power is $60(1-0.312)\\approx41$ kW.",
+    "hints": [
+      "Convert the reservoir temperatures to kelvins.",
+      "Multiply the ideal efficiency by 0.60."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "45"
+      }
+    ]
+  },
+  {
+    "statement": "Which pair of particles from cosmic-ray processes can most readily penetrate substantial rock and reach underground detectors?",
+    "subject": "modern_physics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Alpha particles and electrons",
+      "B": "Protons and alpha particles",
+      "C": "Electrons and positrons",
+      "D": "Muons and neutrinos"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Neutrinos interact rarely, while energetic muons can travel through thick rock with relatively modest energy loss. Ordinary electromagnetic showers are absorbed much sooner.",
+    "hints": [
+      "One species interacts very weakly.",
+      "The other is a heavier relative of the electron."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "46"
+      }
+    ]
+  },
+  {
+    "statement": "Two identical resistors in series draw 2 A from an ideal voltage source. What current in amperes do they draw in parallel from the same source?",
+    "subject": "electromagnetism",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "1",
+      "B": "8",
+      "C": "2",
+      "D": "4"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The resistance falls from $2R$ to $R/2$, a factor of four. The current rises from 2 to 8 A.",
+    "hints": [
+      "Compare the equivalent resistances.",
+      "Use the same voltage for both networks."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "47"
+      }
+    ]
+  },
+  {
+    "statement": "A particle with nonzero charge travels at nonzero velocity and experiences zero magnetic force. What must be true of the magnetic field?",
+    "subject": "electromagnetism",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "It must vanish completely",
+      "B": "It is perpendicular to the velocity and nonzero",
+      "C": "Its parallel component must vanish",
+      "D": "Its component perpendicular to the velocity is zero"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The force magnitude is $q_{\\mathrm{abs}}vB_\\perp$. Since charge and speed are nonzero, the transverse component must vanish. A parallel field is allowed.",
+    "hints": [
+      "Look at the cross product in the magnetic force.",
+      "Only the transverse field contributes to $qvB\\sin\\theta$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "48"
+      }
+    ]
+  },
+  {
+    "statement": "Two 4 kg lumps approach one another at equal speeds $0.6c$ and merge without radiating. Find the rest mass of the combined body in kg.",
+    "subject": "modern_physics",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "8",
+      "B": "6.4",
+      "C": "13.3",
+      "D": "10"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The final body is at rest. Each incident Lorentz factor is $1/\\sqrt{1-0.6^2}=1.25$. Total energy divided by $c^2$ is $2(4)(1.25)=10$ kg.",
+    "hints": [
+      "The initial total momentum is zero.",
+      "Use relativistic energy $E=\\gamma mc^2$ for each lump."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "49"
+      }
+    ]
+  },
+  {
+    "statement": "One mole of ideal gas expands reversibly at fixed temperature $T$ from $V_0$ to $V_1$. What work does it do?",
+    "subject": "thermodynamics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$RT(V_1/V_0-1)$",
+      "B": "Zero",
+      "C": "$RT\\ln(V_0/V_1)$",
+      "D": "$RT\\ln(V_1/V_0)$"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The antiderivative is $RT\\ln V$. Evaluating between the two volumes gives $RT\\ln(V_1/V_0)$, positive for expansion.",
+    "hints": [
+      "Pressure varies throughout the expansion.",
+      "Integrate $P\\,dV$ with $P=RT/V$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2019",
+        "source_problem": "50"
+      }
+    ]
+  },
+  {
+    "statement": "At the equator, jumping vertically to height $h$ produces a small westward landing offset $D$ due to Earth's rotation. What offset follows for height $2h$, to first order in rotation rate and ignoring drag?",
+    "subject": "mechanics",
+    "difficulty": 5,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$2D$",
+      "B": "$\\sqrt{2}D$",
+      "C": "$2\\sqrt{2}D$",
+      "D": "$4D$"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Integrating the vertical-motion Coriolis acceleration gives westward speed $2\\Omega z$. Mean height scales as $h$ and flight time as $\\sqrt{h}$. Thus the offset scales as $h^{3/2}$, increasing by $2\\sqrt{2}$.",
+    "hints": [
+      "A jumper at greater altitude lags behind the rotating ground.",
+      "At height $z$ the westward speed relative to local rotation is approximately $2\\Omega z$."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2021",
+        "source_problem": "4"
+      }
+    ]
+  },
+  {
+    "statement": "A train covers distance $s$ between stops. Its maximum forward acceleration is $a$ and maximum braking deceleration is $b$. With no speed limit, what is its least travel time?",
+    "subject": "mechanics",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$2\\sqrt{s/(a+b)}$",
+      "B": "$\\sqrt{2s/(a+b)}$",
+      "C": "$\\sqrt{2s(1/a+1/b)}$",
+      "D": "$\\sqrt{s(1/a+1/b)}$"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The distance is $s=vt/2$. Replacing $v$ by $2s/t$ in the time equation gives $t^2=2s(1/a+1/b)$.",
+    "hints": [
+      "Use maximum acceleration followed immediately by maximum braking.",
+      "The speed graph is a triangle of height $v$ and base $t=v/a+v/b$."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2021",
+        "source_problem": "5"
+      }
+    ]
+  },
+  {
+    "statement": "An open, upright cylindrical bucket of radius $R$, height $h$ and negligible mass is full of lake water. Its rim starts at depth $H$. What minimum work raises it slowly until the bottom just clears the water? Water density is $\\rho$.",
+    "subject": "fluids",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$\\rho g\\pi R^2h(H+h)$",
+      "B": "$\\rho g\\pi R^2h^2$",
+      "C": "$\\rho g\\pi R^2hH$",
+      "D": "$\\rho g\\pi R^2 h^2/2$"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The submerged part requires no net lifting force. Integrating $\\rho g\\pi R^2 x$ from zero to $h$ gives $\\rho g\\pi R^2h^2/2$, independent of initial depth.",
+    "hints": [
+      "While submerged, water pressure balances the weight of the contents.",
+      "Once the rim emerges by $x$, the water above lake level weighs $\\rho g\\pi R^2x$."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2021",
+        "source_problem": "6"
+      }
+    ]
+  },
+  {
+    "statement": "A particle bounces elastically back and forth at speed $v$ between parallel walls distance $L$ apart. One wall moves inward at $0.0001v$ for a distance $0.01L$. What is the approximate final particle speed?",
+    "subject": "mechanics",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$1.001v$",
+      "B": "$1.005v$",
+      "C": "$1.02v$",
+      "D": "$1.01v$"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The wall moves for $100L/v$, about 50 round trips of $2L/v$ each. The speed gain is approximately $50(0.0002v)=0.01v$.",
+    "hints": [
+      "A reflection at the approaching wall adds twice its speed.",
+      "Compare the wall travel time with the round-trip time of the particle."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2021",
+        "source_problem": "7"
+      }
+    ]
+  },
+  {
+    "statement": "A mint produces 100000 coins with independent mass fluctuations having relative standard deviation 1 percent. Roughly how many randomly selected coins give a relative standard error of 0.1 percent for the estimated batch mass?",
+    "subject": "experimental_physics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "10",
+      "B": "1000",
+      "C": "10000",
+      "D": "100"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "A factor of ten reduction in relative uncertainty requires $\\sqrt{n}=10$. Thus $n=100$, small compared with the batch.",
+    "hints": [
+      "Estimate the batch mass from the sample mean.",
+      "The standard error scales as $1/\\sqrt{n}$."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2021",
+        "source_problem": "8"
+      }
+    ]
+  },
+  {
+    "statement": "An aircraft can simulate weightlessness for 25 s on a symmetric arc limited by its vertical excursion. With the same altitude limit, how long in seconds could it simulate apparent gravity of 3.7 m/s$^2$? Take $g=10$ m/s$^2$.",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "25",
+      "B": "31",
+      "C": "41",
+      "D": "68"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The aircraft needs downward acceleration $10-3.7=6.3$ m/s$^2$. The available time becomes $25\\sqrt{10/6.3}\\approx31.5$ s, closest to 31.",
+    "hints": [
+      "The required downward acceleration is less than free fall.",
+      "For the same excursion the duration scales as the inverse square root of acceleration."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2021",
+        "source_problem": "9"
+      }
+    ]
+  },
+  {
+    "statement": "A uniform disk of mass $m$ spins freely at angular speed $\\omega$ on a frictionless table. A stationary point mass $m$ is placed at its rim and constrained there until friction makes both rotate together. The disk center is free. Find the final angular speed.",
+    "subject": "mechanics",
+    "difficulty": 5,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$\\omega/3$",
+      "B": "$2\\omega/3$",
+      "C": "$\\omega/2$",
+      "D": "$\\omega/4$"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Initial angular momentum about the stationary combined center is $mR^2\\omega/2$. Final inertia is $mR^2/2+2m(R/2)^2=mR^2$. Conservation gives $\\omega/2$.",
+    "hints": [
+      "The joint center of mass is halfway from disk center to the point mass.",
+      "Use the parallel-axis theorem for the disk and add the point mass inertia."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2021",
+        "source_problem": "10"
+      }
+    ]
+  },
+  {
+    "statement": "A 1 kg slider moves without friction on a 4 kg platform, attached to it by a horizontal 400 N/m spring. Ground static friction coefficient is 0.10. For $g=10$ m/s$^2$, what maximum launch speed in m/s from equilibrium keeps the platform still?",
+    "subject": "shm",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "0.10",
+      "B": "0.20",
+      "C": "0.25",
+      "D": "0.50"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Ground friction can supply 5 N. With $\\omega=\\sqrt{400/1}=20$ rad/s, peak spring force is $400v/20=20v$. The condition $20v\\leq5$ gives 0.25 m/s.",
+    "hints": [
+      "The ground supports both masses.",
+      "For a stationary platform the amplitude is $v/\\omega$ and peak reaction is $kA$."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2021",
+        "source_problem": "12"
+      }
+    ]
+  },
+  {
+    "statement": "For similar swimmers, viscous drag depends only on length $R$, speed $v$ and dynamic viscosity $\\eta$ in kg/(m s). A 1 micrometer swimmer travels steadily at 20 micrometers per second. What speed in the same units results at half the length with equal thrust?",
+    "subject": "fluids",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "5",
+      "B": "10",
+      "C": "40",
+      "D": "80"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Dimensional matching gives drag proportional to $\\eta Rv$. At fixed thrust and viscosity the product $Rv$ stays constant. Halving length doubles speed to 40.",
+    "hints": [
+      "Build a force from the three dimensional quantities.",
+      "The product $\\eta Rv$ has units of force."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2021",
+        "source_problem": "14"
+      }
+    ]
+  },
+  {
+    "statement": "A block slides from rest down a smooth straight incline whose horizontal span is fixed at $L$. Which slope angle to the horizontal minimizes its travel time?",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "30 degrees",
+      "B": "45 degrees",
+      "C": "60 degrees",
+      "D": "75 degrees"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The time obeys $t^2=4L/[g\\sin(2\\theta)]$. Maximizing the sine minimizes time, so $\\theta=45^\\circ$.",
+    "hints": [
+      "A steeper incline increases both acceleration and path length.",
+      "Use path length $L/\\cos\\theta$ and acceleration $g\\sin\\theta$."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2021",
+        "source_problem": "15"
+      }
+    ]
+  },
+  {
+    "statement": "The Moon's day-night boundary takes 29.5 Earth days to circle the lunar equator. With lunar radius $1.74\\times10^6$ m, which speed in m/s best estimates the boundary's motion relative to the ground?",
+    "subject": "gravitation",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "0",
+      "B": "4.5",
+      "C": "83",
+      "D": "465"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The speed is $2\\pi(1.74\\times10^6)/(29.5\\times86400)=4.29$ m/s, closest to 4.5.",
+    "hints": [
+      "Find the circumference traveled during one solar day.",
+      "Convert Earth days to seconds."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2021",
+        "source_problem": "20"
+      }
+    ]
+  },
+  {
+    "statement": "A uniform solid sphere descends from rest through a fixed vertical drop. Static and kinetic friction coefficients both equal 0.2. Which slope angle gives the largest final total kinetic energy? Ignore rolling resistance.",
+    "subject": "mechanics",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "10 degrees",
+      "B": "45 degrees",
+      "C": "60 degrees",
+      "D": "80 degrees"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The required coefficient is $(2/7)\\tan\\theta$. Only 10 degrees among these choices satisfies the 0.2 limit. The other slopes produce dissipative sliding.",
+    "hints": [
+      "Energy is fully retained if the sphere rolls without slipping.",
+      "Pure rolling needs friction $2mg\\sin\\theta/7$."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2021",
+        "source_problem": "21"
+      }
+    ]
+  },
+  {
+    "statement": "A mass $m$ feels no force between $-d$ and $d$. Outside this interval a spring of stiffness $k$ pulls it toward the nearest boundary with force proportional to distance beyond that boundary. Released at $A>d$, what is its period?",
+    "subject": "shm",
+    "difficulty": 5,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$2\\pi\\sqrt{m/k}$",
+      "B": "$\\sqrt{m/k}(2\\pi+2d/(A-d))$",
+      "C": "$\\sqrt{m/k}(2\\pi+4d/(A-d))$",
+      "D": "$\\sqrt{m/k}(2\\pi+4d/A)$"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The two outer half cycles take $2\\pi\\sqrt{m/k}$ together. Two free crossings cover $4d$ at the boundary speed. Adding the times gives $\\sqrt{m/k}(2\\pi+4d/(A-d))$.",
+    "hints": [
+      "Separate motion in the central interval from the outer arcs.",
+      "At a boundary the speed is $(A-d)\\sqrt{k/m}$."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2021",
+        "source_problem": "23"
+      }
+    ]
+  },
+  {
+    "statement": "Two satellites are initially opposite on the same circular orbit of speed $v$ and period $T$. One slows tangentially to make one full elliptical orbit and meet the other after $T/2$. What speed should it adopt immediately after braking?",
+    "subject": "gravitation",
+    "difficulty": 5,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$0.50v$",
+      "B": "$0.64v$",
+      "C": "$0.71v$",
+      "D": "$0.82v$"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The vis-viva relation gives $v_{\\rm new}^2/v^2=2-r/a=2-2^{2/3}$. Its square root is approximately 0.642.",
+    "hints": [
+      "The braking point becomes the ellipse's apocenter.",
+      "Kepler's law gives $a/r=2^{-2/3}$."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2021",
+        "source_problem": "24"
+      }
+    ]
+  },
+  {
+    "statement": "In one dimension $S^2=at^2+2bt+c$ with constant coefficients and $ac\\ne b^2$. For $S>0$, acceleration is proportional to which power of $S$?",
+    "subject": "mechanics",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$S^{-2}$",
+      "B": "$S^{-1}$",
+      "C": "$S^0$",
+      "D": "$S^{-3}$"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Differentiating twice gives $S\\ddot S=a-\\dot S^2$. Substitution gives $\\ddot S=[aS^2-(at+b)^2]/S^3=(ac-b^2)/S^3$.",
+    "hints": [
+      "Differentiate both sides implicitly.",
+      "Use $S\\dot S=at+b$ to eliminate velocity after a second differentiation."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "1"
+      }
+    ]
+  },
+  {
+    "statement": "A ball of mass $m_1$ hits a stationary ball of mass $m_2$ elastically. Both leave on opposite sides of the initial direction at the same nonzero angle $\\theta$. Find $m_1/m_2$.",
+    "subject": "mechanics",
+    "difficulty": 5,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$2\\cos(2\\theta)$",
+      "B": "$1+\\cos(2\\theta)$",
+      "C": "$1+2\\cos(2\\theta)$",
+      "D": "$1+2\\cos\\theta$"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Energy conservation gives $4p^2\\cos^2\\theta/m_1=p^2/m_1+p^2/m_2$. Rearranging gives $4\\cos^2\\theta-1=1+2\\cos(2\\theta)$.",
+    "hints": [
+      "Transverse momentum conservation makes the outgoing momentum magnitudes equal.",
+      "If each has momentum $p$, the incoming momentum was $2p\\cos\\theta$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "2"
+      }
+    ]
+  },
+  {
+    "statement": "An ideal pump turns stationary water into a jet through a fixed pipe. Neglect height changes and losses. By what factor must its power increase to triple the volume delivered each second?",
+    "subject": "fluids",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "3",
+      "B": "9",
+      "C": "27",
+      "D": "81"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Tripling flow triples speed and mass flow. Each kilogram needs nine times the energy, so power increases by $3(9)=27$.",
+    "hints": [
+      "A fixed area connects the flow rate to speed.",
+      "Power equals mass flow times kinetic energy per kilogram."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "4"
+      }
+    ]
+  },
+  {
+    "statement": "Two spheres of the same material, masses $m$ and $8m$, fall together at terminal speed on a light vertical thread. Assume Stokes drag and negligible buoyancy, with the larger sphere below. Find the tension.",
+    "subject": "fluids",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$2mg$",
+      "B": "$3.5mg$",
+      "C": "$4.5mg$",
+      "D": "Zero"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The drags total $9mg$ and split into $3mg$ and $6mg$. On the smaller sphere the upward drag exceeds its weight by $2mg$, balanced by thread tension.",
+    "hints": [
+      "Their radii are in the ratio one to two.",
+      "At equal speeds Stokes drag is proportional to radius."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "5"
+      }
+    ]
+  },
+  {
+    "statement": "Evaluate $e^2/(2\\epsilon_0 hc)$ using SI values $e=1.60\\times10^{-19}$, $\\epsilon_0=8.85\\times10^{-12}$, $h=6.63\\times10^{-34}$ and $c=3.00\\times10^8$.",
+    "subject": "modern_physics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "0.0073 with no units",
+      "B": "0.0073 meters",
+      "C": "0.073 per second",
+      "D": "0.73 with no units"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The numerator is $2.56\\times10^{-38}$ and the denominator about $3.52\\times10^{-36}$ in compatible units. Their dimensionless ratio is about 0.0073.",
+    "hints": [
+      "The expression is the fine-structure constant.",
+      "Both $e^2/\\epsilon_0$ and $hc$ have units of energy times length."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "6"
+      }
+    ]
+  },
+  {
+    "statement": "Sunlight at Earth supplies 2 calories per square centimeter per minute. The Sun's angular diameter is 0.5 degrees. For 4.2 J per calorie and $\\sigma=5.67\\times10^{-8}$ in SI units, estimate the Sun's blackbody temperature to the nearest 500 K.",
+    "subject": "thermodynamics",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "6000 K",
+      "B": "5500 K",
+      "C": "6500 K",
+      "D": "4500 K"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The flux is 1400 W/m$^2$ and the angular radius is 0.00436 rad. Evaluating $[1400/(\\sigma\\alpha^2)]^{1/4}$ gives about 6000 K.",
+    "hints": [
+      "Find the solar flux in watts per square meter.",
+      "For angular radius $\\alpha$ in radians the flux is approximately $\\sigma T^4\\alpha^2$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "8"
+      }
+    ]
+  },
+  {
+    "statement": "A horizontal concave mirror of focal length 20 cm is covered by a very thin layer of water of index $4/3$ with a flat surface. At what axial distance in cm above it will an object in air form an inverted image in its own plane?",
+    "subject": "waves_optics",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "30",
+      "B": "15",
+      "C": "20",
+      "D": "40"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The mirror radius is 40 cm. Refraction reduces the angle to the normal, so the incident rays appear to come from $(4/3)d=40$ cm. Thus $d=30$ cm.",
+    "hints": [
+      "For retracing rays the apparent object must be at the center of curvature.",
+      "Viewed from water, an object in air at distance $d$ appears at $(4/3)d$ in the paraxial limit."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "9"
+      }
+    ]
+  },
+  {
+    "statement": "Radioactive nuclei are created at a constant rate $R$ and decay independently with constant $\\lambda$. Starting with none, how many are expected after time $t$?",
+    "subject": "modern_physics",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$Rt e^{-\\lambda t}$",
+      "B": "$R e^{-\\lambda t}/\\lambda$",
+      "C": "$R(1-e^{-\\lambda t})/\\lambda$",
+      "D": "$Rt(1-e^{-\\lambda t})$"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The equilibrium number is $R/\\lambda$. The shortfall from equilibrium decays exponentially from $R/\\lambda$, giving $N=(R/\\lambda)(1-e^{-\\lambda t})$.",
+    "hints": [
+      "Account for both creation and disappearance.",
+      "The population satisfies $dN/dt=R-\\lambda N$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "10"
+      }
+    ]
+  },
+  {
+    "statement": "A neutral isolated junction connects one plate of each of three capacitors of 2, 3 and 5 microfarads. Their opposite plates are held respectively at 300, 200 and 400 V. Find the junction potential in volts.",
+    "subject": "electromagnetism",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "300",
+      "B": "320",
+      "C": "240",
+      "D": "280"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The sum vanishes, so $V=(2(300)+3(200)+5(400))/(2+3+5)=320$ V.",
+    "hints": [
+      "No net charge enters the junction.",
+      "Sum the charges $C_i(V-V_i)$ on its three plates."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "11"
+      }
+    ]
+  },
+  {
+    "statement": "An ideal gas of $n$ moles traces a trapezoid on a pressure-volume plot. It goes vertically up from 1 to 2, horizontally right to 3, diagonally down-right to 4, then horizontally back to 1. With $T_3=T_4$, what is net work divided by $nR(T_2-T_1)/2$?",
+    "subject": "thermodynamics",
+    "difficulty": 5,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$T_2/T_1+T_3/T_4-2$",
+      "B": "$T_3/T_1-T_3/T_2$",
+      "C": "$T_3/T_1+T_3/T_2-2$",
+      "D": "Zero"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The height is $nR(T_2-T_1)/V_1$. The bases are $V_1(T_3/T_2-1)$ and $V_1(T_3/T_1-1)$. Multiplying their sum by half the height gives the stated ratio.",
+    "hints": [
+      "Use the area of a trapezoid.",
+      "Divide the two horizontal lengths by $V_1$, noting that $V_2=V_1$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "12"
+      }
+    ]
+  },
+  {
+    "statement": "A tiny insect rides a mass $M$ oscillating vertically with amplitude $A$ on a spring of stiffness $K$. A plane mirror makes 60 degrees with the vertical. What is the peak relative speed between insect and image?",
+    "subject": "waves_optics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$2A\\sqrt{K/M}$",
+      "B": "$A\\sqrt{3K/M}$",
+      "C": "$A\\sqrt{K/M}$",
+      "D": "Zero"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The relative speed is twice the normal component. Its maximum is $2\\sin60^\\circ A\\sqrt{K/M}=A\\sqrt{3K/M}$.",
+    "hints": [
+      "Only the component normal to the mirror changes sign on reflection.",
+      "The peak vertical speed is $A\\sqrt{K/M}$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "13"
+      }
+    ]
+  },
+  {
+    "statement": "An isotropic point source shines beneath flat water of index $n>1$ with air above. Ignoring absorption and partial reflection, what fraction of all emitted light escapes directly through the surface?",
+    "subject": "waves_optics",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$\\sqrt{1-1/n^2}$",
+      "B": "$1/(2n)$",
+      "C": "$(1-\\sqrt{1-1/n^2})/2$",
+      "D": "$1/2$"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Divide the cone's solid angle by $4\\pi$. This gives $(1-\\cos\\theta_c)/2=(1-\\sqrt{1-1/n^2})/2$.",
+    "hints": [
+      "Only an upward cone of rays escapes.",
+      "The critical angle obeys $\\sin\\theta_c=1/n$. A cone subtends $2\\pi(1-\\cos\\theta_c)$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "15"
+      }
+    ]
+  },
+  {
+    "statement": "A lens 45 cm above a tank floor images a point on the floor 36 cm above the lens. Filling the tank to 40 cm depth shifts the image to 60 cm above the lens. Find the liquid's refractive index for paraxial rays.",
+    "subject": "waves_optics",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "1.33",
+      "B": "1.37",
+      "C": "1.40",
+      "D": "1.60"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Initially $1/f=1/45+1/36=1/20$. The new object distance is $1/(1/20-1/60)=30$ cm. Thus $5+40/n=30$ and $n=1.60$.",
+    "hints": [
+      "Find the lens focal length from the dry tank.",
+      "The effective object distance becomes $5+40/n$ cm."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "16"
+      }
+    ]
+  },
+  {
+    "statement": "A plant delivers 1000 MW continuously for 365 days at 30 percent efficiency. Estimate the minimum tonnes of uranium-235 consumed at 200 MeV per fission. Use $1$ eV $=1.60\\times10^{-19}$ J and $6.02\\times10^{23}$ nuclei per 235 g.",
+    "subject": "modern_physics",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "0.385",
+      "B": "1.28",
+      "C": "3.85",
+      "D": "12.8"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The required heat is $10^9(365)(86400)/0.30=1.0512\\times10^{17}$ J. That requires about $3.285\\times10^{27}$ nuclei. Multiplying the mole count by 235 g gives about 1.28 tonnes.",
+    "hints": [
+      "Convert the electrical energy to required thermal energy.",
+      "One fission releases $3.2\\times10^{-11}$ J."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "18"
+      }
+    ]
+  },
+  {
+    "statement": "Two equal coherent slits 1 mm apart illuminate a screen 1 m away with 600 nm light. Near the center, what is the closest spacing in mm of two points at 75 percent of peak intensity? Ignore the diffraction envelope.",
+    "subject": "waves_optics",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "0.1",
+      "B": "0.2",
+      "C": "0.45",
+      "D": "0.9"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The period is $\\lambda D/d=0.6$ mm. The nearest points straddle a peak at phases $\\pm\\pi/6$, so their separation is $\\beta/3=0.2$ mm.",
+    "hints": [
+      "Find the fringe period $\\beta$.",
+      "Use $I/I_{\\max}=\\cos^2(\\pi x/\\beta)$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "19"
+      }
+    ]
+  },
+  {
+    "statement": "A projectile rises to height $H$, then bounces elastically off a smooth vertical wall. It lands at launch level directly below its apex. Neglect drag. At what height does it hit the wall?",
+    "subject": "mechanics",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$3H/4$",
+      "B": "$2H/3$",
+      "C": "$H/2$",
+      "D": "$4H/5$"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The hit occurs halfway through the descent in time. Since the vertical fall from the apex grows as time squared, it has dropped $H/4$, leaving height $3H/4$.",
+    "hints": [
+      "The wall reverses only the horizontal velocity.",
+      "The elapsed times from apex to wall and wall to landing are equal."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "20"
+      }
+    ]
+  },
+  {
+    "statement": "A sliding block slows from $2v$ to $v$ across a rough horizontal platform. If the platform now accelerates upward at $4g$, what initial speed relative to it gives final speed $v$ over the same distance?",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$2v$",
+      "B": "$3v$",
+      "C": "$4v$",
+      "D": "$5v$"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The normal force becomes $5mg$. The squared-speed loss becomes $5(4v^2-v^2)=15v^2$. Adding the final $v^2$ gives starting speed $4v$.",
+    "hints": [
+      "Upward acceleration increases the normal force.",
+      "The loss in squared speed scales with friction force."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "21"
+      }
+    ]
+  },
+  {
+    "statement": "A solid sphere of radius $R$ has positive volume charge density proportional to distance from its center. How does electric field magnitude scale inside and outside the sphere?",
+    "subject": "electromagnetism",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Inside as $r$, outside as $1/r^2$",
+      "B": "Inside as $r^3$, outside as $1/r$",
+      "C": "Zero inside, outside as $1/r^2$",
+      "D": "Inside as $r^2$, outside as $1/r^2$"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Inside, enclosed charge scales as $r^4$. Dividing by the Gaussian area gives $E$ proportional to $r^2$. Outside, enclosed charge is fixed and the field falls as $1/r^2$.",
+    "hints": [
+      "Apply Gauss's law to concentric spheres.",
+      "The charge in a shell is proportional to $r^3dr$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "22"
+      }
+    ]
+  },
+  {
+    "statement": "On a smooth horizontal rod of length $L$, $n$ identical beads of mass $m$ and radius $r$ collide elastically with one another and the fixed ends. Initially only one moves at speed $v$. For $L>2nr$, find the long-time mean outward force on each end.",
+    "subject": "mechanics",
+    "difficulty": 5,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$mv^2/L$",
+      "B": "$mv^2/(L-2nr)$",
+      "C": "$2mv^2/(L-2nr)$",
+      "D": "$nmv^2/L$"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The free length is $L-2nr$. Consecutive impacts at one end are separated by $2(L-2nr)/v$ and each transfers $2mv$. Dividing gives $mv^2/(L-2nr)$.",
+    "hints": [
+      "An elastic equal-mass collision passes the moving velocity to the next bead.",
+      "Only the gaps contribute to the travel time of the moving velocity."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "25"
+      }
+    ]
+  },
+  {
+    "statement": "Two stars with mass ratio 2 to 1 orbit each other in circles 3 AU apart every 2 years. Using solar units, how many solar masses does the lighter star have?",
+    "subject": "gravitation",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "2.25",
+      "B": "1.25",
+      "C": "2.50",
+      "D": "4.50"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The total mass is $27/4=6.75$ solar masses. The lighter star has one third of this, or 2.25.",
+    "hints": [
+      "Kepler's law for the relative orbit gives the total mass.",
+      "In AU and years the total in solar masses is $a^3/T^2$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "28"
+      }
+    ]
+  },
+  {
+    "statement": "A uniform cylindrical electron beam of radius $R$ carries current magnitude $I$ at speed $c$. A proton of mass $M$ and charge $e$ oscillates transversely inside it. Ignoring magnetic effects, find the squared angular frequency.",
+    "subject": "electromagnetism",
+    "difficulty": 5,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$eI/(2\\pi\\epsilon_0 McR^2)$",
+      "B": "$eI/(\\pi\\epsilon_0 McR^2)$",
+      "C": "$eI/(4\\pi\\epsilon_0 McR^2)$",
+      "D": "$2eI/(\\pi\\epsilon_0 McR^2)$"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "At radius $s<R$, the enclosed charge fraction is $s^2/R^2$. The inward field is $Is/(2\\pi\\epsilon_0 c R^2)$. Equating $eE=M\\omega^2s$ gives the squared angular frequency $eI/(2\\pi\\epsilon_0 McR^2)$.",
+    "hints": [
+      "The beam charge magnitude per unit length is $I/c$.",
+      "Use a cylindrical Gaussian surface inside the beam."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "31"
+      }
+    ]
+  },
+  {
+    "statement": "A thin cylindrical shell of radius $R$ carries uniform longitudinal current $I$ except for a narrow axial slit of width $w$ much smaller than $R$. What is the leading magnetic field magnitude on the axis, far from the ends?",
+    "subject": "electromagnetism",
+    "difficulty": 5,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Zero",
+      "B": "$\\mu_0 Iw/(2\\pi R^2)$",
+      "C": "$\\mu_0 Iw/(4\\pi^2R^2)$",
+      "D": "$\\mu_0 I/(2\\pi R)$"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The remaining field equals the missing wire's field in magnitude. At distance $R$ it is $\\mu_0[Iw/(2\\pi R)]/(2\\pi R)=\\mu_0 Iw/(4\\pi^2R^2)$.",
+    "hints": [
+      "A complete uniform shell gives zero field on its axis.",
+      "Model the missing strip as a line current of magnitude $Iw/(2\\pi R)$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "32"
+      }
+    ]
+  },
+  {
+    "statement": "A DC supply feeds two parallel branches, each listed from positive to negative terminal. One has $R$ then $3R$, the other $4R$ then $2R$. A switch links their midpoints through an ideal initially unenergized inductor. The steady current through $3R$ after closure is 20 mA. What was it immediately after closure in mA?",
+    "subject": "electromagnetism",
+    "difficulty": 5,
+    "problem_type": "mcq",
+    "options": {
+      "A": "0",
+      "B": "16",
+      "C": "25",
+      "D": "32"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "With steady midpoints joined, $3R$ sees 0.6 of supply voltage $V$, so $0.2V/R=20$ mA. Initially its branch current is $V/(4R)=25$ mA.",
+    "hints": [
+      "The link initially carries no current and eventually shorts the midpoints.",
+      "At steady state the two series sections have equivalent resistances $0.8R$ and $1.2R$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "33"
+      }
+    ]
+  },
+  {
+    "statement": "A projectile leaves Earth vertically at 10.0 km/s. Ignore rotation and air. Use $R=6400$ km and surface gravity 9.8 m/s$^2$. What maximum altitude in km does it reach?",
+    "subject": "gravitation",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "5100",
+      "B": "15600",
+      "C": "25200",
+      "D": "1630"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Equating $v^2/2$ to $gR[1-R/(R+h)]$ gives $h=Rv^2/(2gR-v^2)$. Using $g=0.0098$ km/s$^2$ gives about 25157 km.",
+    "hints": [
+      "Gravitational acceleration decreases appreciably during the climb.",
+      "Use $GM=gR^2$ in the energy equation."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "34"
+      }
+    ]
+  },
+  {
+    "statement": "A small sphere starts from rest under gravity and linear drag. Its terminal speed is 5.00 cm/s. Neglect buoyancy and take $g=9.8$ m/s$^2$. How many milliseconds to reach 90 percent of terminal speed?",
+    "subject": "fluids",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "3.22",
+      "B": "5.10",
+      "C": "10.2",
+      "D": "11.7"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The solution is $v/v_t=1-e^{-gt/v_t}$. Setting the remaining fraction to 0.10 gives $t=(0.05/9.8)\\ln10=0.01175$ s.",
+    "hints": [
+      "The shortfall from terminal speed decays exponentially.",
+      "The time constant is $v_t/g$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "35"
+      }
+    ]
+  },
+  {
+    "statement": "A positive point charge $Q$ approaches the center of a fixed flat circular disk along its axis from just above. What limit does the magnitude of electric flux through the disk approach?",
+    "subject": "electromagnetism",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$Q/\\epsilon_0$",
+      "B": "$Q/(4\\epsilon_0)$",
+      "C": "$Q/(2\\epsilon_0)$",
+      "D": "Zero"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The charge emits total flux $Q/\\epsilon_0$ uniformly in solid angle. The disk approaches $2\\pi$ steradians out of $4\\pi$, intercepting half the flux.",
+    "hints": [
+      "Think about the solid angle seen by the charge.",
+      "From very close, the disk spans nearly a hemisphere."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "36"
+      }
+    ]
+  },
+  {
+    "statement": "An ideal supply feeds a uniform potentiometer of resistance $R$. A load from its midpoint to its lower terminal changes from $R$ to $2R$. By what factor does the load voltage change?",
+    "subject": "electromagnetism",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "5/4",
+      "B": "7/5",
+      "C": "8/9",
+      "D": "10/9"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The divider gives initial voltage fraction $(1/3)/(1/2+1/3)=2/5$. The final fraction is $(2/5)/(1/2+2/5)=4/9$. Their ratio is $10/9$.",
+    "hints": [
+      "The load is parallel to the lower half of the potentiometer.",
+      "The lower equivalent resistance changes from $R/3$ to $2R/5$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "38"
+      }
+    ]
+  },
+  {
+    "statement": "A 2 kg block at rest at equilibrium is attached to a 1200 N/m spring on a smooth table. A 1 kg block moving at 6 m/s in negative $x$ sticks to it at $t=0$. Find $x(t)$ in meters with time in seconds.",
+    "subject": "shm",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$0.1\\sin(20t)$",
+      "B": "$-0.1\\cos(20t)$",
+      "C": "$-0.3\\sin(20t)$",
+      "D": "$-0.1\\sin(20t)$"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The shared velocity is $-6/3=-2$ m/s and $\\omega=\\sqrt{1200/3}=20$ rad/s. Thus $x=(v_0/\\omega)\\sin(\\omega t)=-0.1\\sin(20t)$.",
+    "hints": [
+      "Conserve momentum during impact.",
+      "The oscillating mass is 3 kg and the initial displacement is zero."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "39"
+      }
+    ]
+  },
+  {
+    "statement": "Two large parallel glass slides are held together by a thin water film of area $A$ and thickness $d$. The contact angle is zero and surface tension is $T$. Neglect edge forces and in-plane curvature. Estimate the separating force.",
+    "subject": "fluids",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$TA/d$",
+      "B": "$4TA/d$",
+      "C": "$2TA/d$",
+      "D": "$8TA/d$"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The pressure deficit is $T/(d/2)=2T/d$. Multiplication by the film area yields $2TA/d$.",
+    "hints": [
+      "The edge meniscus spans the gap as a semicircle.",
+      "Use the Laplace pressure with one radius $d/2$ and the other effectively infinite."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "40"
+      }
+    ]
+  },
+  {
+    "statement": "A liquid flows steadily at rate $Q$ through a capillary from absolute pressure 2 atm to 1 atm. With the same fluid in laminar flow, double the radius and length and change the inlet to 4 atm. The outlet remains at 1 atm. Find the new rate.",
+    "subject": "fluids",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$24Q$",
+      "B": "$16Q$",
+      "C": "$8Q$",
+      "D": "$4Q$"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The pressure drop triples, radius contributes a factor of 16 and length halves the flow. The net factor is $3(16)/2=24$.",
+    "hints": [
+      "Use the pressure drop across the tube.",
+      "Poiseuille flow is proportional to $r^4\\Delta P/L$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "41"
+      }
+    ]
+  },
+  {
+    "statement": "A uniform rod of area $A$ and Young modulus $Y$ is accelerated along its length by a steady push $F$ on one end over a smooth surface. After transients, find the mean compressive strain magnitude.",
+    "subject": "mechanics",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$F/(AY)$",
+      "B": "$F/(2AY)$",
+      "C": "$3F/(2AY)$",
+      "D": "$2F/(AY)$"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The average internal force is $F/2$. Dividing by area gives mean stress $F/(2A)$ and dividing again by $Y$ gives the mean strain.",
+    "hints": [
+      "Each cross section accelerates only the portion ahead of it.",
+      "Internal force varies linearly from $F$ to zero."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "42"
+      }
+    ]
+  },
+  {
+    "statement": "A circular ring of radius $r$ sits in a spatially uniform axial magnetic field changing at rate of magnitude $b$. Find the induced tangential electric field magnitude on the ring.",
+    "subject": "electromagnetism",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$rb$",
+      "B": "$r^2b$",
+      "C": "$rb/2$",
+      "D": "$2rb$"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Symmetry gives uniform tangential magnitude. Setting $2\\pi rE=\\pi r^2b$ gives $E=rb/2$.",
+    "hints": [
+      "Use Faraday's law around the ring.",
+      "The flux changes at rate $\\pi r^2b$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "43"
+      }
+    ]
+  },
+  {
+    "statement": "A 15 V battery is connected at time zero to an initially unenergized series circuit with 5 H and 10 ohms. What is $I(0.5\\,\\mathrm{s})/I(1.0\\,\\mathrm{s})$? Here $e$ is Euler's number.",
+    "subject": "electromagnetism",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$1/e$",
+      "B": "$e/(e-1)$",
+      "C": "$e/(e+1)$",
+      "D": "$1/2$"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The time constant is 0.5 s. The ratio $(1-e^{-1})/(1-e^{-2})$ simplifies to $1/(1+e^{-1})=e/(e+1)$.",
+    "hints": [
+      "The time constant is $L/R$.",
+      "Use the current fraction $1-e^{-t/\\tau}$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "44"
+      }
+    ]
+  },
+  {
+    "statement": "A thin insulating rod of length $L$ carries uniformly distributed charge $q>0$. It spins at $f$ revolutions per second about a perpendicular axis through its midpoint. Find its magnetic moment magnitude.",
+    "subject": "electromagnetism",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$\\pi qfL^2/12$",
+      "B": "$\\pi qfL^2/6$",
+      "C": "$\\pi qfL^2/3$",
+      "D": "$\\pi qfL^2$"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "Integrate $\\pi f x^2(q/L)\\,dx$ between $-L/2$ and $L/2$. The integral of $x^2$ is $L^3/12$, giving $\\pi qfL^2/12$.",
+    "hints": [
+      "A small charge element acts as a loop with current $f\\,dq$.",
+      "At distance $x$ from the axis its loop area is $\\pi x^2$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "45"
+      }
+    ]
+  },
+  {
+    "statement": "Two coplanar concentric wire loops have radii $r$ and $R$ with $r$ much smaller than $R$. How does their mutual inductance scale?",
+    "subject": "electromagnetism",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$r/R$",
+      "B": "$r^2/R$",
+      "C": "$R^2/r$",
+      "D": "$r^2/R^2$"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "For current $I$, the field is approximately $\\mu_0 I/(2R)$. Multiply by $\\pi r^2$ and divide by $I$ to get mutual inductance proportional to $r^2/R$.",
+    "hints": [
+      "Pass current through the larger loop.",
+      "Its central field is nearly uniform over the small loop."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "46"
+      }
+    ]
+  },
+  {
+    "statement": "A material in air has a critical angle of 45 degrees for internal reflection. What is the Brewster angle in degrees for a ray entering it from air?",
+    "subject": "waves_optics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "54.74",
+      "B": "35.26",
+      "C": "25.26",
+      "D": "44.74"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The index is $1/\\sin45^\\circ=\\sqrt{2}$. Its inverse tangent gives $\\theta_B=54.74^\\circ$.",
+    "hints": [
+      "Use the critical angle to infer the refractive index.",
+      "For incidence from air, $\\tan\\theta_B=n$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2022 61",
+        "source_problem": "48"
+      }
+    ]
+  },
+  {
+    "statement": "Which combination of light speed $c$, Planck's constant $h$ and gravitational constant $G$ has dimensions of time?",
+    "subject": "experimental_physics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$\\sqrt{Gh/c^3}$",
+      "B": "$\\sqrt{Gh/c}$",
+      "C": "$\\sqrt{h/(Gc)}$",
+      "D": "$\\sqrt{Gh/c^5}$"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Dividing $Gh$ by $c^5$ removes length and leaves $T^2$. A square root gives time.",
+    "hints": [
+      "Cancel mass by combining $G$ and $h$.",
+      "Their product has dimensions $L^5T^{-3}$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2020 61",
+        "source_problem": "1"
+      }
+    ]
+  },
+  {
+    "statement": "A uniform solid cylinder of length $l$ and radius $R$ is capped with a solid hemisphere of the same material and radius. For rotation about their common symmetry axis, what is $K^2/R^2$ where $K$ is radius of gyration?",
+    "subject": "mechanics",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$(15l+8R)/(5(3l+2R))$",
+      "B": "$(15l+8R)/(10(3l+2R))$",
+      "C": "$(3l+2R)/(15l+8R)$",
+      "D": "$1/2$"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The normalized inertia is the mass-weighted mean $[(3l)/2+(2R)(2/5)]/(3l+2R)$. Multiplying top and bottom by ten gives $(15l+8R)/(10(3l+2R))$.",
+    "hints": [
+      "The masses are proportional to $3l$ and $2R$.",
+      "Use inertia factors $1/2$ for a cylinder and $2/5$ for a hemisphere."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2020 61",
+        "source_problem": "2"
+      }
+    ]
+  },
+  {
+    "statement": "For a spherical planet of uniform density $\\rho$, at what rotation period does a loose equatorial stone just lose contact with the surface?",
+    "subject": "gravitation",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$\\sqrt{\\pi/(3G\\rho)}$",
+      "B": "$\\sqrt{5\\pi/(G\\rho)}$",
+      "C": "$\\sqrt{3\\pi/(G\\rho)}$",
+      "D": "$\\sqrt{5\\pi/(3G\\rho)}$"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Canceling $R$ gives $\\omega^2=4\\pi G\\rho/3$. Using $T=2\\pi/\\omega$ gives $T=\\sqrt{3\\pi/(G\\rho)}$.",
+    "hints": [
+      "At the threshold gravity provides the full centripetal acceleration.",
+      "Substitute $M=4\\pi R^3\\rho/3$ into $\\omega^2R=GM/R^2$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2020 61",
+        "source_problem": "3"
+      }
+    ]
+  },
+  {
+    "statement": "An initially stationary 10 kg body breaks into 3 kg and 7 kg pieces with total kinetic energy 1680 J. What is their relative speed in m/s?",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "40",
+      "B": "50",
+      "C": "70",
+      "D": "80"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "Solving gives $p=84$ kg m/s. Their opposite speeds are 28 and 12 m/s, so the separation speed is 40 m/s.",
+    "hints": [
+      "The fragments have equal and opposite momenta.",
+      "With momentum magnitude $p$, energy is $(p^2/2)(1/3+1/7)$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2020 61",
+        "source_problem": "4"
+      }
+    ]
+  },
+  {
+    "statement": "A projectile leaves an uphill slope at angle $\\alpha$ above horizontal. The slope makes angle $\\beta$ above horizontal. With no drag, when will its velocity be horizontal as it hits the slope again?",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$\\tan\\alpha=2\\tan\\beta$",
+      "B": "$\\sin\\alpha=2\\sin\\beta$",
+      "C": "$\\tan\\alpha=4\\tan\\beta$",
+      "D": "$\\alpha=2\\beta$"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "Vertical speed decreases uniformly to zero, averaging half its initial value. Hence the slope to the apex is $\\tan\\beta=(1/2)\\tan\\alpha$.",
+    "hints": [
+      "The projectile must hit at its apex.",
+      "Compare average vertical speed to constant horizontal speed on the way up."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2020 61",
+        "source_problem": "5"
+      }
+    ]
+  },
+  {
+    "statement": "Starting at a turning point, a harmonic oscillator travels $a$ during the first second and $b$ during the next second without reversing. Express its amplitude in terms of $a$ and $b$.",
+    "subject": "shm",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$2a^2/(3a-b)$",
+      "B": "$3a^2/(3a-2b)$",
+      "C": "$2a^2/(2a-b)$",
+      "D": "$(a+b)/2$"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The double-angle identity gives $a+b=2a(1+\\cos\\omega)=4a-2a^2/A$. Rearranging yields $A=2a^2/(3a-b)$.",
+    "hints": [
+      "Use $x=A\\cos(\\omega t)$ with time in seconds.",
+      "Write $a=A(1-\\cos\\omega)$ and $a+b=A(1-\\cos2\\omega)$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2020 61",
+        "source_problem": "6"
+      }
+    ]
+  },
+  {
+    "statement": "On a circle of radius $R$ a particle has kinetic energy $K=as^2$ at arc distance $s>0$, with $a>0$. Find the magnitude of the net force.",
+    "subject": "mechanics",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$2as$",
+      "B": "$2as^2/R$",
+      "C": "$2as(1+s/R)$",
+      "D": "$2as\\sqrt{1+(s/R)^2}$"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The force components are $2as$ tangentially and $2as^2/R$ inward. Combining them in quadrature gives $2as\\sqrt{1+(s/R)^2}$.",
+    "hints": [
+      "Differentiate energy with respect to arc distance for the tangential force.",
+      "The normal component is $2K/R$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2020 61",
+        "source_problem": "7"
+      }
+    ]
+  },
+  {
+    "statement": "Water of density 1000 kg/m$^3$ moves at 1 m/s at pressure 2000 Pa in a horizontal pipe with area 10 square centimeters. Ignoring losses, what pressure in Pa occurs where the area is 5 square centimeters?",
+    "subject": "fluids",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "1500",
+      "B": "2000",
+      "C": "3500",
+      "D": "500"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The speed doubles to 2 m/s. The pressure drop is $1000(2^2-1^2)/2=1500$ Pa, leaving 500 Pa.",
+    "hints": [
+      "Use continuity to find the new speed.",
+      "For a level pipe, $P+\\rho v^2/2$ stays constant."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2020 61",
+        "source_problem": "8"
+      }
+    ]
+  },
+  {
+    "statement": "Mixing one part water A with two parts B gives 52 degrees Celsius. One part B with two C gives 40, and one C with two A gives 34. Assuming equal heat capacities per part and no losses, what temperature in degrees Celsius results from equal parts A, B and C?",
+    "subject": "thermodynamics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "40",
+      "B": "42",
+      "C": "38",
+      "D": "45"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "Adding $A+2B=156$, $B+2C=120$ and $C+2A=102$ gives $3(A+B+C)=378$. The required mean is $378/9=42$.",
+    "hints": [
+      "Represent each final temperature by a weighted mean.",
+      "Add the three equations before solving for any individual temperature."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2020 61",
+        "source_problem": "9"
+      }
+    ]
+  },
+  {
+    "statement": "Equal charges $q$ occupy the eight vertices of a cube of side $L$. Estimate the net force on one in units of $kq^2/L^2$, where $k$ is Coulomb's constant.",
+    "subject": "electromagnetism",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "1.90",
+      "B": "3.00",
+      "C": "3.29",
+      "D": "4.83"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "In the specified units one component is $1+1/\\sqrt{2}+1/(3\\sqrt{3})$. Multiplying by $\\sqrt{3}$ gives the magnitude 3.29.",
+    "hints": [
+      "The net force is along a body diagonal.",
+      "One Cartesian component receives contributions from one edge, two face diagonals and one body diagonal."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2020 61",
+        "source_problem": "10"
+      }
+    ]
+  },
+  {
+    "statement": "A cell balances at 250 cm on a potentiometer with an open circuit and at 225 cm when shunted by 7.5 ohms. With a 20 ohm shunt instead, what is the approximate balance length in cm?",
+    "subject": "electromagnetism",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "240",
+      "B": "236",
+      "C": "232",
+      "D": "230"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The first load gives $r=7.5(250/225-1)=0.833$ ohm. The new length is $250(20)/(20+0.833)=240$ cm.",
+    "hints": [
+      "Balance length is proportional to terminal voltage.",
+      "For load $R$ and internal resistance $r$, the length ratio is $R/(R+r)$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2020 61",
+        "source_problem": "11"
+      }
+    ]
+  },
+  {
+    "statement": "One mole of ideal gas with heat capacity ratio $5/3$ is mixed with two moles of another ideal gas with ratio $7/5$. Find the mixture's heat capacity ratio.",
+    "subject": "thermodynamics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "1.50",
+      "B": "1.46",
+      "C": "1.49",
+      "D": "1.53"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "Total $C_V=(1.5+2(2.5))R=6.5R$. Adding $3R$ gives $C_P=9.5R$, so $\\gamma=9.5/6.5\\approx1.46$.",
+    "hints": [
+      "Add heat capacities before taking the ratio.",
+      "Each molar constant-volume capacity is $R/(\\gamma-1)$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2020 61",
+        "source_problem": "12"
+      }
+    ]
+  },
+  {
+    "statement": "A fixed amount of ideal gas follows the path $PT^3=$ constant. Find $(1/V)dV/dT$ along this path, with $T$ absolute.",
+    "subject": "thermodynamics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$1/T$",
+      "B": "$2/T$",
+      "C": "$3/T$",
+      "D": "$4/T$"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Pressure varies as $T^{-3}$, so volume varies as $T^4$. Its logarithmic derivative is $4/T$.",
+    "hints": [
+      "Express pressure in terms of temperature.",
+      "Use $V=nRT/P$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2020 61",
+        "source_problem": "13"
+      }
+    ]
+  },
+  {
+    "statement": "A current $I$ enters a semicircle of radius $R$ along one semi-infinite tangent and exits along a parallel semi-infinite tangent, forming a hairpin. Find the magnetic field magnitude at the arc center in units of $\\mu_0 I/(4\\pi R)$.",
+    "subject": "electromagnetism",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$2+\\pi$",
+      "B": "$\\pi$",
+      "C": "$2\\pi$",
+      "D": "$\\pi-2$"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "Each straight section contributes one unit. The half circle supplies $\\mu_0 I/(4R)$ or $\\pi$ units. All point the same way, giving $2+\\pi$.",
+    "hints": [
+      "Apply the right-hand rule separately to the three pieces.",
+      "A semi-infinite tangent contributes half the field of an infinite wire."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2020 61",
+        "source_problem": "14"
+      }
+    ]
+  },
+  {
+    "statement": "Uniform positive charge $q$ lies on the upper semicircle of radius $R$ centered at the origin. Find the vertical field component at the origin, with upward positive and Coulomb constant $k$.",
+    "subject": "electromagnetism",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$-2kq/(\\pi R^2)$",
+      "B": "$2kq/(\\pi R^2)$",
+      "C": "$-kq/R^2$",
+      "D": "Zero"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "Each element supplies $-k\\sin\\theta\\,dq/R^2$ vertically. The sine integrates to two from zero to $\\pi$, giving $-2kq/(\\pi R^2)$.",
+    "hints": [
+      "The horizontal components cancel in pairs.",
+      "For polar angle $\\theta$, use $dq=q\\,d\\theta/\\pi$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2020 61",
+        "source_problem": "15"
+      }
+    ]
+  },
+  {
+    "statement": "A current is $i(t)=a\\cos(\\omega t)+b\\sin(\\omega t)$ for positive $a,b$. Find the rms current over a full cycle.",
+    "subject": "electromagnetism",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$(a+b)/\\sqrt{2}$",
+      "B": "$\\sqrt{ab/2}$",
+      "C": "$\\sqrt{(a^2+b^2)/2}$",
+      "D": "$\\sqrt{a^2+b^2}$"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Each squared trigonometric factor averages to one half. Thus $\\langle i^2\\rangle=(a^2+b^2)/2$ and its square root gives the rms value.",
+    "hints": [
+      "Square the instantaneous current before averaging.",
+      "The cross term has zero mean."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2020 61",
+        "source_problem": "16"
+      }
+    ]
+  },
+  {
+    "statement": "Place charges $+q,-q,+q,-q,\\ldots$ at $a,2a,3a,4a,\\ldots$ on the positive axis. What is the origin potential in units of $kq/a$, using the limit of finite chains?",
+    "subject": "electromagnetism",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Zero",
+      "B": "$\\ln2$",
+      "C": "$1/\\ln2$",
+      "D": "It diverges"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The dimensionless sum is $1-1/2+1/3-1/4+\\cdots$. Evaluating the logarithm series at $x=1$ gives $\\ln2$.",
+    "hints": [
+      "Potentials add as scalars with the sign of the charge.",
+      "Recognize the series expansion of $\\ln(1+x)$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2020 61",
+        "source_problem": "17"
+      }
+    ]
+  },
+  {
+    "statement": "Neon-23 undergoes beta-minus decay to sodium-23. The neutral atomic masses are 22.994466 u and 22.989770 u. Neglect recoil, binding corrections and neutrino mass. For $1$ u $=931.5$ MeV/$c^2$, find the endpoint electron kinetic energy in MeV.",
+    "subject": "modern_physics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "4.374",
+      "B": "3.862",
+      "C": "2.187",
+      "D": "1.931"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The available energy is $(22.994466-22.989770)(931.5)=4.374$ MeV. The electron approaches this limit as the antineutrino energy approaches zero.",
+    "hints": [
+      "Atomic masses account for the extra electron in the daughter atom.",
+      "For beta-minus decay subtract the two neutral atomic masses directly."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2020 61",
+        "source_problem": "18"
+      }
+    ]
+  },
+  {
+    "statement": "In a double-slit experiment equal in-phase slits are 2.5 mm apart. A screen 1.20 m away receives 600 nm light. Ignoring the diffraction envelope, how many micrometers from the central peak does intensity first reach one quarter of maximum?",
+    "subject": "waves_optics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "24",
+      "B": "48",
+      "C": "96",
+      "D": "120"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The fringe spacing is $600\\times10^{-9}(1.20)/0.0025=288$ micrometers. The first phase is $\\pi/3$, giving $x=\\beta/3=96$ micrometers.",
+    "hints": [
+      "Calculate the spacing $\\beta$ between adjacent bright fringes.",
+      "Solve $\\cos^2(\\pi x/\\beta)=1/4$ for the first positive $x$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2020 61",
+        "source_problem": "19"
+      }
+    ]
+  },
+  {
+    "statement": "Current through resistance $R$ decays exponentially, halving every $\\Delta t$. If total transported charge is $Q$, what heat is dissipated over the entire decay?",
+    "subject": "electromagnetism",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$Q^2R/(2\\Delta t)$",
+      "B": "$Q^2R\\ln2/\\Delta t$",
+      "C": "$Q^2R\\ln2/(2\\Delta t)$",
+      "D": "$Q^2R/(4\\Delta t)$"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The heat integral of $RI^2$ from zero to infinity equals $RI_0^2/(2\\lambda)$. Replacing $I_0$ by $Q\\lambda$ gives $Q^2R\\ln2/(2\\Delta t)$.",
+    "hints": [
+      "Write $I=I_0e^{-\\lambda t}$ with $\\lambda=\\ln2/\\Delta t$.",
+      "Integrating the current gives $Q=I_0/\\lambda$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2020 61",
+        "source_problem": "20"
+      }
+    ]
+  },
+  {
+    "statement": "A source of emf $E$ is connected to an unenergized series combination of $L$ and $R$. What charge flows through the source in the first time constant? Use $e$ for Euler's number.",
+    "subject": "electromagnetism",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$EL/(eR^2)$",
+      "B": "$EL/(eR)$",
+      "C": "$EL/R^2$",
+      "D": "$eEL/R^2$"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The integral gives $(E/R)[\\tau-\\tau(1-e^{-1})]=E\\tau/(eR)$. Substituting the time constant yields $EL/(eR^2)$.",
+    "hints": [
+      "Write $\\tau=L/R$.",
+      "Integrate $I=(E/R)(1-e^{-t/\\tau})$ up to $\\tau$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2020 61",
+        "source_problem": "21"
+      }
+    ]
+  },
+  {
+    "statement": "A sample has uranium-238 and uranium-235 in mass ratio 140 to 1. Their half-lives are 4.5 and 0.70 billion years respectively. What percentage of total activity is due to uranium-238?",
+    "subject": "modern_physics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "99.3",
+      "B": "50.3",
+      "C": "95.6",
+      "D": "4.4"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The activity ratio is $140(235/238)(0.70/4.5)\\approx21.5$. The uranium-238 share is therefore $21.5/22.5\\approx95.6$ percent.",
+    "hints": [
+      "Convert the mass ratio to a nucleus count ratio.",
+      "Activity is proportional to count divided by half-life."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2020 61",
+        "source_problem": "22"
+      }
+    ]
+  },
+  {
+    "statement": "A thin equiconvex lens of index 1.5 and focal length 25 cm in air covers a deep water column of index $4/3$. Its upper face is in air, lower face in water. How far below the lens in cm do vertical parallel rays focus?",
+    "subject": "waves_optics",
+    "difficulty": 5,
+    "problem_type": "mcq",
+    "options": {
+      "A": "25",
+      "B": "37.5",
+      "C": "50",
+      "D": "100"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The lensmaker formula in air gives $R=25$ cm. The combined power is $2/(3R)$. Divide the outgoing index $4/3$ by that power to get $2R=50$ cm.",
+    "hints": [
+      "Determine the curvature radius from the focal length in air.",
+      "The two surface powers add to $(1.5-1)/R+(1.5-4/3)/R$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2020 61",
+        "source_problem": "23"
+      }
+    ]
+  },
+  {
+    "statement": "The longest-wavelength line of hydrogen's Lyman series just ejects electrons from a metal. Find its threshold frequency in units of $10^{15}$ Hz. Use $E_n=-13.6/n^2$ eV and $h=4.14\\times10^{-15}$ eV s.",
+    "subject": "modern_physics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "3.83",
+      "B": "4.33",
+      "C": "2.46",
+      "D": "1.86"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The photon energy is $13.6(1-1/4)=10.2$ eV. At threshold $f=10.2/h=2.46\\times10^{15}$ Hz.",
+    "hints": [
+      "Choose the lowest-energy transition ending at $n=1$.",
+      "Convert the energy of the $2$ to $1$ transition to frequency."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2020 61",
+        "source_problem": "24"
+      }
+    ]
+  },
+  {
+    "statement": "A spherical ice ball at its melting point absorbs heat at constant power $k$ per unit area. With ice density $\\rho$ and latent heat per mass $L$, what happens to its radius $r$ while it melts?",
+    "subject": "thermodynamics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$dr/dt=-kr/(\\rho L)$",
+      "B": "$dr/dt=-k/(2\\rho L)$",
+      "C": "$dr/dt=-k/(\\rho L)$",
+      "D": "$dr/dt=-3k/(\\rho L)$"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The heat balance is $4\\pi r^2k=-4\\pi r^2\\rho L\\,dr/dt$. The area cancels, so radius falls linearly at rate $k/(\\rho L)$.",
+    "hints": [
+      "Compare incoming heat to the latent heat for a thin layer.",
+      "Both the heating rate and mass per radial thickness contain the same area factor."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2021 61",
+        "source_problem": "1"
+      }
+    ]
+  },
+  {
+    "statement": "Three moles of ideal gas follow this cycle. Heat at constant volume from 100 to 200 K, expand at constant pressure to 600 K, cool at fixed volume to 300 K, then compress at constant pressure to 100 K. Find the net work by the gas in kJ using $R=8.31$ J/(mol K).",
+    "subject": "thermodynamics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "7.5",
+      "B": "5.0",
+      "C": "2.5",
+      "D": "0"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The sum is $3(8.31)[(600-200)+(100-300)]=4986$ J, approximately 5 kJ.",
+    "hints": [
+      "Isochoric steps contribute no work.",
+      "At constant pressure, work equals $nR\\Delta T$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2021 61",
+        "source_problem": "2"
+      }
+    ]
+  },
+  {
+    "statement": "For one mole of ideal gas the heat capacity along a quasistatic path is $C=C_V+\\alpha P/T$ with nonzero constant $\\alpha$. Which relation describes the path for a constant $A$?",
+    "subject": "thermodynamics",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$T=Ae^{-V/\\alpha}$",
+      "B": "$V=\\alpha T^2$",
+      "C": "$V=A/T$",
+      "D": "$T=Ae^{V/\\alpha}$"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Substitution leaves $dV=\\alpha\\,dT/T$. Integration gives $V=\\alpha\\ln T+$ a constant, hence $T=Ae^{V/\\alpha}$.",
+    "hints": [
+      "Subtract the internal energy increment from the heat supplied.",
+      "Use $(C-C_V)dT=P\\,dV$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2021 61",
+        "source_problem": "3"
+      }
+    ]
+  },
+  {
+    "statement": "Equal positive point charges lie at $x=0$ and $x=L$. How does the signed axial field vary while moving right between them?",
+    "subject": "electromagnetism",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Always positive with a minimum at the midpoint",
+      "B": "Increases linearly through zero",
+      "C": "Vanishes throughout",
+      "D": "Decreases from positive infinity through zero to negative infinity"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "As $x$ grows, the positive term weakens and the negative contribution grows in magnitude. The field vanishes at $L/2$ and diverges with opposite signs at the ends.",
+    "hints": [
+      "The two fields point in opposite directions between the charges.",
+      "Write the rightward component as $kQ[x^{-2}-(L-x)^{-2}]$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2021 61",
+        "source_problem": "5"
+      }
+    ]
+  },
+  {
+    "statement": "A stationary closed loop lies on the page above a long horizontal wire. Rightward current in the wire rises from zero to a peak, then falls to zero. Ignoring loop self-inductance, which induced current directions are seen from the front?",
+    "subject": "electromagnetism",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Clockwise then counterclockwise",
+      "B": "Counterclockwise then clockwise",
+      "C": "Always clockwise",
+      "D": "Always counterclockwise"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The increasing outward flux induces an inward field, requiring clockwise current. When the flux falls, counterclockwise current reinforces the outward field.",
+    "hints": [
+      "Use the right-hand rule above the wire.",
+      "The external magnetic field points out of the page."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2021 61",
+        "source_problem": "6"
+      }
+    ]
+  },
+  {
+    "statement": "A 2 megohm resistor and an unknown resistor are in series across an ideal 9 V supply. The same voltmeter reads 3 V across the first and 4.5 V across the second in separate measurements. What are the unknown resistance and meter resistance respectively in megohms?",
+    "subject": "electromagnetism",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "3 and 6",
+      "B": "2.5 and 6",
+      "C": "4 and 12",
+      "D": "4.5 and 6"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The first equation gives $B=4r/(2+r)$. Putting this in the second gives $4r/(6+r)=2$, so $r=6$ and $B=3$ megohms.",
+    "hints": [
+      "The meter is in parallel with whichever resistor it measures.",
+      "With resistances $B$ and $r$, the readings require $2r/(2+r)=B/2$ and $Br/(B+r)=2$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2021 61",
+        "source_problem": "7"
+      }
+    ]
+  },
+  {
+    "statement": "A compound microscope has objective and eyepiece powers of 100 and 20 diopters. Its angular magnification is 50 for a final image at the 25 cm near point. Increase lens separation by 2 cm and refocus to the same near point. Find the new magnification.",
+    "subject": "waves_optics",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "62",
+      "B": "50",
+      "C": "38",
+      "D": "25"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The objective magnification magnitude is $v/f_o-1$, so it increases by $2/1=2$. The overall gain is $2(6)=12$, increasing 50 to 62.",
+    "hints": [
+      "The eyepiece factor remains $1+25/5=6$.",
+      "The objective image distance increases by 2 cm while its focal length is 1 cm."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2021 61",
+        "source_problem": "8"
+      }
+    ]
+  },
+  {
+    "statement": "A thin cone has semi-vertical angle 15 degrees and slant length $L$. Uniform surface charge density $\\sigma>0$ covers the curved portion from slant distance $L/4$ to $L$ measured from the tip. Find the field magnitude at the tip.",
+    "subject": "electromagnetism",
+    "difficulty": 5,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$\\sigma\\ln2/(2\\epsilon_0)$",
+      "B": "$\\sigma\\ln2/(4\\epsilon_0)$",
+      "C": "$\\sigma\\ln2/(8\\epsilon_0)$",
+      "D": "$\\sigma\\ln2/(16\\epsilon_0)$"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The axial field is $\\sigma\\sin15^\\circ\\cos15^\\circ/(2\\epsilon_0)$ times the integral of $ds/s$ from $L/4$ to $L$. The product of sine and cosine is $1/4$ and the integral is $\\ln4$, giving $\\sigma\\ln2/(4\\epsilon_0)$.",
+    "hints": [
+      "Divide the cone into rings at slant distance $s$.",
+      "Ring area is $2\\pi s\\sin15^\\circ\\,ds$. Only the axial field adds."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2021 61",
+        "source_problem": "9"
+      }
+    ]
+  },
+  {
+    "statement": "A falling drop starts at rest with mass 2 g and collects stationary moisture at $12t^2$ grams per second for time $t$ in seconds. Neglect air resistance and buoyancy. With $g=9.8$ m/s$^2$, find its speed at 5 s in m/s.",
+    "subject": "mechanics",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "12.4",
+      "B": "49",
+      "C": "24.5",
+      "D": "9.8"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "Integrating the weight gives $mv=g(2t+t^4)$ with mass in grams. At 5 s the speed is $9.8(10+625)/(2+500)=12.4$ m/s.",
+    "hints": [
+      "The incoming moisture has zero initial momentum.",
+      "Use $d(mv)/dt=mg$ with $m=2+4t^3$ in grams."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2021 61",
+        "source_problem": "10"
+      }
+    ]
+  },
+  {
+    "statement": "A uniform thin rod of length $L$, density $\\rho$ and Young modulus $Y$ rotates in a horizontal plane about one end at angular speed $\\omega$. Find its small centrifugal extension.",
+    "subject": "mechanics",
+    "difficulty": 5,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$\\rho\\omega^2L^3/(6Y)$",
+      "B": "$\\rho\\omega^2L^3/(3Y)$",
+      "C": "$\\rho\\omega^2L^3/(2Y)$",
+      "D": "$\\rho\\omega^2L^3/Y$"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The local strain is $\\rho\\omega^2(L^2-x^2)/(2Y)$. Integrating it over the length yields $\\rho\\omega^2L^3/(3Y)$.",
+    "hints": [
+      "Tension at distance $x$ supplies centripetal force to the material farther out.",
+      "Integrate $\\rho A\\omega^2s\\,ds$ from $x$ to $L$ to obtain the local tension."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2021 61",
+        "source_problem": "12"
+      }
+    ]
+  },
+  {
+    "statement": "A particle oscillates in a double potential well at energy just above the central barrier. The right well is deeper. Comparing the two local maxima of momentum magnitude versus position, what is true?",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "The right maximum is higher and momentum magnitude stays positive at the barrier",
+      "B": "The left maximum is higher",
+      "C": "The two maxima are equal",
+      "D": "Momentum vanishes at the central barrier"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The deeper right well has smaller potential and hence larger kinetic energy. At the barrier $E>V$, so the particle passes with nonzero momentum.",
+    "hints": [
+      "Use mechanical energy conservation.",
+      "Momentum magnitude is $\\sqrt{2m(E-V)}$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2021 61",
+        "source_problem": "13"
+      }
+    ]
+  },
+  {
+    "statement": "A long hollow cylindrical shell of radius 0.50 m carries 2 A uniformly along its length. For $\\mu_0=4\\pi\\times10^{-7}$ in SI units, estimate the inward magnetic pressure in Pa.",
+    "subject": "electromagnetism",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$2.55\\times10^{-3}$",
+      "B": "$2.05\\times10^{-5}$",
+      "C": "$5.10\\times10^{-7}$",
+      "D": "$2.55\\times10^{-7}$"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Ampere's law gives $B=\\mu_0 I/(2\\pi R)=8\\times10^{-7}$ T. Squaring and dividing by $2\\mu_0$ gives $2.55\\times10^{-7}$ Pa inward.",
+    "hints": [
+      "Find the field just outside the wall.",
+      "The inside field vanishes. The magnetic pressure difference is $B^2/(2\\mu_0)$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2021 61",
+        "source_problem": "14"
+      }
+    ]
+  },
+  {
+    "statement": "A mass $2M$ moves with velocity $(0.8v,-0.6v)$ and another mass $M$ with $(0.9v,1.2v)$. They collide in isolation. In which direction does their center of mass move before and after impact?",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Negative $x$ throughout",
+      "B": "Positive $x$ throughout",
+      "C": "Positive $y$ throughout",
+      "D": "It stays at rest"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The vertical momenta cancel and the horizontal sum is $(1.6+0.9)Mv=2.5Mv$. With no external force, the center keeps moving along positive $x$.",
+    "hints": [
+      "Sum momenta component by component.",
+      "The heavier object's downward momentum is $1.2Mv$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2021 61",
+        "source_problem": "15"
+      }
+    ]
+  },
+  {
+    "statement": "A hemispherical bowl of radius $R$ drains through a tiny bottom hole of area $a$. Water initially reaches depth $R/2$. Neglect losses and free-surface speed. Find the emptying time in units of $(\\pi R^2/a)\\sqrt{R/g}$.",
+    "subject": "fluids",
+    "difficulty": 5,
+    "problem_type": "mcq",
+    "options": {
+      "A": "19/60",
+      "B": "3/10",
+      "C": "17/60",
+      "D": "1/4"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The time is $\\pi[(4R/3)h^{3/2}-(2/5)h^{5/2}]/(a\\sqrt{2g})$ evaluated at $h=R/2$. In the given units the result is $1/3-1/20=17/60$.",
+    "hints": [
+      "At depth $h$ the horizontal section is $\\pi(2Rh-h^2)$.",
+      "Divide each layer volume by $a\\sqrt{2gh}$ and integrate."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2021 61",
+        "source_problem": "16"
+      }
+    ]
+  },
+  {
+    "statement": "Using pascal, volt and meter as base units, which product represents vacuum permittivity?",
+    "subject": "experimental_physics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$\\mathrm{Pa^{-1}V^2/m^2}$",
+      "B": "$\\mathrm{Pa\\,m^2/V^2}$",
+      "C": "$\\mathrm{Pa\\,V^2/m^2}$",
+      "D": "$\\mathrm{m^2/(Pa\\,V^2)}$"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "Dividing pascals by squared volts per meter gives $\\mathrm{Pa\\,m^2/V^2}$.",
+    "hints": [
+      "Electric field energy density has units of pressure.",
+      "Use $u=\\epsilon_0 E^2/2$ and $E$ in volts per meter."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2021 61",
+        "source_problem": "17"
+      }
+    ]
+  },
+  {
+    "statement": "A small siren on a vertical wheel rotates at $\\pi$ rad/s. At $t=0$ it is nearest a distant listener and moving downward. The listener is in the wheel's plane, level with the axle and 100 m away. With sound speed 330 m/s, when is the first maximum pitch from this rotation heard?",
+    "subject": "waves_optics",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "0.3 s",
+      "B": "1.8 s",
+      "C": "2.3 s",
+      "D": "1.0 s"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The period is 2 s, so maximum approach occurs at 1.5 s. Sound takes about $100/330=0.303$ s to arrive, giving 1.8 s.",
+    "hints": [
+      "Maximum pitch occurs for maximum motion toward the listener.",
+      "Starting at the nearest position, the siren heads directly toward the listener after three quarters of a turn in the far-field approximation."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2021 61",
+        "source_problem": "18"
+      }
+    ]
+  },
+  {
+    "statement": "A right-angled prism in air has legs AB and AC. A ray parallel to the hypotenuse enters AB and just grazes AC on exit. A ray parallel to the hypotenuse entering AC instead is totally internally reflected at AB. What range fits the glass index $n$? Assume neither incident ray is grazing.",
+    "subject": "waves_optics",
+    "difficulty": 5,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$n>\\sqrt{2}$",
+      "B": "$\\sqrt{3/2}<n<\\sqrt{2}$",
+      "C": "$1<n<\\sqrt{3/2}$",
+      "D": "$n=\\sqrt{2}$"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "Reverse entry gives $n^2-\\cos^2 i>1$ for total reflection. Hence $\\sin^2 i>\\cos^2 i$ and $1/2<\\sin^2 i<1$. Substituting into $n^2=1+\\sin^2 i$ gives the stated interval.",
+    "hints": [
+      "The two external incidence angles are complementary.",
+      "If the first angle is $i$, grazing exit at the perpendicular face gives $n^2-\\sin^2 i=1$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2021 61",
+        "source_problem": "19"
+      }
+    ]
+  },
+  {
+    "statement": "A particle approaches from infinity with speed $v$, mass $m$ and impact parameter $b$. A fixed center repels it with force $K/r^3$, where $K=mv^2b^2$. Find the closest distance.",
+    "subject": "mechanics",
+    "difficulty": 5,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$b$",
+      "B": "$b\\sqrt{2}$",
+      "C": "$b\\sqrt{3}$",
+      "D": "$2b$"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The potential is $K/(2r^2)$. Adding the tangential kinetic energy gives $mv^2/2=(mv^2b^2+K)/(2r^2)$. Thus $r^2=2b^2$.",
+    "hints": [
+      "Find the potential with zero at infinity.",
+      "At closest approach the radial speed vanishes and angular momentum is $mvb$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2021 61",
+        "source_problem": "21"
+      }
+    ]
+  },
+  {
+    "statement": "An ancient wooden toy has three fifths the carbon-14 activity per gram of comparable fresh wood. If the half-life is 5570 years, estimate its age in years.",
+    "subject": "modern_physics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "5570",
+      "B": "4105",
+      "C": "3342",
+      "D": "2785"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "Taking logarithms gives $t=5570\\ln(5/3)/\\ln2\\approx4105$ years.",
+    "hints": [
+      "Activity follows the same exponential law as parent count.",
+      "Set $2^{-t/5570}=3/5$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2021 61",
+        "source_problem": "22"
+      }
+    ]
+  },
+  {
+    "statement": "A nonconducting solid sphere of radius $R$ carries uniform positive charge $Q$. Take zero potential at infinity and $k$ as Coulomb's constant. Which statement about the center is correct?",
+    "subject": "electromagnetism",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Its potential is zero",
+      "B": "Its potential equals the surface value",
+      "C": "Its potential is $kQ/R$ below the surface value",
+      "D": "Its potential is $kQ/(2R)$ above the surface value"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The center-to-surface potential drop is the integral of $kQr/R^3$ from zero to $R$, equal to $kQ/(2R)$. The central potential is therefore $3kQ/(2R)$.",
+    "hints": [
+      "Zero electric field at the center does not imply zero potential.",
+      "Inside, $E(r)=kQr/R^3$."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2021 61",
+        "source_problem": "23"
+      }
+    ]
+  },
+  {
+    "statement": "Why does an ordinary p-n diode conduct much more current under forward bias than under reverse bias of the same moderate magnitude below breakdown?",
+    "subject": "modern_physics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Forward bias lowers the barrier and permits large carrier diffusion",
+      "B": "Reverse bias eliminates the depletion region",
+      "C": "Forward bias removes all mobile carriers",
+      "D": "The junction has the same resistance in both directions"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "A lower forward barrier lets many majority carriers diffuse across the junction. In reverse bias the barrier rises and the small minority-carrier drift current dominates.",
+    "hints": [
+      "Consider how the applied voltage changes the junction barrier.",
+      "Reverse current below breakdown relies mainly on minority carriers."
+    ],
+    "sources": [
+      {
+        "source": "NSEP 2021 61",
+        "source_problem": "24"
+      }
+    ]
+  }
+]

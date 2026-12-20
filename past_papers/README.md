@@ -1,0 +1,309 @@
+# Standalone physics question bank
+
+The bank contains 578 multiple-choice questions, each with four options, one keyed answer, two progressive hints, a worked solution, a topic, a difficulty and the source paper and number. The first 405 are unchanged. This update adds 173.
+
+## Import once
+
+- **Empty bank.** The bot loads [problems.json](../problems.json) when initializing an empty database. The matching SQL export is a snapshot for an empty schema. Do not apply it over an existing database.
+- **Exactly the previous 405 standalone entries.** An administrator can attach [after-405.json](after-405.json) to `/import_bulk` once.
+- **Earlier PDF entries, a mixed bank or uncertain history.** Follow the [offline upgrade guide](UPGRADE.md). It prepares a separate database copy and flags conflicts. Keep a backup. The bulk command appends and does not deduplicate.
+
+## Coverage
+
+| Competition | Earlier | Added | Total | Still linked with an answer letter |
+| --- | ---: | ---: | ---: | ---: |
+| PhysicsBowl | 197 | 78 | 275 | 598 |
+| NSEP | 134 | 81 | 215 | 349 |
+| F=ma | 74 | 14 | 88 | 406 |
+| Total | 405 | 173 | 578 | 1353 |
+
+The question inventory came from [PhysicsCoach](https://physicscoach.ai/) and [PhO Xiv](https://phoxiv.org/). These are text adaptations. Diagrams are described where possible, assumptions are made explicit and options may be reordered or reduced. Use the answer in this bank for grading. The explanations are written for the bot. They are not official marking schemes.
+
+We compared new source numbers and answer keys, checked similar question wording across papers, and tested import, grading and math rendering locally. The scripts cannot establish the physical correctness of every solution or detect every paraphrase. Run `python past_papers/verify.py` on a fresh checkout with the bot dependencies installed to check the seed data and the two-stage import in temporary databases.
+
+### Standalone and letter-keyed inventory by paper
+
+Numbers in the last column are candidates for review. Some are duplicates, depend on a diagram or have a questionable key. Only the first two columns of question numbers are in the standalone bank.
+
+| Paper | Earlier question numbers | Added question numbers | Still linked |
+| --- | --- | --- | --- |
+| F=ma 2009 | — | — | 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| F=ma 2010 | — | — | 1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| F=ma 2011 | — | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20, 21, 22, 23, 24, 25 |
+| F=ma 2012 | — | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25 |
+| F=ma 2014 | — | — | 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| F=ma 2015 | — | — | 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| F=ma 2016 | 1, 2, 3, 9, 11, 12, 16, 18, 24, 25 | — | 4, 5, 6, 7, 8, 10, 13, 14, 15, 17, 19, 20, 21, 22, 23 |
+| F=ma 2017 | — | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| F=ma 2018A | — | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| F=ma 2018B | — | — | 1, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| F=ma 2019A | — | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 24, 25 |
+| F=ma 2019B | — | — | 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20, 21, 22, 23, 24, 25 |
+| F=ma 2020A | — | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19, 20, 22, 23, 24, 25 |
+| F=ma 2020B | — | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| F=ma 2021 | — | 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 20, 21, 23, 24 | 3, 11, 16, 17, 19, 22, 25 |
+| F=ma 2022A | 1, 2, 3, 5, 6, 10, 11, 15, 16, 24, 25 | — | 7, 8, 9, 12, 13, 14, 17, 18, 19, 20, 21, 22, 23 |
+| F=ma 2022B | — | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| F=ma 2023 | 2, 4, 6, 8, 9, 10, 11, 12, 13, 16, 19, 20, 21, 25 | — | 1, 3, 5, 7, 14, 17, 18, 22, 23, 24 |
+| F=ma 2024 | 1, 2, 4, 5, 6, 8, 9, 10, 11, 14, 15, 18, 19, 21, 22, 23, 24 | — | 3, 7, 12, 13, 16, 17, 20, 25 |
+| F=ma 2025 | 12, 16, 18, 19, 20, 21, 22, 23 | — | 1, 3, 4, 5, 6, 7, 8, 9, 10, 13, 14, 15, 17, 24, 25 |
+| F=ma 2026 | 1, 2, 4, 5, 6, 8, 9, 10, 11, 12, 13, 15, 21, 24 | — | 3, 7, 16, 18, 19, 20, 22, 23, 25 |
+| NSEP 2015 P105 | 1, 2, 3, 4, 5, 6, 7, 8, 11, 12, 13, 14, 15, 17, 18, 20, 21, 22, 23, 24, 25, 26, 27, 32, 33 | — | — |
+| NSEP 2016 P160 | — | — | 1, 2, 4, 5, 6, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19, 20, 21, 22, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60 |
+| NSEP 2017 P160 | — | — | 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 38, 39, 40, 41, 42, 43, 45, 47, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59 |
+| NSEP 2018 P160 | — | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 43, 44, 45, 46, 47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60 |
+| NSEP 2019 61 | — | — | 1, 2, 3, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 25, 26, 27, 28, 29, 30, 31, 32, 33, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60 |
+| NSEP 2020 61 | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24 | — |
+| NSEP 2021 61 | — | 1, 2, 3, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24 | 4, 11 |
+| NSEP 2022 61 | — | 1, 2, 4, 5, 6, 8, 9, 10, 11, 12, 13, 15, 16, 18, 19, 20, 21, 22, 25, 28, 31, 32, 33, 34, 35, 36, 38, 39, 40, 41, 42, 43, 44, 45, 46, 48 | 3, 7, 17, 23, 24, 26, 27, 29, 30, 37 |
+| NSEP 2023 61 | 1, 5, 8, 9, 10, 11, 12, 14, 17, 18, 20, 22, 23, 26, 28, 30, 34, 35, 36, 38, 39, 41, 43, 48 | — | 2, 3, 4, 6, 7, 13, 15, 16, 19, 24, 25, 27, 29, 31, 32, 37, 40, 42, 44, 45, 46, 47 |
+| NSEP 2024 61 | 5, 6, 9, 14, 15, 17, 19, 22, 24, 25, 26, 27, 30, 32, 36, 37, 39, 40, 42, 44, 45, 48 | — | 1, 2, 4, 8, 10, 12, 16, 18, 20, 21, 23, 31, 33, 35, 38, 41, 43 |
+| NSEP 2024 65 | — | — | 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 47, 48 |
+| NSEP 2025 61 | 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17, 19, 20, 24, 25, 27, 29, 31, 32, 33, 36, 37, 39, 40, 41, 43, 47 | — | 2, 18, 21, 22, 23, 26, 28, 30, 34, 35, 38, 42, 44, 45, 46, 48 |
+| NSEP 2026 61 | 1, 2, 3, 6, 8, 10, 11, 13, 14, 15, 16, 17, 18, 19, 22, 24, 25, 31, 32, 34, 35, 36, 38, 39, 41, 42, 43, 44, 45, 46, 47, 48 | — | 4, 5, 7, 9, 12, 20, 21, 23, 26, 27, 29, 30, 33, 37, 40 |
+| PhysicsBowl 2007 | — | — | 1, 5, 6, 7, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49 |
+| PhysicsBowl 2008 | — | — | 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 18, 19, 20, 21, 22, 23, 24, 27, 28, 30, 31, 32, 33, 35, 36, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 50 |
+| PhysicsBowl 2009 | — | — | 2, 3, 6, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19, 20, 23, 24, 25, 26, 27, 28, 29, 31, 32, 33, 34, 35, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 48, 49, 50 |
+| PhysicsBowl 2010 | — | — | 1, 3, 5, 7, 9, 11, 12, 13, 15, 16, 17, 18, 19, 21, 23, 24, 25, 26, 27, 29, 30, 31, 32, 33, 34, 35, 36, 37, 39, 40, 42, 43, 45, 46, 47, 49 |
+| PhysicsBowl 2011 | — | — | 1, 2, 3, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 40, 41, 42, 43, 44, 45, 46, 47, 49, 50 |
+| PhysicsBowl 2012 | — | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50 |
+| PhysicsBowl 2013 | — | — | 1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 16, 17, 18, 19, 21, 22, 23, 24, 25, 27, 28, 29, 31, 32, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 45, 46, 47, 48, 49, 50 |
+| PhysicsBowl 2014 | — | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50 |
+| PhysicsBowl 2015 | — | — | 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 47, 48, 49, 50 |
+| PhysicsBowl 2016 | — | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50 |
+| PhysicsBowl 2017 | — | — | 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50 |
+| PhysicsBowl 2018 | — | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50 |
+| PhysicsBowl 2019 | — | 1, 2, 3, 4, 5, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 27, 28, 29, 31, 32, 33, 39, 40, 41, 42, 43, 45, 46, 47, 48, 49, 50 | 10, 24, 25, 26, 30, 34, 35, 36, 37, 38, 44 |
+| PhysicsBowl 2021 | — | 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 21, 22, 23, 27, 28, 29, 30, 32, 34, 35, 36, 37, 38, 39, 40, 41, 42, 45, 46, 47, 48, 49, 50 | 4, 18, 20, 24, 25, 26, 31, 33, 43, 44 |
+| PhysicsBowl 2022 | 1, 3, 4, 5, 6, 7, 10, 13, 14, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 29, 31, 33, 34, 36, 37, 39, 40, 41, 42, 44, 45, 47, 49 | — | 2, 8, 9, 11, 12, 15, 28, 30, 32, 35, 38, 43, 46, 48, 50 |
+| PhysicsBowl 2023 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 17, 18, 19, 21, 23, 24, 25, 26, 27, 29, 30, 31, 32, 33, 34, 36, 37, 38, 39, 41, 42, 44, 45, 46, 47, 49, 50 | — | 12, 16, 20, 22, 28, 35, 40, 43, 48 |
+| PhysicsBowl 2024 | 3, 4, 6, 7, 8, 10, 11, 12, 13, 14, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 36, 38, 39, 44, 45, 47, 48, 49, 50 | — | 1, 5, 15, 35, 37, 40, 41, 42, 43, 46 |
+| PhysicsBowl 2025 | 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 14, 16, 17, 18, 20, 21, 23, 24, 25, 26, 27, 29, 30, 31, 32, 33, 34, 35, 36, 38, 39, 40, 42, 43, 44, 45, 46, 48, 49, 50 | — | 8, 15, 19, 22, 28, 37, 41, 47 |
+| PhysicsBowl 2026 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19, 21, 22, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 36, 38, 39, 40, 41, 42, 43, 45, 46, 48, 50 | — | 37, 47, 49 |
+
+### Long-form papers
+
+The earlier self-check inventory contains 1057 further linked entries, listed below. They need independent solutions, answer criteria, hints and sometimes diagrams before conversion. Together with the 1353 letter-keyed candidates, that makes 2410 linked entries outside this bank. The inventory does not cover every question ever published. It excludes other catalog records rejected during collection.
+
+| Paper | Self-check identifiers |
+| --- | --- |
+| APhO 2000 | E1, E2, T1, T2, T3 |
+| APhO 2001 | E1, T1, T2, T3 |
+| APhO 2002 | E2, T1, T2, T3 |
+| APhO 2003 | E1, E2, T1, T2, T3 |
+| APhO 2004 | E1, E2, T1, T2, T3 |
+| APhO 2005 | E1, E2, T1, T2, T3 |
+| APhO 2006 | E1, T1, T2, T3 |
+| APhO 2007 | E1, E2, T1, T2, T3 |
+| APhO 2008 | T1, T2, T3 |
+| APhO 2010 | E1, E2, T1, T2, T3 |
+| APhO 2011 | E1, E2, T1, T2, T3 |
+| APhO 2012 | E1, E2, T1, T2, T3 |
+| APhO 2013 | E1, T1, T2, T3 |
+| APhO 2014 | E1, T1, T2, T3 |
+| APhO 2015 | E1, T1, T2, T3 |
+| APhO 2016 | E1, E2, T1, T2, T3 |
+| APhO 2017 | E1, T1, T2, T3 |
+| APhO 2018 | E1, T1, T2, T3 |
+| APhO 2019 | E1, E2, T1, T2, T3 |
+| APhO 2021 | E1, E2, T1, T2, T3 |
+| APhO 2022 | E1, E2, T1, T2, T3 |
+| APhO 2023 | E1, E2, T1, T2, T3 |
+| APhO 2024 | E1, T1, T2, T3 |
+| APhO 2025 | E1, T1, T2, T3 |
+| APhO 2026 | E1, E2, T1, T2, T3 |
+| Brazil TST 2020 | E1, T1, T2 |
+| Brazil TST 2021 | E1, T1, T2, T3 |
+| Brazil TST 2022 | E1, T1, T2, T3 |
+| Brazil TST 2023 | E1, E2, E3, T1, T2, T3 |
+| Brazil TST 2024 | E1, E2, T1, T2, T3 |
+| Brazil TST 2025 | T1, T2, T3, T4 |
+| Brazil TST 2026 | T1, T2, T3 |
+| EuPhO 2017 | E1, T1, T2, T3 |
+| EuPhO 2018 | E1, T1, T2, T3 |
+| EuPhO 2019 | T1, T2, T3 |
+| EuPhO 2020 | E1, E2, T1, T2, T3 |
+| EuPhO 2021 | E1, E2, T1, T2, T3 |
+| EuPhO 2022 | E1, T1, T2, T3 |
+| EuPhO 2023 | E1, T1, T2, T3 |
+| EuPhO 2024 | E1, T1, T2, T3 |
+| EuPhO 2025 | E1, E2, T1, T2, T3 |
+| EuPhO 2026 | E1, T1, T2, T3 |
+| FiPhO 2026 | T1, T2, T3 |
+| GPhO 2016 | E1, E2, T1, T2, T3 |
+| GPhO 2017 | E1, T1, T2, T3 |
+| GPhO 2019 | E1, T1, T2, T3 |
+| GPhO 2022 | E1, T1, T2, T3 |
+| INPhO 2006 | 1, 2, 3, 4, 5, 6, 7 |
+| INPhO 2007 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
+| INPhO 2010 | 1, 2, 3, 4, 5 |
+| INPhO 2011 | 1, 2, 3, 4, 5, 6, 7 |
+| INPhO 2012 | 1, 2, 3, 4, 5 |
+| INPhO 2013 | 1, 2, 3, 4, 5, 6, 7 |
+| INPhO 2014 | 1, 2, 3, 4, 5, 6, 7, 8 |
+| INPhO 2016 | 1, 2, 3, 4, 5, 6 |
+| INPhO 2018 | 1, 2, 3, 4, 5, 6, 7 |
+| INPhO 2019 | 1, 2, 3, 4, 5, 6, 7 |
+| INPhO 2020 | 1, 2, 3, 4, 5 |
+| INPhO 2021 | 1, 2, 3, 4, 5 |
+| INPhO 2022 | 1, 2, 3, 4, 5 |
+| INPhO 2023 | 1, 2, 3, 4, 5 |
+| INPhO 2024 | 1, 2, 3, 4, 5, 6 |
+| INPhO 2025 | 1, 2, 3, 4, 5 |
+| INPhO 2026 | 1, 2, 3, 4, 5, 6 |
+| IPhO 1971 | E1, T1, T2, T3, T4 |
+| IPhO 1986 | E1, E2, T1, T2, T3 |
+| IPhO 1992 | T1, T2, T3 |
+| IPhO 1995 | E1, E2, T1, T2, T3 |
+| IPhO 1997 | T1, T2, T3 |
+| IPhO 1999 | E1, T1, T2, T3 |
+| IPhO 2000 | T2 |
+| IPhO 2001 | E1, T2, T3 |
+| IPhO 2002 | E1, T1, T2, T3 |
+| IPhO 2003 | E1, T1, T2, T3 |
+| IPhO 2004 | E1, T1, T2, T3 |
+| IPhO 2005 | E1, T1, T2, T3 |
+| IPhO 2006 | E1, T1, T2, T3 |
+| IPhO 2007 | E1, T1, T2, T3 |
+| IPhO 2008 | E1, T1, T2, T3 |
+| IPhO 2009 | E1, E2, T1, T2, T3 |
+| IPhO 2010 | E1, E2, T1, T2, T3 |
+| IPhO 2011 | E1, E2, T1, T2, T3 |
+| IPhO 2012 | E1, E2, T1, T2, T3 |
+| IPhO 2013 | E1, E2, T1, T2, T3 |
+| IPhO 2014 | E1, T2, T3 |
+| IPhO 2015 | E1, E2, T1, T2, T3 |
+| IPhO 2016 | E1, E2, T1, T2, T3 |
+| IPhO 2017 | E1, E2, T1, T2, T3 |
+| IPhO 2018 | E1, E2, T1, T2, T3 |
+| IPhO 2019 | E1, E2, T1, T2, T3 |
+| IPhO 2021 | E1, E2, T1, T2 |
+| IPhO 2023 | E1, E2, T1, T2, T3 |
+| IPhO 2024 | E1, E2, T1, T2, T3 |
+| IPhO 2025 | E1, E2, T1, T2, T3 |
+| IPhO 2026 | E1, T1, T2, T3 |
+| ISPhO 2024 | E1, T3 |
+| ISPhO 2026 | T1, T2, T3 |
+| IZhO 2010 | E1, T2, T3, T1.1, T1.2, T1.3 |
+| IZhO 2011 | E1, T2, T3, T1.1, T1.2, T1.3 |
+| IZhO 2012 | E1, T2, T3, T1.1, T1.2, T1.3 |
+| IZhO 2013 | T2, T3, T1.1, T1.2, T1.3 |
+| IZhO 2014 | E1, T2, T3, T1.1, T1.2, T1.3 |
+| IZhO 2015 | E1, T2, T3, T1.1, T1.2, T1.3 |
+| IZhO 2016 | E1, T2, T3, T1.1, T1.2, T1.3 |
+| IZhO 2017 | T2, T3, T1.1, T1.2, T1.3 |
+| IZhO 2018 | T2, T3, T1.1, T1.2, T1.3 |
+| IZhO 2019 | E1, T2, T3, T1.1, T1.2, T1.3 |
+| IZhO 2020 | E1, T2, T3, T1.1, T1.2, T1.3 |
+| IZhO 2021 | E1, T2, T3, T1.1, T1.2, T1.3 |
+| IZhO 2022 | E1, T3, T1.1, T1.2, T1.3 |
+| IZhO 2023 | E1, T2, T3, T1.1, T1.2, T1.3 |
+| IZhO 2024 | E1, T2, T3, T1.1, T1.2, T1.3 |
+| IZhO 2025 | E1, T2, T3, T1.1, T1.2, T1.3 |
+| IZhO 2026 | E1, T2, T3, T1.1, T1.2, T1.3 |
+| NBPhO 2003 | 1, 2, 3, 5, 6, 7, 8 |
+| NBPhO 2004 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
+| NBPhO 2005 | 1, 2, 3, 4, 5, 6, 7, 8 |
+| NBPhO 2006 | 1, 2, 3, 4, 5, 6, 7, 8 |
+| NBPhO 2007 | 1, 2, 3, 4, 5, 6, 7, 8 |
+| NBPhO 2008 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| NBPhO 2009 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| NBPhO 2010 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 |
+| NBPhO 2011 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
+| NBPhO 2012 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| NBPhO 2013 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| NBPhO 2014 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| NBPhO 2015 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| NBPhO 2016 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| NBPhO 2017 | 1, 2, 3, 5, 6, 7, 8, 9, 10 |
+| NBPhO 2018 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
+| NBPhO 2019 | 1, 2, 3, 4, 5, 6, 7, 8 |
+| NBPhO 2020 | 1, 2, 3, 4, 5 |
+| NBPhO 2021 | 1, 2, 3, 4 |
+| NBPhO 2022 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
+| NBPhO 2023 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
+| NBPhO 2024 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| NBPhO 2025 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
+| NBPhO 2026 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| RMPh 2010 | E1, E2 |
+| RMPh 2011 | E1 |
+| RMPh 2013 | E1, E2, T1, T2, T3 |
+| RMPh 2014 | E1, E2, T1, T2, T3 |
+| RMPh 2016 | E1, E2, T1, T2, T3 |
+| RMPh 2017 | T1, T2, T3 |
+| RMPh 2018 | E1, T1, T3 |
+| RMPh 2021 | E1, T2, T3 |
+| RMPh 2023 | T1, T2, T3 |
+| RMPh 2024 | E1, T1, T2, T3 |
+| RUPHO-W 2021 | E1, E2, PE |
+| RUPHO-W 2022 | PE |
+| RUPHO-W 2023 | PE |
+| RUPHO-W 2024 | PE |
+| RUPHO-W 2025 | PE |
+| RUPHO-W 2026 | PE, PE+ |
+| RUPHO-X 2020 | E1, E2, E3, PE |
+| RUPHO-X 2021 | E1, E2, PE |
+| RUPHO-X 2022 | E1, E2, PE |
+| RUPHO-X 2023 | E1, E2, E3, PE |
+| RUPHO-X 2024 | E1, E2, PE |
+| RUPHO-X 2025 | E1, E2, E3, E4 |
+| RUPHO-X 2026 | E1, E2, E3 |
+| RUPHO-Y 2020 | E1, E2, E3, PE |
+| RUPHO-Y 2021 | E1, PE1, PE2, PE3 |
+| RUPHO-Y 2022 | E1, PE1, PE2, PE3 |
+| RUPHO-Y 2023 | E1, E2, E3, E4, PE |
+| RUPHO-Y 2024 | E1, E2, PE |
+| RUPHO-Y 2025 | E1, E2, E3 |
+| RUPHO-Y 2026 | E1, E2, E3, E1+ |
+| USA TST 2021 | T1, T2, T3 |
+| USA TST 2022 | E1, T1, T2, T3 |
+| USAPhO 1997 | A1, A2, A3, A4, B1, B2 |
+| USAPhO 1998 | A1, A2, A3, A4, B1, B2 |
+| USAPhO 1999 | A1, A2, A3, A4, B1, B2 |
+| USAPhO 2000 | A1, A2, A3, A4, B1, B2 |
+| USAPhO 2001 | A1, A2, A3, A4, B1, B2 |
+| USAPhO 2002 | A1, A2, A4, B1, B2 |
+| USAPhO 2003 | A1, A2, A3, A4, B1, B2 |
+| USAPhO 2004 | A1, A2, A3, A4, B1, B2 |
+| USAPhO 2005 | A1, A2, A3, A4, B1, B2 |
+| USAPhO 2006 | A1, A2, A3, A4, B1, B2 |
+| USAPhO 2007 | A1, A2, A3, A4, B1, B2 |
+| USAPhO 2008 | A1, A2, A3, A4, B1, B2, C1 |
+| USAPhO 2009 | A1, A2, A3, A4, B1, B2 |
+| USAPhO 2010 | A1, A2, A3, A4, B1, B2 |
+| USAPhO 2011 | A1, A2, A3, A4, B1, B2 |
+| USAPhO 2012 | A1, A2, A3, A4, B1, B2 |
+| USAPhO 2013 | A1, A2, A3, A4, B1, B2 |
+| USAPhO 2014 | A1, A2, A3, A4, B1, B2 |
+| USAPhO 2015 | A1, A2, A3, A4, B1, B2 |
+| USAPhO 2016 | A1, A2, A3, A4, B1, B2 |
+| USAPhO 2017 | A1, A2, A3, A4, B1, B2 |
+| USAPhO 2018 | A1, A2, A3, B1, B2, B3 |
+| USAPhO 2019 | A1, A2, A3, B1, B2, B3 |
+| USAPhO 2020 | A1, A2, A3, B1, B2, B3 |
+| USAPhO 2021 | A1, A2, A3, B1, B2, B3 |
+| USAPhO 2022 | A1, A2, A3, B1, B2, B3 |
+| USAPhO 2023 | A1, A2, A3, B1, B2, B3 |
+| USAPhO 2024 | A1, A2, A3, B1, B2, B3 |
+| USAPhO 2025 | A1, A2, A3, B1, B2, B3 |
+| USAPhO 2026 | A1, A2, A3, B1, B2, B3 |
+| WoPhO 2011 | 11, 12, 13 |
+| WoPhO 2012 | 5, 7, 8, 10, 11, 12, 13 |
+| WoPhO 2013 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
+
+### Other records held for review
+
+These earlier screening results are separate from the 2410 linked entries. They include potential duplicates and inaccessible or unverified records. They should not be counted as additional unique questions.
+
+| Reason | Records |
+| --- | ---: |
+| No matched paper and solution or future label | 454 |
+| No unambiguous single key extracted | 189 |
+| Topic unspecified | 147 |
+| Similar question | 65 |
+| Weak text extraction | 18 |
+| Repeated title | 11 |
+| Page match ambiguous | 10 |
+| Ambiguous conditions or options | 4 |
+| Key requires review | 3 |
+| Solution stem differs | 2 |
