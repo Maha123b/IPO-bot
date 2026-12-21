@@ -4,9 +4,9 @@ Use this package if any PDF entries are already installed, or if the current ban
 
 ## What will change
 
-The package includes 749 standalone questions. Each includes four choices, a correct answer, two hints, an explanation and a paper and question number. The questions are rewritten for text-only play. Some original options and answer letters changed.
+The package includes 1009 standalone questions. Each includes four choices, a correct answer, two hints, an explanation and a paper and question number. The questions are rewritten for text-only play. Some original options and answer letters changed.
 
-- Matching PDF prompts from the earlier 02-PDF-letter-answers.json can be upgraded for 689 questions. Only matching, unchanged prompt content is replaced. The database ID, creator, creation time, usage and solve counts stay in place.
+- Matching PDF prompts from the earlier 02-PDF-letter-answers.json can be upgraded for 949 questions. Only matching, unchanged prompt content is replaced. The database ID, creator, creation time, usage and solve counts stay in place.
 - Missing questions are added, including any of the earlier 60 standalone questions absent from the bank.
 - Existing identical standalone entries are left alone. Edited or conflicting entries, repeated source pairs and matching statements under different sources are flagged for review. The script compares normalized source names, question numbers and statement text. It cannot identify every manually paraphrased copy.
 - Other questions, including outstanding PDF prompts, remain in the database. If you want a new collection containing only standalone items, use problems.json in the checkout or standalone.json from the ZIP in a fresh bank.
@@ -19,7 +19,7 @@ The package includes 749 standalone questions. Each includes four choices, a cor
 
        python3 upgrade.py "/path/to/IPO-bot/temp/nsep.db"
 
-3. Inspect prepared/report.json. Check the counts for added, replaced and already_present. Review any entries beginning with review_ before switching. The script skips those entries. A clean run against the original 35 plus both PDF imports should replace 689, leave 35 standalone entries in place and add 25. A database with only the first 35 will gain 714. With only 405 or 578 earlier standalone questions, the script adds 344 or 171 respectively. To repeat, supply a new directory with --out prepared2.
+3. Inspect prepared/report.json. Check the counts for added, replaced and already_present. Review any entries beginning with review_ before switching. The script skips those entries. A clean run against the original 35 plus both PDF imports should replace 949, leave 35 standalone entries in place and add 25. A database with only the first 35 will gain 974. For an existing collection of exactly 405, 578 or 749 standalone questions, the script adds 604, 431 or 260 respectively. To repeat, supply a new directory with --out prepared2.
 4. Only use prepared/nsep.db after a successful run. The script verifies inserted and replaced rows, SQLite integrity and foreign keys. An incomplete.db file indicates failure. Leave the original in place if any check fails.
 
 ## Switch the bot over
