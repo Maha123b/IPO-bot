@@ -1,0 +1,4502 @@
+[
+  {
+    "statement": "Express a thickness of 3.00 mm in metres, keeping its precision.",
+    "subject": "experimental_physics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$3.00\\times10^3$",
+      "B": "$3.00\\times10^{-3}$",
+      "C": "$3.00\\times10^{-6}$",
+      "D": "$3.00\\times10^{-2}$"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "Divide 3.00 by 1000, retaining three significant digits to obtain $3.00\\times10^{-3}$ m.",
+    "hints": [
+      "Identify the SI prefix.",
+      "A metre contains a thousand millimetres."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "1"
+      }
+    ]
+  },
+  {
+    "statement": "A crate decelerates uniformly for 12.0 s, sliding 7.50 m before stopping. Find its starting speed in m/s.",
+    "subject": "mechanics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "0.625",
+      "B": "2.50",
+      "C": "1.25",
+      "D": "1.60"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "With zero final speed, $7.50=(u/2)12.0$, so $u=1.25$ m/s.",
+    "hints": [
+      "Calculate the average speed.",
+      "The average is halfway between the endpoint speeds."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "2"
+      }
+    ]
+  },
+  {
+    "statement": "What is a point of maximum oscillation amplitude on a string carrying a standing wave called?",
+    "subject": "waves_optics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Node",
+      "B": "Antinode",
+      "C": "Wavefront",
+      "D": "Equilibrium position"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "At an antinode the two contributions oscillate in phase, giving twice the individual amplitude. A node remains at rest.",
+    "hints": [
+      "Consider the two oppositely traveling waves.",
+      "Look for a point where their displacements reinforce."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "4"
+      }
+    ]
+  },
+  {
+    "statement": "A ball is thrown straight up near Earth. In vacuum, how does its acceleration point during ascent, at the top and during descent, respectively?",
+    "subject": "mechanics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Down, down, down",
+      "B": "Up, zero, down",
+      "C": "Down, zero, down",
+      "D": "Up, down, down"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "Gravity acts downward throughout, including at the turning point. Acceleration is therefore downward in all three stages.",
+    "hints": [
+      "List the forces after release.",
+      "At the top only the velocity momentarily vanishes."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "5"
+      }
+    ]
+  },
+  {
+    "statement": "Convert a road speed of 20.0 miles per hour to m/s using 1609 m per mile.",
+    "subject": "experimental_physics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "32.2",
+      "B": "5.6",
+      "C": "44.7",
+      "D": "8.9"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The car travels $20(1609)$ m in 3600 s, giving 8.94 m/s or about 8.9 m/s.",
+    "hints": [
+      "Convert miles to metres first.",
+      "One hour contains 3600 seconds."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "6"
+      }
+    ]
+  },
+  {
+    "statement": "A bead travels clockwise at constant speed around a vertical hoop. At the far left point, which way does its acceleration point?",
+    "subject": "mechanics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Right",
+      "B": "Left",
+      "C": "Up",
+      "D": "Down"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "Only centripetal acceleration remains, directed horizontally right from the leftmost point.",
+    "hints": [
+      "Does the speed change?",
+      "The velocity turns toward the centre."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "7"
+      }
+    ]
+  },
+  {
+    "statement": "A negatively charged balloon sticks to a neutral insulating wall. Which electrical effect supplies the attraction that lets friction support the balloon?",
+    "subject": "electromagnetism",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Grounding",
+      "B": "Magnetic induction",
+      "C": "Polarization",
+      "D": "Steady conduction"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Negative charge in the wall shifts slightly away. The closer positive side attracts more strongly than the farther negative side repels. This is polarization.",
+    "hints": [
+      "The wall need not acquire net charge.",
+      "Consider a tiny shift of bound charges within the wall."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "8"
+      }
+    ]
+  },
+  {
+    "statement": "Two cars travel right. The leader is 45 m ahead, moving at 13 m/s with acceleration 1.5 m/s$^2$. The follower travels at 9.3 m/s with acceleration 5.5 m/s$^2$. How does the gap change over the next second if both accelerations stay fixed?",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Shrinks throughout",
+      "B": "Grows throughout",
+      "C": "Grows then shrinks, ending above 45 m",
+      "D": "Grows then shrinks, ending below 45 m"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The gap changes at $3.7-4t$ m/s, turning at 0.925 s. Its net increase is $3.7-2=1.7$ m.",
+    "hints": [
+      "Subtract the velocities.",
+      "Check the sign change of the relative velocity and then the total displacement difference."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "9"
+      }
+    ]
+  },
+  {
+    "statement": "An ideal battery powers two parallel branches. Bulbs 1 and 2 are in series in one, bulb 3 alone in the other. A switch joins the terminal already wired to the start of branch 1 to that same branch start by a second ideal wire. Which bulbs dim?",
+    "subject": "electromagnetism",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Only 3",
+      "B": "Only 1 and 2",
+      "C": "None",
+      "D": "All three"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Both ends already share a potential. Closing the redundant connection changes no bulb voltage or power.",
+    "hints": [
+      "Label points connected by ideal wire as one node.",
+      "What voltage exists across the open switch?"
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "10"
+      }
+    ]
+  },
+  {
+    "statement": "A force $F$ parallel to a rough slope pushes a crate downhill at constant speed. For weight $W$, normal force $N$ and friction magnitude $f$, which relations hold on a nonzero incline?",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$N>W,\\ F<f$",
+      "B": "$N<W,\\ F=f$",
+      "C": "$N<W,\\ F<f$",
+      "D": "$N=W,\\ F>f$"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "At angle $\\theta$, $N=W\\cos\\theta<W$ and $f=F+W\\sin\\theta>F$.",
+    "hints": [
+      "Resolve weight along and perpendicular to the slope.",
+      "Friction balances both downhill contributions."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "13"
+      }
+    ]
+  },
+  {
+    "statement": "A particle's position in metres is $x=-15-25t+10t^2$ for time in seconds. Find the acceleration magnitude in m/s$^2$.",
+    "subject": "mechanics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "10",
+      "B": "25",
+      "C": "15",
+      "D": "20"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The velocity is $-25+20t$ m/s, so the acceleration is a constant 20 m/s$^2$.",
+    "hints": [
+      "Velocity is the slope of position.",
+      "Differentiate twice."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "14"
+      }
+    ]
+  },
+  {
+    "statement": "A skydiver descends at terminal speed. What is the Newton's third-law partner of the upward drag on the diver?",
+    "subject": "mechanics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Earth pulling the diver down",
+      "B": "The diver attracting Earth",
+      "C": "The diver pushing air downward",
+      "D": "The diver's net force"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Air pushes the diver up, so the diver pushes the air down with equal force. Weight belongs to a different interaction.",
+    "hints": [
+      "Identify the two interacting bodies.",
+      "Swap the agent and recipient of the drag force."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "15"
+      }
+    ]
+  },
+  {
+    "statement": "Who proposed that moving material particles have an associated wavelength?",
+    "subject": "modern_physics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Louis de Broglie",
+      "B": "Wolfgang Pauli",
+      "C": "Enrico Fermi",
+      "D": "Johannes Rydberg"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "Louis de Broglie proposed extending wave-particle duality to matter, assigning wavelength $h/p$ to momentum $p$.",
+    "hints": [
+      "Think of the hypothesis of matter waves.",
+      "The wavelength is $h/p$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "16"
+      }
+    ]
+  },
+  {
+    "statement": "Starting at the origin, an object's velocity in m/s follows straight segments through $(t,v)=(0,0),(3,4),(5,4),(9,-4),(10,-4)$ with time in seconds. When is distance from the origin increasing?",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Only between 0 and 3 s",
+      "B": "Only between 3 and 5 s",
+      "C": "Between 0 and 3 s and between 5 and 9 s",
+      "D": "Only between 0 and 7 s"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Velocity stays positive up to 7 s. The positive area is $6+8+4=18$ m, and only $4+4=8$ m is retraced. Thus distance increases only until 7 s.",
+    "hints": [
+      "Check when velocity changes sign.",
+      "Compare signed areas to see whether the object crosses the origin again."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "17"
+      }
+    ]
+  },
+  {
+    "statement": "An air pipe open at both ends resonates in its third harmonic at 680 Hz. With sound speed 340 m/s and negligible end corrections, how long is it in metres?",
+    "subject": "waves_optics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "0.25",
+      "B": "0.50",
+      "C": "0.75",
+      "D": "1.50"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The wavelength is $340/680=0.50$ m, so the length is $3(0.50)/2=0.75$ m.",
+    "hints": [
+      "Find the wavelength.",
+      "The third harmonic contains three half wavelengths."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "18"
+      }
+    ]
+  },
+  {
+    "statement": "Ten moles of ideal helium are at 400 K and 101325 Pa. Find the density in kg/m$^3$ using molar mass 0.004 kg/mol and $R=8.31$ in SI.",
+    "subject": "thermodynamics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "1.2",
+      "B": "0.12",
+      "C": "0.012",
+      "D": "3.05"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "Using $m=nM$ and $V=nRT/P$ gives $\\rho=PM/(RT)=0.122$ kg/m$^3$.",
+    "hints": [
+      "Express both mass and volume using moles.",
+      "The amount cancels in the ratio."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "19"
+      }
+    ]
+  },
+  {
+    "statement": "Which invention earned the 2014 Nobel Prize in Physics?",
+    "subject": "modern_physics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "The transistor",
+      "B": "The optical tweezer",
+      "C": "Efficient blue light-emitting diodes",
+      "D": "The laser"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The prize recognized efficient blue LEDs. Their short-wavelength output made practical LED-based white lighting possible.",
+    "hints": [
+      "Think about energy-efficient white lighting.",
+      "Red and green emitters had already been available."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "20"
+      }
+    ]
+  },
+  {
+    "statement": "A projectile leaves at 20 m/s, 60 degrees above horizontal. Ignoring drag, what is the magnitude of its average velocity in m/s from launch to the apex?",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "10.0",
+      "B": "13.2",
+      "C": "17.3",
+      "D": "20.0"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The mean components are 10 and $5\\sqrt{3}$ m/s. Their resultant is $\\sqrt{100+75}=13.2$ m/s.",
+    "hints": [
+      "Average the velocity vectors for constant acceleration.",
+      "Only the vertical component falls to zero."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "21"
+      }
+    ]
+  },
+  {
+    "statement": "Two circular orbits about Earth have radii $R$ and $2R$. What are the outer satellite's speed and acceleration divided by the corresponding inner values, in that order?",
+    "subject": "gravitation",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$1/\\sqrt{2},1/4$",
+      "B": "$1/2,1/4$",
+      "C": "$1/\\sqrt{2},1/2$",
+      "D": "$1,1/2$"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "Doubling the radius multiplies the orbital speed by $2^{-1/2}$ and the acceleration by $2^{-2}$.",
+    "hints": [
+      "Gravity supplies centripetal acceleration.",
+      "Compare the radius powers in $GM/r^2$ and $\\sqrt{GM/r}$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "22"
+      }
+    ]
+  },
+  {
+    "statement": "A car takes a bend at constant speed. On a map it starts traveling east and finishes traveling south. Which way does its average acceleration over the bend point?",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Southwest",
+      "B": "Northwest",
+      "C": "Southeast",
+      "D": "Zero acceleration"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "With east and north positive, $\\Delta v=(-v,-v)$. Dividing by the elapsed time keeps the southwest direction.",
+    "hints": [
+      "Use the two endpoint velocity vectors.",
+      "Subtract the eastward initial velocity from the southward final velocity."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "23"
+      }
+    ]
+  },
+  {
+    "statement": "A smooth incline rises to the right at angle $\\theta$. A block rests under three equal forces, its weight, the normal and an applied push. What is the push direction relative to the uphill tangent?",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$90^\\circ-\\theta$ counterclockwise",
+      "B": "Along the tangent",
+      "C": "$90^\\circ-\\theta$ clockwise",
+      "D": "Straight downhill"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The normal and weight must be 120 degrees apart, giving $\\theta=60^\\circ$. The third vector points 30 degrees above horizontal, hence 30 degrees clockwise from uphill.",
+    "hints": [
+      "Three equal vectors summing to zero are separated by 120 degrees.",
+      "The normal is at $90^\\circ+\\theta$ from horizontal."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "24"
+      }
+    ]
+  },
+  {
+    "statement": "An ideal gas is compressed monotonically at positive pressure. Its pressure fluctuates but ends below its starting value. In order, what are the signs of internal energy change, heat received and work done on the gas?",
+    "subject": "thermodynamics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Positive, negative, positive",
+      "B": "Negative, positive, negative",
+      "C": "Negative, negative, positive",
+      "D": "Negative, negative, negative"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Both pressure and volume end lower, so temperature and internal energy fall. Compression gives positive work on the gas, making $Q=\\Delta U-W_{\\rm on}$ negative.",
+    "hints": [
+      "Compare the endpoint products $PV$.",
+      "Use $\\Delta U=Q+W_{\\rm on}$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "25"
+      }
+    ]
+  },
+  {
+    "statement": "For $x=A\\cos(\\omega t)$, what is average speed over a full cycle divided by peak speed?",
+    "subject": "shm",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$2/\\pi$",
+      "B": "$1/\\sqrt{2}$",
+      "C": "$1/2$",
+      "D": "$1/(2\\pi)$"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The mass covers $4A$ in time $2\\pi/\\omega$. Dividing this average speed by $A\\omega$ gives $2/\\pi$.",
+    "hints": [
+      "Count distance, including the return trip.",
+      "Peak speed is $A\\omega$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "26"
+      }
+    ]
+  },
+  {
+    "statement": "A 3.50 kg cart traveling at 7.0 m/s sticks to a stationary cart on a frictionless track. The contact force pulse is triangular with base 3.0 ms and height 10 kN. Find the second cart's mass in kg.",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "2.81",
+      "B": "3.50",
+      "C": "4.59",
+      "D": "5.53"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Impulse is $10000(0.003)/2=15$ N s. The shared speed is $(24.5-15)/3.5=2.714$ m/s. The second cart gained 15 kg m/s, so its mass is $15/2.714=5.53$ kg.",
+    "hints": [
+      "The area of the force pulse is the impulse.",
+      "Subtract the impulse from the moving cart's momentum to find the shared speed."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "27"
+      }
+    ]
+  },
+  {
+    "statement": "A 3.50 kg cart at 7.0 m/s sticks to a stationary cart. Their triangular contact pulse has peak 10 kN and duration 3.0 ms. Without external impulse, how much kinetic energy is lost in J, to the nearest listed value?",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "67.1",
+      "B": "52.5",
+      "C": "42.9",
+      "D": "38.2"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The impulse is 15 N s, so $v_f=7-15/3.5$. Total momentum stays 24.5 kg m/s. The loss is $24.5(7-v_f)/2=52.5$ J.",
+    "hints": [
+      "Find the shared speed using the impulse on the first cart.",
+      "Final kinetic energy is half the total momentum times the shared speed."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "28"
+      }
+    ]
+  },
+  {
+    "statement": "Two long vertical wires in the page carry equal currents, downward on the left and upward on the right. An electron moves straight down midway between them at constant speed. Ignoring gravity, which way do the balancing external electric field and the total magnetic field point, respectively?",
+    "subject": "electromagnetism",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Left and into page",
+      "B": "Right and into page",
+      "C": "Right and out of page",
+      "D": "Left and out of page"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Both wires produce fields out of the page. Down crossed with out points left, so the electric field points right. The charge sign cancels.",
+    "hints": [
+      "Apply the current right-hand rule at the midpoint.",
+      "Zero force requires $\\mathbf{E}=-\\mathbf{v}\\times\\mathbf{B}$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "29"
+      }
+    ]
+  },
+  {
+    "statement": "A suspended solid weighs 2.50 N in air and appears to weigh 1.58 N fully underwater. Neglect air buoyancy. For water density 1000 kg/m$^3$, estimate the solid density in kg/m$^3$.",
+    "subject": "fluids",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "1580",
+      "B": "2720",
+      "C": "3680",
+      "D": "632"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The displaced water weighs 0.92 N, so the density is $1000(2.50/0.92)=2720$ kg/m$^3$ approximately.",
+    "hints": [
+      "The lost weight is the buoyant force.",
+      "The object and displaced water have equal volumes."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "30"
+      }
+    ]
+  },
+  {
+    "statement": "Oceans cover about seven tenths of Earth, radius 6400 km. Approximate their mean depth as 5 km and density as 1000 kg/m$^3$. Which power of ten best estimates the number of hydrogen atoms in this water? Use 18 g/mol and $6\\times10^{23}$ molecules per mole.",
+    "subject": "experimental_physics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$10^{42}$",
+      "B": "$10^{52}$",
+      "C": "$10^{57}$",
+      "D": "$10^{47}$"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The volume is about $0.7(4\\pi)(6.4\\times10^6)^2(5000)=1.8\\times10^{18}$ cubic metres. Divide its mass by 0.018 kg/mol and multiply by twice Avogadro's number to get about $1.2\\times10^{47}$ atoms.",
+    "hints": [
+      "Use area times depth for the volume.",
+      "Each water molecule contains two hydrogen atoms."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "31"
+      }
+    ]
+  },
+  {
+    "statement": "For 12 s an object travels right at 6 m/s. It then accelerates uniformly left for 8 s. If the average speed over all 20 s is 10 m/s, find the acceleration magnitude in m/s$^2$.",
+    "subject": "mechanics",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "2.5",
+      "B": "4.0",
+      "C": "6.3",
+      "D": "5.3"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The two triangular areas give $18/a+(8a-6)^2/(2a)=128$. Thus $32a^2-176a+36=0$. Only the larger root, about 5.29, allows reversal before 8 s.",
+    "hints": [
+      "The last 8 s must contribute 128 m of path length.",
+      "Split the speed graph at the reversal time $6/a$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "32"
+      }
+    ]
+  },
+  {
+    "statement": "Two coherent sources 30 m apart emit in phase at 57 Hz in air at 342 m/s. Assuming equal received amplitudes, how many points on the segment joining them have complete cancellation?",
+    "subject": "waves_optics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "5",
+      "B": "9",
+      "C": "10",
+      "D": "11"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The wavelength is 6 m. Odd half wavelengths give differences of 3, 9, 15, 21 and 27 m. Each occurs on both sides of the midpoint, giving ten points.",
+    "hints": [
+      "Find the wavelength and allowed path differences.",
+      "The signed path difference ranges from minus 30 m to plus 30 m."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "33"
+      }
+    ]
+  },
+  {
+    "statement": "A vertical arrow lies 15 cm before a converging lens. A second converging lens follows. Both focal lengths are 10 cm. As separation takes values 10, 35 and 110 cm, classify the final images in order. R and V denote real and virtual, U and D denote upright and inverted relative to the arrow.",
+    "subject": "waves_optics",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "RD, VD, RU",
+      "B": "VD, RD, RU",
+      "C": "RU, VU, RD",
+      "D": "RD, VU, RD"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The first image would form 30 cm beyond lens one. With $q=10p/(p-10)$, the second lens gives positive, negative, positive image distances. Its magnification $-q/p$ is positive, positive, negative, giving RD, VD, RU.",
+    "hints": [
+      "Locate the inverted image that the first lens alone would form.",
+      "The second object distances are $-20,5,80$ cm."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "34"
+      }
+    ]
+  },
+  {
+    "statement": "Equal-mass uniform disks X and Y rotate about fixed central axes, with $r_X<r_Y$. Starting at rest, both receive equal tangential rim forces for the same duration. Compare final angular momenta and rotational energies.",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$L_X=L_Y,\\ K_X<K_Y$",
+      "B": "$L_X<L_Y,\\ K_X<K_Y$",
+      "C": "$L_X<L_Y,\\ K_X=K_Y$",
+      "D": "$L_X>L_Y,\\ K_X=K_Y$"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Since $L=Frt$, the larger disk gains more angular momentum. The radius cancels from $K=F^2t^2/M$, so both energies match.",
+    "hints": [
+      "Use angular impulse.",
+      "Substitute $I=Mr^2/2$ into $K=L^2/(2I)$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "35"
+      }
+    ]
+  },
+  {
+    "statement": "Rain falls vertically at 12 m/s. A car descends a road angled 40 degrees below horizontal. Rain appears to fall 29 degrees from vertical to a passenger. Find the car speed in m/s.",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "2.29",
+      "B": "5.93",
+      "C": "9.03",
+      "D": "11.8"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "For car speed $v$, $\\tan29^\\circ=v\\cos40^\\circ/(12-v\\sin40^\\circ)$. Solving gives 5.93 m/s.",
+    "hints": [
+      "Subtract car velocity from rain velocity.",
+      "Divide relative horizontal speed by relative downward speed."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "36"
+      }
+    ]
+  },
+  {
+    "statement": "Which combination of SI base units represents one henry of inductance?",
+    "subject": "electromagnetism",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$\\mathrm{kg\\,m^2/(A^2\\,s^2)}$",
+      "B": "$\\mathrm{kg\\,m^2/(A\\,s)}$",
+      "C": "$\\mathrm{kg\\,m/(A^2\\,s^2)}$",
+      "D": "$\\mathrm{kg\\,m^2/(A^2\\,s^3)}$"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "Since $U=LI^2/2$, inductance has units of joules per ampere squared, or $\\mathrm{kg\\,m^2/(A^2\\,s^2)}$.",
+    "hints": [
+      "Recall energy stored in a coil.",
+      "Divide a joule by the square of an ampere."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "37"
+      }
+    ]
+  },
+  {
+    "statement": "An alcohol layer of index 1.35 coats glass of index 1.60. At normal incidence from air, reflection is maximal at 540 nm and minimal at 432 nm. Which thickness in nm works?",
+    "subject": "waves_optics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "216",
+      "B": "320",
+      "C": "324",
+      "D": "400"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "For 400 nm the optical path difference is 1080 nm, exactly two wavelengths at 540 nm and two and a half at 432 nm. These give the required maximum and minimum.",
+    "hints": [
+      "Both reflected rays acquire the same phase reversal at their interfaces.",
+      "Test $2nt$ for integer and half-integer wavelength counts."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "38"
+      }
+    ]
+  },
+  {
+    "statement": "Two identical bulbs in series span an ideal battery, with junction W and upper terminal X. A third bulb spans the battery directly. A switch connects a fourth identical bulb from W to X. What changes on closing it, in total battery current and magnitude of voltage across WX, respectively?",
+    "subject": "electromagnetism",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Decreases, increases",
+      "B": "Increases, increases",
+      "C": "Increases, decreases",
+      "D": "Unchanged, increases"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The series branch falls from $2R$ to $R+R/2$, increasing total current. The upper voltage fraction falls from $1/2$ to $1/3$.",
+    "hints": [
+      "The fourth bulb parallels the upper one.",
+      "Compare the upper group's fraction of the series branch resistance."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "39"
+      }
+    ]
+  },
+  {
+    "statement": "A 2.0 kg bob on a 2.50 m string traces a horizontal circle at 4.0 m/s as a conical pendulum. Find string tension in N with $g=10$ m/s$^2$.",
+    "subject": "mechanics",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "20.0",
+      "B": "23.7",
+      "C": "27.4",
+      "D": "29.8"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Eliminating the angle gives $T^2-12.8T-400=0$. The positive root is 27.4 N.",
+    "hints": [
+      "Measure $\\theta$ from vertical and use radius $L\\sin\\theta$.",
+      "The vertical balance and radial equation give $T\\cos\\theta=mg$ and $T\\sin^2\\theta=mv^2/L$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "40"
+      }
+    ]
+  },
+  {
+    "statement": "A truck travels steadily east. A car starts beside it, initially drives west, reverses and finishes alongside the truck at the same time. Compare their average speeds for the trip.",
+    "subject": "mechanics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Truck lower",
+      "B": "Equal",
+      "C": "Truck higher",
+      "D": "Depends on the reversal time"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The car covers the net eastward displacement plus twice its westward excursion. In equal time it therefore has greater average speed.",
+    "hints": [
+      "They have identical displacements.",
+      "How much ground does each cover?"
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "41"
+      }
+    ]
+  },
+  {
+    "statement": "A truck maintains speed $u$. A car initially moves backward faster than $u$, slows steadily to rest, then speeds up forward past $u$ before time $T$. From $T$ to $2T$ it slows steadily from above $u$ to below $u$. How often are speeds equal before and after $T$, respectively?",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Once, once",
+      "B": "Once, twice",
+      "C": "Twice, once",
+      "D": "Twice, twice"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Before $T$ the velocity crosses $-u$ while braking and $+u$ while accelerating. Later it crosses $+u$ once as it slows.",
+    "hints": [
+      "Speed ignores direction.",
+      "Count crossings of both $-u$ and $+u$ by the car velocity."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "42"
+      }
+    ]
+  },
+  {
+    "statement": "A 4.0 kg body moves in the xy plane with kinetic energy 100 J and x momentum 24 kg m/s. Find the magnitude of its y momentum in kg m/s.",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "8.0",
+      "B": "15.0",
+      "C": "26.0",
+      "D": "32.0"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "$p_y^2=2mK-p_x^2=800-576=224$, so the magnitude is about 15.0 kg m/s. The sign is undetermined.",
+    "hints": [
+      "Relate total momentum squared to kinetic energy.",
+      "Subtract the squared x component."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "43"
+      }
+    ]
+  },
+  {
+    "statement": "Which gas law states that a fixed amount of ideal gas at constant pressure has volume proportional to absolute temperature?",
+    "subject": "thermodynamics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Charles's law",
+      "B": "Boyle's law",
+      "C": "Graham's law",
+      "D": "Avogadro's law"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "At fixed pressure and mole count, $V/T=nR/P$ is constant. This relation is Charles's law.",
+    "hints": [
+      "Identify the quantity kept fixed.",
+      "The invariant is $V/T$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "44"
+      }
+    ]
+  },
+  {
+    "statement": "A 6 microfarad air capacitor is charged to 12 V and disconnected. A slab of relative permittivity 2 is inserted slowly over the full plate area, filling half the gap thickness. Find the external work in microjoules.",
+    "subject": "electromagnetism",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "-144",
+      "B": "-108",
+      "C": "-216",
+      "D": "-288"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "Capacitance rises to $4C/3$, so energy falls to three quarters of its initial $6(12)^2/2=432$ microjoules. The external work is $-108$ microjoules.",
+    "hints": [
+      "Treat the slab and remaining air as layers in series.",
+      "Charge stays fixed while effective gap becomes $3d/4$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "45"
+      }
+    ]
+  },
+  {
+    "statement": "One mole of ideal diatomic gas at 2 atm and 30 L is compressed reversibly and adiabatically to 15 L. Find work done on it in J. Use $\\gamma=1.4$ and 101.3 J per litre-atmosphere.",
+    "subject": "thermodynamics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "3040",
+      "B": "6080",
+      "C": "4850",
+      "D": "9700"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The temperature ratio is $2^{0.4}$. Thus $W=P_iV_i(2^{0.4}-1)/0.4$ gives about 4850 J after unit conversion.",
+    "hints": [
+      "Use the adiabatic temperature-volume relation.",
+      "With no heat transfer, work on the gas equals $\\Delta U$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "47"
+      }
+    ]
+  },
+  {
+    "statement": "Concentric conducting spherical shells have radii $a$ for the inner shell and $2a$ to $3a$ for the outer shell. Relative to infinity their potentials are zero and $kQ/(3a)$ respectively. What charge is on the inner shell?",
+    "subject": "electromagnetism",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$-3Q/2$",
+      "B": "$-2Q/3$",
+      "C": "$-Q/3$",
+      "D": "$-Q/2$"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "For inner charge $q$, the potential difference is $0-kQ/(3a)=kq(1/a-1/(2a))$. Thus $q=-2Q/3$.",
+    "hints": [
+      "The potential is constant through the outer metal.",
+      "Only enclosed charge creates the field in the gap."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "48"
+      }
+    ]
+  },
+  {
+    "statement": "An electron has kinetic energy twice its rest energy. Find its speed in units of $10^8$ m/s for $c=3.00\\times10^8$ m/s.",
+    "subject": "modern_physics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "2.83",
+      "B": "2.60",
+      "C": "2.00",
+      "D": "1.50"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "Here $\\gamma=3$, so $v=c\\sqrt{1-1/9}=2.83\\times10^8$ m/s.",
+    "hints": [
+      "Add the rest energy to obtain total energy.",
+      "The Lorentz factor is total energy divided by rest energy."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "49"
+      }
+    ]
+  },
+  {
+    "statement": "Uniform changing magnetic flux through a square loop induces emf of magnitude $E$. Three identical resistive bulbs are in series around its edge. An ideal voltmeter follows a diagonal, splitting the loop into halves with two bulbs on one path and one on the other. What magnitude does it read?",
+    "subject": "electromagnetism",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$E/2$",
+      "B": "$E/3$",
+      "C": "$2E/3$",
+      "D": "$E/6$"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Each bulb drops $E/3$. The half-area triangle has induced emf $E/2$. The meter accounts for the remaining magnitude $E/2-E/3=E/6$.",
+    "hints": [
+      "Find each bulb's resistive drop from the entire loop.",
+      "Apply Faraday's law to the triangle containing one bulb."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2015",
+        "source_problem": "50"
+      }
+    ]
+  },
+  {
+    "statement": "Six readings in cm are 5.05, 5.06, 5.07, 5.06, 5.07 and 5.09. What mean should be recorded to the original decimal precision?",
+    "subject": "experimental_physics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "5.06 cm",
+      "B": "5.066 cm",
+      "C": "5.1 cm",
+      "D": "5.07 cm"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The sum is 30.40 cm and the mean is 5.06667 cm approximately. To hundredths this gives 5.07 cm.",
+    "hints": [
+      "Sum the six readings.",
+      "The count is exact. Round only the result."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "2"
+      }
+    ]
+  },
+  {
+    "statement": "Three equal weights hang motionless one below another. String A connects the ceiling to the top weight, B joins the upper two and C joins the lower two. Which has greatest tension?",
+    "subject": "mechanics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "A alone",
+      "B": "B alone",
+      "C": "C alone",
+      "D": "All equal"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "For each weight $W$, the tensions from the bottom upward are $W,2W,3W$. A carries all three.",
+    "hints": [
+      "Imagine cutting one string.",
+      "Count the masses it supports."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "4"
+      }
+    ]
+  },
+  {
+    "statement": "What does MRI stand for in medical imaging?",
+    "subject": "modern_physics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Medical radio imaging",
+      "B": "Magnetic radioisotope injection",
+      "C": "Magnetic resonance imaging",
+      "D": "Multiaxis radar injection"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Magnetic resonance imaging forms images from signals produced by nuclear spins responding to radio pulses in a magnetic field.",
+    "hints": [
+      "The scanner uses a strong magnetic field.",
+      "Radio pulses excite nuclear spins at a characteristic frequency."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "6"
+      }
+    ]
+  },
+  {
+    "statement": "A cart at rest reaches 7.60 m/s after 3.00 s of constant acceleration. Find the distance covered in metres.",
+    "subject": "mechanics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "5.7",
+      "B": "16.1",
+      "C": "11.4",
+      "D": "22.8"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Area gives distance $3.00(7.60)/2=11.4$ m.",
+    "hints": [
+      "Sketch speed against time.",
+      "The triangle's base is 3.00 s."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "7"
+      }
+    ]
+  },
+  {
+    "statement": "A 2.50 kg oscillator has $x=0.20\\cos(8.00t+0.50)$ in SI units. Find the amplitude in metres.",
+    "subject": "shm",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "8.00",
+      "B": "0.50",
+      "C": "0.20",
+      "D": "1.60"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Displacement runs from $-0.20$ to $0.20$ m, so its maximum magnitude is 0.20 m.",
+    "hints": [
+      "Look outside the cosine.",
+      "The cosine ranges from minus one to one."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "8"
+      }
+    ]
+  },
+  {
+    "statement": "Charges $-Q$ at $(-a,0)$ and $+Q$ at $(a,0)$ have $Q,a>0$. Which way does their net electric field point at $(0,d)$ with $d>0$?",
+    "subject": "electromagnetism",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Right",
+      "B": "Up",
+      "C": "Down",
+      "D": "Left"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Both fields point partly left. Their vertical components are equal and opposite, leaving a leftward field.",
+    "hints": [
+      "Compare the distances to the observation point.",
+      "The positive charge pushes a test charge away, the negative attracts it."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "10"
+      }
+    ]
+  },
+  {
+    "statement": "A crate gains 36 J of kinetic energy as its speed rises from 2 to 4 m/s. Find its mass in kg.",
+    "subject": "mechanics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "3",
+      "B": "9",
+      "C": "6",
+      "D": "18"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "$36=m(4^2-2^2)/2=6m$ in SI units, giving 6 kg.",
+    "hints": [
+      "Use the change in kinetic energy.",
+      "Subtract the squares of the speeds."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "11"
+      }
+    ]
+  },
+  {
+    "statement": "A 5 kg crate travels right at 4 m/s with acceleration 3 m/s$^2$ to the right against 8 N of friction. Find the magnitude of the net force in N.",
+    "subject": "mechanics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "7",
+      "B": "23",
+      "C": "15",
+      "D": "20"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Newton's second law gives $F_{\\rm net}=ma=5(3)=15$ N. Friction is already included in this resultant.",
+    "hints": [
+      "Distinguish applied force from total force.",
+      "Use the measured acceleration directly."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "12"
+      }
+    ]
+  },
+  {
+    "statement": "Whose law describes a restoring force proportional to small displacement from equilibrium for an ideal spring?",
+    "subject": "mechanics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Isaac Newton",
+      "B": "Robert Hooke",
+      "C": "Blaise Pascal",
+      "D": "Johannes Kepler"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "Hooke's law gives a linear restoring force with spring constant $k$. The minus sign indicates the restoring direction.",
+    "hints": [
+      "The force points opposite the displacement.",
+      "The relation is $F=-kx$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "13"
+      }
+    ]
+  },
+  {
+    "statement": "A box rests on the floor of an upward-accelerating lift. Which force is paired by Newton's third law with Earth's gravitational pull on the box?",
+    "subject": "mechanics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "The floor's force on the box",
+      "B": "The box's gravitational pull on Earth",
+      "C": "The box's push on the floor",
+      "D": "The cable's pull on the lift"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The box attracts Earth with a force equal and opposite to its weight. The lift's acceleration changes the normal force, a separate contact interaction.",
+    "hints": [
+      "The interaction here is gravitational.",
+      "Reverse the roles of Earth and box."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "14"
+      }
+    ]
+  },
+  {
+    "statement": "A toy car starts at 60 cm/s rightward and ends at 40 cm/s leftward after 5 s. It finishes 10 cm left of its start. Find the magnitude of its average velocity in cm/s.",
+    "subject": "mechanics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "4",
+      "B": "10",
+      "C": "50",
+      "D": "2"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The displacement magnitude is 10 cm over 5 s, giving $10/5=2$ cm/s.",
+    "hints": [
+      "Use the net displacement.",
+      "No constant acceleration is specified."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "16"
+      }
+    ]
+  },
+  {
+    "statement": "A wooden rectangular block of mass 17.8 g has sides 3.00, 4.00 and 2.00 cm. Find its average density in kg/m$^3$.",
+    "subject": "fluids",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "7.42",
+      "B": "742",
+      "C": "74.2",
+      "D": "7420"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The mass is 0.0178 kg and the volume is $24\\times10^{-6}$ cubic metres. Their ratio gives 742 kg/m$^3$ rounded.",
+    "hints": [
+      "Multiply the three lengths.",
+      "One cubic centimetre is $10^{-6}$ cubic metre."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "18"
+      }
+    ]
+  },
+  {
+    "statement": "Who shared the 2013 Nobel Prize in Physics with Francois Englert for a mechanism explaining how elementary particles acquire mass?",
+    "subject": "modern_physics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Stephen Hawking",
+      "B": "Peter Higgs",
+      "C": "Edwin Hubble",
+      "D": "Brian Greene"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "Peter Higgs shared the award with Englert. The particle observed at CERN is known as the Higgs boson.",
+    "hints": [
+      "The mechanism predicts a scalar particle.",
+      "The particle was observed by ATLAS and CMS."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "19"
+      }
+    ]
+  },
+  {
+    "statement": "A stationary block on a slope experiences a 62 N normal force and 38 N of static friction. Its only other force is gravity. With $g=10$ m/s$^2$ and static coefficient 0.92, estimate its mass in kg.",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "6.2",
+      "B": "8.4",
+      "C": "7.3",
+      "D": "10"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The weight balances their resultant $\\sqrt{62^2+38^2}=72.7$ N. Dividing by 10 gives about 7.3 kg.",
+    "hints": [
+      "Normal and friction are perpendicular.",
+      "Use the actual friction force, not its maximum."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "20"
+      }
+    ]
+  },
+  {
+    "statement": "A 57 cm air column closed at one end and open at the other resonates in the third harmonic. With sound speed 342 m/s, find the frequency in Hz, ignoring end effects.",
+    "subject": "waves_optics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "150",
+      "B": "300",
+      "C": "450",
+      "D": "600"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "$L=3\\lambda/4$ gives $\\lambda=0.76$ m. Then $f=342/0.76=450$ Hz.",
+    "hints": [
+      "Closed and open ends are displacement nodes and antinodes respectively.",
+      "The third harmonic fits three quarter wavelengths."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "21"
+      }
+    ]
+  },
+  {
+    "statement": "Identical bulbs 1 and 2 are in parallel. Their combination is in series with bulb 3 across an ideal battery. Assuming constant resistance, how do brightnesses rank?",
+    "subject": "electromagnetism",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$1=2>3$",
+      "B": "$1<2<3$",
+      "C": "$1=2=3$",
+      "D": "$1=2<3$"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Each parallel bulb takes half the current in bulb 3. Since power scales as $I^2R$, each dissipates a quarter of its power.",
+    "hints": [
+      "Compare the current paths.",
+      "The whole current passes through bulb 3."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "22"
+      }
+    ]
+  },
+  {
+    "statement": "Identical coins X and Y ride without slipping on a horizontal turntable spinning steadily. X is half as far from the axis as Y. Find the ratio of static friction magnitudes $f_X/f_Y$.",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$1/4$",
+      "B": "$1/2$",
+      "C": "$2$",
+      "D": "$4$"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "With $f=m\\omega^2r$, halving radius halves the required friction. The ratio is $1/2$.",
+    "hints": [
+      "Both coins share angular speed.",
+      "Friction supplies radial acceleration."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "23"
+      }
+    ]
+  },
+  {
+    "statement": "A horizontal bar magnet has its south pole on the left and north pole on the right. At a point directly above its midpoint in the page, which way does its magnetic field point?",
+    "subject": "electromagnetism",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Right",
+      "B": "Up",
+      "C": "Out of the page",
+      "D": "Left"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "At the perpendicular bisector, the field points from the north side toward the south side, hence left.",
+    "hints": [
+      "Outside the magnet, trace field lines from north to south.",
+      "Symmetry cancels vertical contributions."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "24"
+      }
+    ]
+  },
+  {
+    "statement": "What is the bending of a transmitted ray as it crosses obliquely between transparent media of different refractive indices called?",
+    "subject": "waves_optics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Diffraction",
+      "B": "Refraction",
+      "C": "Interference",
+      "D": "Polarization"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "Refraction occurs when the change in wave speed at a boundary changes the propagation direction at oblique incidence.",
+    "hints": [
+      "The speed changes at the interface.",
+      "Snell's law relates the two directions."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "25"
+      }
+    ]
+  },
+  {
+    "statement": "Solid iron and aluminium cubes of equal mass are completely submerged in water with water reaching every face. Iron is denser. Which has the larger buoyant force?",
+    "subject": "fluids",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Iron",
+      "B": "Aluminium",
+      "C": "They are equal",
+      "D": "It depends on their common mass"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "Aluminium occupies more volume and displaces more water. Its buoyant force $\\rho_{\\rm water}gV$ is larger.",
+    "hints": [
+      "Buoyancy measures displaced water weight.",
+      "At fixed mass, volume is inversely proportional to density."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "26"
+      }
+    ]
+  },
+  {
+    "statement": "A magnetic field bends an electron into a circle at speed $v$. How much work does the magnetic force do over half a revolution of radius $R$?",
+    "subject": "electromagnetism",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Zero",
+      "B": "$mv^2/2$",
+      "C": "$mv^2$",
+      "D": "$\\pi mv^2$"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The magnetic force is perpendicular to velocity at every instant. Its power and therefore its total work are zero.",
+    "hints": [
+      "Compare the force direction with instantaneous motion.",
+      "Work uses the component parallel to displacement."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "29"
+      }
+    ]
+  },
+  {
+    "statement": "Approximate the Moon's acceleration toward Earth in m/s$^2$ using orbital radius $3.84\\times10^8$ m and Earth's $GM=3.99\\times10^{14}$ in SI. Ignore the Sun.",
+    "subject": "gravitation",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$3\\times10^{-6}$",
+      "B": "$3\\times10^{-1}$",
+      "C": "$3\\times10^{-3}$",
+      "D": "$3\\times10^1$"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "$GM/r^2=3.99\\times10^{14}/(3.84\\times10^8)^2=0.00271$ m/s$^2$, closest to $3\\times10^{-3}$.",
+    "hints": [
+      "Use gravitational acceleration at the orbital radius.",
+      "Square the entire distance, including its power of ten."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "30"
+      }
+    ]
+  },
+  {
+    "statement": "A crane delivers 0.10 W of useful power while lifting 0.20 kg vertically at constant speed. Find its speed in m/s for $g=10$ m/s$^2$.",
+    "subject": "mechanics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "0.02",
+      "B": "0.5",
+      "C": "0.05",
+      "D": "2"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The force is 2 N. Thus $v=P/F=0.10/2=0.05$ m/s.",
+    "hints": [
+      "The lifting force balances weight.",
+      "Power is lifting force times speed."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "31"
+      }
+    ]
+  },
+  {
+    "statement": "What physical quantity has the units of Planck's constant times the speed of light divided by a distance of three metres?",
+    "subject": "modern_physics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Momentum",
+      "B": "Energy",
+      "C": "Power",
+      "D": "Force"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "Multiplying joule seconds by inverse seconds gives joules. Equivalently $hc/\\lambda$ is photon energy.",
+    "hints": [
+      "Planck's constant has units of joule seconds.",
+      "Speed divided by length has units of inverse seconds."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "32"
+      }
+    ]
+  },
+  {
+    "statement": "An object accelerates uniformly from $+5$ m/s to $-1$ m/s in 3 s. Find the average speed in m/s.",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "2.00",
+      "B": "2.17",
+      "C": "3.00",
+      "D": "4.00"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "Acceleration is $-2$ m/s$^2$. It travels 6.25 m before stopping at 2.5 s, then 0.25 m back. Average speed is $6.50/3=2.17$ m/s.",
+    "hints": [
+      "It reverses direction.",
+      "Add the two triangular areas in the speed graph."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "33"
+      }
+    ]
+  },
+  {
+    "statement": "Two separate coplanar wire loops lie side by side. The left loop carries clockwise current from a fixed voltage source as its resistance rises. What are the left loop's own central field direction and the induced current sense in the passive right loop?",
+    "subject": "electromagnetism",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Into page, counterclockwise",
+      "B": "Into page, clockwise",
+      "C": "Out of page, counterclockwise",
+      "D": "Out of page, clockwise"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "Clockwise current produces inward central field and outward return flux through the neighbour. The weakening current reduces that outward flux, inducing counterclockwise current to sustain it.",
+    "hints": [
+      "The field outside the driven loop returns in the opposite direction.",
+      "Apply Lenz's law to the diminishing flux through the right loop."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "34"
+      }
+    ]
+  },
+  {
+    "statement": "Which statement holds for a conductor in electrostatic equilibrium?",
+    "subject": "electromagnetism",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "The exterior field is always zero",
+      "B": "The surface field must be tangential",
+      "C": "Potential increases along its surface",
+      "D": "Any nonzero field immediately outside a smooth surface is normal to it"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Charges redistribute until the tangential component vanishes. The remaining external field, when present, is perpendicular to the surface.",
+    "hints": [
+      "Consider a mobile surface charge.",
+      "A tangential field would accelerate it."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "35"
+      }
+    ]
+  },
+  {
+    "statement": "A real object is placed at variable distance from a concave mirror of focal length $f$. In the paraxial model which region cannot contain its image?",
+    "subject": "waves_optics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Between the pole and focus in front",
+      "B": "Beyond the focus in front",
+      "C": "Behind the mirror within distance $f$",
+      "D": "Behind the mirror farther than $f$"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "Real images require $0<1/q<1/f$, hence $q>f$. Virtual images can have any negative distance. The front interval from pole to focus is excluded.",
+    "hints": [
+      "Use $1/q=1/f-1/p$ with positive object distance.",
+      "If $q$ is positive, compare it with $f$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "36"
+      }
+    ]
+  },
+  {
+    "statement": "A hypothetical monatomic ideal gas has molar mass 458.7 g/mol at 20 degrees Celsius. Estimate the RMS atomic speed in m/s with $R=8.31$ J/(mol K).",
+    "subject": "thermodynamics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "33",
+      "B": "191",
+      "C": "4",
+      "D": "126"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Substitution gives $\\sqrt{3(8.31)(293.15)/0.4587}=126$ m/s approximately.",
+    "hints": [
+      "Convert the molar mass to kg/mol and temperature to kelvin.",
+      "Use $v_{\\rm rms}^2=3RT/M$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "37"
+      }
+    ]
+  },
+  {
+    "statement": "A 9 V ideal battery, 3 kilohm resistor, 1 kilohm resistor and 10 microfarad capacitor form a series loop in that order. After a long time a switch connects the resistor junction to battery negative, bypassing the 1 kilohm and capacitor together. What current flows through the switch?",
+    "subject": "electromagnetism",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "12 mA falling to 3 mA",
+      "B": "3 mA rising to 12 mA",
+      "C": "9 mA falling to 3 mA",
+      "D": "Steady 3 mA"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The battery supplies $9/3000=3$ mA. Initially the capacitor adds $9/1000=9$ mA, which decays to zero. The total falls from 12 to 3 mA.",
+    "hints": [
+      "The charged capacitor initially retains 9 V.",
+      "The source and discharging capacitor feed the switch in the same direction."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "38"
+      }
+    ]
+  },
+  {
+    "statement": "Two uniform disks X and Y have equal radii and equal positive rotational energies, but X is lighter. Both spin counterclockwise about fixed centres. Equal tangential forces speed them up at their rims for equal times. Compare final angular momenta and energies.",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$L_X<L_Y,\\ K_X<K_Y$",
+      "B": "$L_X=L_Y,\\ K_X=K_Y$",
+      "C": "$L_X>L_Y,\\ K_X>K_Y$",
+      "D": "$L_X<L_Y,\\ K_X>K_Y$"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "X begins with smaller angular momentum and retains that ordering. Its energy gain $J\\sqrt{2K/I}+J^2/(2I)$ is greater because its inertia is smaller.",
+    "hints": [
+      "Initially $L=\\sqrt{2IK}$, and both gain equal angular impulse $J$.",
+      "Expand the new energy $(L+J)^2/(2I)$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "39"
+      }
+    ]
+  },
+  {
+    "statement": "A projectile leaves a cliff at 15.9 degrees above horizontal and lands 4.33 s later at 34.4 degrees below horizontal. Ignoring drag, find impact speed in m/s with $g=10$ m/s$^2$.",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "60.7",
+      "B": "54.1",
+      "C": "46.4",
+      "D": "43.3"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "Equating that change to 43.3 m/s gives $u=44.7$ m/s approximately. Impact speed is $u/\\cos34.4^\\circ$, about 54.1 m/s.",
+    "hints": [
+      "Let the constant horizontal speed be $u$.",
+      "The vertical velocity change has magnitude $u(\\tan15.9^\\circ+\\tan34.4^\\circ)$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "40"
+      }
+    ]
+  },
+  {
+    "statement": "Whose exclusion principle forbids two electrons in one atom from sharing all four quantum numbers?",
+    "subject": "modern_physics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Enrico Fermi",
+      "B": "Albert Einstein",
+      "C": "Isaac Newton",
+      "D": "Wolfgang Pauli"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Pauli's exclusion principle forbids identical fermions from occupying the same single-particle quantum state.",
+    "hints": [
+      "Electrons are fermions.",
+      "Sharing an orbital requires opposite spin projections."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "41"
+      }
+    ]
+  },
+  {
+    "statement": "An ideal polarizer transmits one quarter of the intensity of a linearly polarized beam. What acute angle in degrees separates the incident polarization from the transmission axis?",
+    "subject": "waves_optics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "30",
+      "B": "45",
+      "C": "60",
+      "D": "75"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "$\\cos^2\\theta=1/4$ gives $\\cos\\theta=1/2$ for the acute angle, so $\\theta=60^\\circ$.",
+    "hints": [
+      "Apply Malus's law.",
+      "The intensity fraction is the square of the electric-field projection factor."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "42"
+      }
+    ]
+  },
+  {
+    "statement": "A uniform slender rod of length $L$ pivots freely at one end in a vertical plane. Released from angle $\\theta$ between zero and 90 degrees above horizontal, what is its initial angular acceleration magnitude?",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$3g\\sin\\theta/(2L)$",
+      "B": "$6g\\cos\\theta/L$",
+      "C": "$3g\\sin\\theta/L$",
+      "D": "$3g\\cos\\theta/(2L)$"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Torque is $MgL\\cos\\theta/2$. Divide by $ML^2/3$ to get $3g\\cos\\theta/(2L)$.",
+    "hints": [
+      "Gravity acts at the centre of mass.",
+      "Use horizontal lever arm and inertia about the end."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "43"
+      }
+    ]
+  },
+  {
+    "statement": "An isosceles right glass prism has index 2 in air. Its hypotenuse is vertical on the left and its right-angle vertex is on the right. A horizontal ray enters normally above the midpoint. In which direction does it emerge?",
+    "subject": "waves_optics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Up",
+      "B": "Left",
+      "C": "Right",
+      "D": "Down"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The critical angle is $\\arcsin(1/2)=30^\\circ$. At each sloping face the 45 degree incidence gives total internal reflection. The ray turns down, then left, emerging normally.",
+    "hints": [
+      "Compare 45 degrees with the critical angle.",
+      "Trace reflections from both sloping faces."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "44"
+      }
+    ]
+  },
+  {
+    "statement": "A uniform thin rod pivoted at one end has small-swing period $T$. A second uniform rod has twice the mass and twice the length and swings about its own end. What is its period?",
+    "subject": "shm",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$2T$",
+      "B": "$\\sqrt{2}T$",
+      "C": "$T$",
+      "D": "$T/\\sqrt{2}$"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The period $2\\pi\\sqrt{I/(MgL/2)}=2\\pi\\sqrt{2L/(3g)}$ is independent of mass and increases by $\\sqrt{2}$.",
+    "hints": [
+      "Use the physical pendulum formula.",
+      "Insert $I=ML^2/3$ and centre distance $L/2$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "45"
+      }
+    ]
+  },
+  {
+    "statement": "A monatomic ideal gas expands at constant pressure and does 80 J of work. Find the heat it absorbs in joules.",
+    "subject": "thermodynamics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "200",
+      "B": "120",
+      "C": "80",
+      "D": "40"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The gas gains 120 J of internal energy and delivers 80 J of work, so it absorbs 200 J.",
+    "hints": [
+      "Use $P\\Delta V=nR\\Delta T$.",
+      "Internal energy rises by $3nR\\Delta T/2$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "46"
+      }
+    ]
+  },
+  {
+    "statement": "A parallel-plate air capacitor of capacitance $C$ is charged to $V$ and isolated. A dielectric of relative permittivity $\\kappa$ fills the gap. What is the new voltage?",
+    "subject": "electromagnetism",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$\\kappa V$",
+      "B": "$V$",
+      "C": "$V/\\kappa^2$",
+      "D": "$V/\\kappa$"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The isolated plates retain charge $CV$. The new voltage is $CV/(\\kappa C)=V/\\kappa$.",
+    "hints": [
+      "What stays fixed after disconnection?",
+      "Capacitance becomes $\\kappa C$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "47"
+      }
+    ]
+  },
+  {
+    "statement": "A 632.8 nm laser illuminates a single slit. The central maximum on a screen 1.25 m away spans 1.00 m between first minima. Estimate the slit width in micrometres, using exact angle geometry.",
+    "subject": "waves_optics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "0.85",
+      "B": "1.70",
+      "C": "1.58",
+      "D": "3.40"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The sine is $0.50/\\sqrt{1.25^2+0.50^2}$. Dividing 0.6328 micrometres by this gives about 1.70 micrometres.",
+    "hints": [
+      "Each minimum lies half a metre from the centre.",
+      "Use $\\tan\\theta=0.50/1.25$ and $a\\sin\\theta=\\lambda$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "48"
+      }
+    ]
+  },
+  {
+    "statement": "A uniform solid disk spins clockwise at $\\omega_0$ with its centre initially stationary. It is set on a rough level floor and slips before rolling right without slip. Find the angular speed when slipping ends.",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$\\omega_0/2$",
+      "B": "$3\\omega_0/5$",
+      "C": "$\\omega_0/3$",
+      "D": "$2\\omega_0/3$"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Angular impulse gives $(MR^2/2)(\\omega_0-\\omega)=JR=MR^2\\omega$. Thus $\\omega=\\omega_0/3$.",
+    "hints": [
+      "Use the friction impulse $J$ for both translation and rotation.",
+      "At rolling onset $J=Mv=MR\\omega$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "49"
+      }
+    ]
+  },
+  {
+    "statement": "Two clocks read zero together. One departs Earth directly away at $0.8c$. When the Earth clock reads 90 s, what reading in seconds is visible on the departing clock through a telescope? Ignore acceleration.",
+    "subject": "modern_physics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "50",
+      "B": "30",
+      "C": "54",
+      "D": "72"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The signal was emitted at $90/1.8=50$ s in the Earth frame. The traveling clock reads $50\\sqrt{1-0.8^2}=30$ s at emission.",
+    "hints": [
+      "Account for signal travel time before time dilation.",
+      "A signal emitted at Earth-frame time $t$ arrives at $t+0.8t$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2014",
+        "source_problem": "50"
+      }
+    ]
+  },
+  {
+    "statement": "A bead starts from rest and slides without friction down a uniform helix with vertical axis and nonzero pitch. How does its acceleration magnitude depend on time while on the helix? Take $A,B$ as positive constants.",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$Bt^2$",
+      "B": "$A+Bt$",
+      "C": "$A$",
+      "D": "$\\sqrt{A+Bt^4}$"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "With constant tangential acceleration $a_t$, speed grows as $a_t t$. The perpendicular acceleration grows as $t^2$, so the magnitude is $\\sqrt{a_t^2+Bt^4}$.",
+    "hints": [
+      "Gravity has a constant component along the tangent.",
+      "The normal acceleration is squared speed divided by constant curvature radius."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2016",
+        "source_problem": "4"
+      }
+    ]
+  },
+  {
+    "statement": "A particle is fired up and right inside a box accelerating steadily right. Gravity acts downward and the launch velocity relative to the box is not parallel to the effective gravity line. Before contact with any wall, how does its path appear in the box?",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "A parabola opening straight down",
+      "B": "A parabola opening up and right",
+      "C": "A parabola opening down and left",
+      "D": "A circular arc"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The particle has acceleration $(-a,-g)$ in box coordinates. With a nonzero transverse launch component, the trajectory is a parabola opening along that vector.",
+    "hints": [
+      "Subtract the box acceleration.",
+      "The relative acceleration is a constant vector with two nonzero components."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2016",
+        "source_problem": "5"
+      }
+    ]
+  },
+  {
+    "statement": "Inside a large box accelerating right, a particle is launched up and right under gravity. The box acceleration is tuned so that the particle returns exactly to its launch point in the box. What relative path does it follow?",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "A straight segment traversed both ways",
+      "B": "A circular loop",
+      "C": "An ellipse",
+      "D": "A curved parabola with distinct outgoing and incoming branches"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "From $\\mathbf{v}_0t+\\mathbf{a}t^2/2=0$ the vectors are collinear. The particle slows along its initial line, stops and retraces it.",
+    "hints": [
+      "Set the vector displacement to zero at a positive time.",
+      "The constant acceleration must be antiparallel to launch velocity."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2016",
+        "source_problem": "6"
+      }
+    ]
+  },
+  {
+    "statement": "A mass at the midpoint of an initially relaxed horizontal spring with fixed ends moves without friction perpendicular to the original spring line. How does its oscillation period vary as transverse amplitude increases?",
+    "subject": "shm",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Increases without bound",
+      "B": "Stays constant",
+      "C": "Decreases toward a nonzero limit",
+      "D": "Decreases toward zero"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "For half-spring stiffness $k$, $-F/x=2k(1-b/\\sqrt{b^2+x^2})$ increases toward $2k$. The restoring acceleration per unit amplitude thus increases at each fixed fraction of the excursion, shortening the period toward $2\\pi\\sqrt{m/(2k)}$.",
+    "hints": [
+      "For original half-length $b$, each half extends by $\\sqrt{b^2+x^2}-b$.",
+      "Resolve each tension transversely and consider restoring force per unit displacement."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2016",
+        "source_problem": "7"
+      }
+    ]
+  },
+  {
+    "statement": "If solar attraction were a central inverse-cube force, which of Kepler's laws would still hold generally? I denotes elliptical paths, II equal swept areas in equal times, III the usual period squared versus semimajor axis cubed law.",
+    "subject": "gravitation",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "I only",
+      "B": "II only",
+      "C": "I and II",
+      "D": "II and III"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "Central force preserves angular momentum and hence areal velocity. Inverse-cube attraction does not give general ellipses, and circular balance gives $T^2$ proportional to $r^4$. Only II survives.",
+    "hints": [
+      "Check the torque about the Sun.",
+      "Test the period law even for a circular orbit."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2016",
+        "source_problem": "8"
+      }
+    ]
+  },
+  {
+    "statement": "A 2 kg block hangs from the ceiling and supports a 4 kg block below it, both via stretched massless elastic cords in equilibrium. The upper cord is cut just above the 2 kg block. Find the initial downward accelerations of upper and lower blocks in m/s$^2$ with $g=10$ m/s$^2$.",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "10 and 10",
+      "B": "10 and 0",
+      "C": "20 and 10",
+      "D": "30 and 0"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The upper block feels 20 N of weight plus 40 N downward from the lower cord, giving $60/2=30$. The lower block remains momentarily balanced.",
+    "hints": [
+      "Lengths cannot jump at the instant of cutting.",
+      "The lower cord still pulls with 40 N."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2016",
+        "source_problem": "10"
+      }
+    ]
+  },
+  {
+    "statement": "A mass $m$ moving at $v_0$ strikes a resting mass $\\alpha m$, where $0<\\alpha<1$. In a head-on collision with restitution between zero and one, what range is possible for the struck body's speed divided by $v_0$?",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$[0,1/(1+\\alpha)]$",
+      "B": "$[1,2]$",
+      "C": "$[\\alpha/(1+\\alpha),1]$",
+      "D": "$[1/(1+\\alpha),2/(1+\\alpha)]$"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Eliminating $v_1$ from $v_1+\\alpha v_2=v_0$ gives $v_2/v_0=(1+e)/(1+\\alpha)$. The endpoints follow from $e=0,1$.",
+    "hints": [
+      "Conserve momentum.",
+      "Use separation speed $v_2-v_1=ev_0$."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2016",
+        "source_problem": "13"
+      }
+    ]
+  },
+  {
+    "statement": "A horizontal rod pivots freely at one end. An unstretched spring perpendicular to the rod at its tip gives small rotational oscillations at frequency $f$. Move its attachment to the midpoint and reposition the anchor to keep the spring perpendicular and relaxed. Find the new frequency.",
+    "subject": "shm",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$f/2$",
+      "B": "$f/\\sqrt{2}$",
+      "C": "$f$",
+      "D": "$2f$"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The restoring torque is $-kr^2\\theta$. Frequency scales as $r$ because the inertia is fixed, so halving $r$ halves the frequency.",
+    "hints": [
+      "The rod inertia stays the same.",
+      "At attachment radius $r$, spring extension is about $r\\theta$."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2016",
+        "source_problem": "14"
+      }
+    ]
+  },
+  {
+    "statement": "A horizontal rod of length $b$ pivots at one end. A long spring of natural length $L\\gg b$ attached perpendicularly at the tip, initially relaxed, gives small-swing frequency $f$. Its anchor is moved onto the rod's extended axis beyond the tip so that the spring is stretched by $b$. Find the new small-swing frequency to leading order in $b/L$.",
+    "subject": "shm",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$f/2$",
+      "B": "$\\sqrt{3}f$",
+      "C": "$f$",
+      "D": "$3f$"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "A small rotation gives lever arm approximately $b\\theta$ for the axial tension. Thus torque is again $-kb^2\\theta$ to leading order. The same inertia and stiffness give frequency $f$.",
+    "hints": [
+      "The initial perpendicular arrangement has torsional stiffness $kb^2$.",
+      "For the new arrangement take tension $kb$ and almost fixed force direction."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2016",
+        "source_problem": "15"
+      }
+    ]
+  },
+  {
+    "statement": "A thin hollow spherical ball of radius $R$ slides right while spinning counterclockwise at angular speed $\\omega$. What initial centre speed lets floor friction stop translation and rotation simultaneously?",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$2R\\omega/3$",
+      "B": "$2R\\omega/5$",
+      "C": "$R\\omega$",
+      "D": "$3R\\omega/5$"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "To remove the translation $J=mv$. Requiring $mvR=I\\omega$ also removes the spin, giving $v=2R\\omega/3$.",
+    "hints": [
+      "Friction must remove both linear and angular momenta.",
+      "Use $I=2mR^2/3$ and angular impulse $JR$."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2016",
+        "source_problem": "17"
+      }
+    ]
+  },
+  {
+    "statement": "A bead starts with negligible speed at the top of a smooth vertical semicircular wire of radius $R$. It leaves the bottom horizontally and falls a further height $H$, covering horizontal distance $D$. What shape is the plot of $RH$ vertically against $D^2$ horizontally?",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Straight line with positive intercept",
+      "B": "Upward-curving parabola",
+      "C": "Decreasing hyperbola",
+      "D": "Straight line through zero"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Energy gives $v^2=4gR$, and free fall gives $t^2=2H/g$. Therefore $D^2=8RH$, a line through zero of slope $1/8$.",
+    "hints": [
+      "The drop on the wire is $2R$.",
+      "Multiply horizontal exit speed by fall time."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2016",
+        "source_problem": "19"
+      }
+    ]
+  },
+  {
+    "statement": "A uniform prism rests on its broad face on a slowly tilting plane. Its cross section along the slope is an isosceles right triangle with base $2h$ on the plane and height $h$. Find the threshold static friction coefficient separating sliding first from tipping first.",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "0.71",
+      "B": "1.50",
+      "C": "1.73",
+      "D": "3.00"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The centroid is $h$ uphill from the lower edge and $h/3$ above the plane. Thus $\\tan\\theta=h/(h/3)=3$. The sliding threshold is $\\tan\\theta=\\mu_s$, so tipping occurs first for $\\mu_s>3$.",
+    "hints": [
+      "The triangular centroid is one third of the height above the base.",
+      "At tipping, the weight line passes through the lower edge."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2016",
+        "source_problem": "20"
+      }
+    ]
+  },
+  {
+    "statement": "A mass $3m$ on a smooth level floor supports a mass $m$ directly above on a rigid massless rod of length $L$. An infinitesimal sideways nudge starts the fall in a vertical plane. How far horizontally does the upper mass travel before hitting the floor?",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$3L/4$",
+      "B": "$L/4$",
+      "C": "$L/3$",
+      "D": "$3L/5$"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The horizontal centre of mass stays fixed. If the lighter mass moves $x$, the heavier travels $L-x$ the other way. Then $mx=3m(L-x)$, giving $3L/4$.",
+    "hints": [
+      "No external force acts horizontally.",
+      "At contact the masses are horizontally separated by $L$."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2016",
+        "source_problem": "21"
+      }
+    ]
+  },
+  {
+    "statement": "A rigid massless rod of length $L$ initially holds mass $m$ vertically above mass $3m$ on a frictionless floor. After a negligible sideways nudge the rod falls in a vertical plane. Find the upper mass's speed immediately before floor contact.",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$\\sqrt{2gL}$",
+      "B": "$\\sqrt{gL}$",
+      "C": "$\\sqrt{2gL/3}$",
+      "D": "$\\sqrt{3gL/2}$"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "At contact the lower mass is momentarily still and the upper mass moves vertically. Thus $mgL=mv^2/2$, giving $v=\\sqrt{2gL}$.",
+    "hints": [
+      "When the rod is horizontal the endpoint velocities have identical horizontal components.",
+      "Conservation of horizontal momentum then forces both horizontal components to vanish."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2016",
+        "source_problem": "22"
+      }
+    ]
+  },
+  {
+    "statement": "A thin uniform rubber ring of mass $M$ and relaxed radius $R$ rotates steadily at angular speed $\\omega$ in free fall. Tension equals $k$ times the increase in circumference. Find the new circular radius for $M\\omega^2<4\\pi^2k$.",
+    "subject": "mechanics",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$4\\pi^2kR/(4\\pi^2k+M\\omega^2)$",
+      "B": "$2\\pi kR/(2\\pi k-M\\omega^2)$",
+      "C": "$R$",
+      "D": "$4\\pi^2kR/(4\\pi^2k-M\\omega^2)$"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Radial balance gives $T=M\\omega^2r/(2\\pi)$. Equate this with $2\\pi k(r-R)$ and solve to obtain $r=4\\pi^2kR/(4\\pi^2k-M\\omega^2)$.",
+    "hints": [
+      "Isolate a small arc subtending angle $d\\theta$.",
+      "The inward force is approximately $T\\,d\\theta$ and arc mass is $M\\,d\\theta/(2\\pi)$."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2016",
+        "source_problem": "23"
+      }
+    ]
+  },
+  {
+    "statement": "A motorboat travels at 5 m/s relative to water flowing south at 4 m/s. It heads so its ground track is due east across a 600 m river. Find the crossing time in seconds.",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "120",
+      "B": "150",
+      "C": "100",
+      "D": "200"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "A northward component of 4 m/s leaves $\\sqrt{5^2-4^2}=3$ m/s eastward. The time is $600/3=200$ s.",
+    "hints": [
+      "Cancel the southward current.",
+      "Find the remaining component of the boat's water-relative velocity."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2015",
+        "source_problem": "1"
+      }
+    ]
+  },
+  {
+    "statement": "A driver covers 25 km at 80 km/h and the next 75 km at 50 km/h with no stops. Find the average speed in km/h.",
+    "subject": "mechanics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "55.2",
+      "B": "57.5",
+      "C": "65",
+      "D": "61.5"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The trip takes $25/80+75/50=1.8125$ h, giving $100/1.8125=55.2$ km/h approximately.",
+    "hints": [
+      "Compute the time of each leg separately.",
+      "Use total distance divided by total time."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2015",
+        "source_problem": "2"
+      }
+    ]
+  },
+  {
+    "statement": "A 2 kg box starts at rest on level ground. Kinetic friction coefficient is 0.90 times the positive static coefficient. Across trials with different constant horizontal pulls, how does acceleration vary as pull increases through the breakaway threshold?",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Zero, then an upward jump followed by linear growth",
+      "B": "Zero, then continuous linear growth without a jump",
+      "C": "Linear growth from zero pull",
+      "D": "Zero, then a constant positive value"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "Before sliding the forces balance. Just above threshold acceleration jumps to about $0.10\\mu_s g$. It then follows $P/m-0.90\\mu_s g$ for pull $P$.",
+    "hints": [
+      "Static friction adjusts up to a maximum.",
+      "At breakaway friction drops to nine tenths of that maximum."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2015",
+        "source_problem": "4"
+      }
+    ]
+  },
+  {
+    "statement": "A projectile is fired directly at a target on a vertical wall. The target is 150 m from the muzzle along the 60 degree upward line of sight. For launch speed 100 m/s, $g=10$ m/s$^2$ and no drag, how far below the target in metres does it hit, to the nearest metre?",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "45",
+      "B": "7",
+      "C": "22",
+      "D": "11"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The common cosine factor cancels, giving $t=150/100=1.5$ s. The drop from the aiming line is $gt^2/2=11.25$ m, rounding to 11 m.",
+    "hints": [
+      "Find time to the wall using horizontal components.",
+      "Gravity adds a vertical displacement during that time."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2015",
+        "source_problem": "5"
+      }
+    ]
+  },
+  {
+    "statement": "On a frictionless track, 1.9 kg moves right at 1.7 m/s, 1.1 kg moves left at 2.5 m/s and 1.3 kg starts still. The carts collide. What is their final centre-of-mass velocity in m/s, taking right as positive?",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "0.11",
+      "B": "-0.11",
+      "C": "0.16",
+      "D": "1.40"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "Momentum is $1.9(1.7)-1.1(2.5)=0.48$ kg m/s. Total mass is 4.3 kg, giving 0.112 m/s rightward.",
+    "hints": [
+      "Collisions conserve the total momentum.",
+      "Include the stationary mass in the denominator."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2015",
+        "source_problem": "6"
+      }
+    ]
+  },
+  {
+    "statement": "A cart of mass $m$ at speed $v_0$ hits a stationary cart of mass $3m$, then the pair strikes a stationary cart of mass $9m$. All stick on a frictionless track. Find the last cart's final speed.",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$v_0/13$",
+      "B": "$v_0/10$",
+      "C": "$v_0/9$",
+      "D": "$v_0/3$"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "Conserving momentum across both impacts gives $mv_0=(1+3+9)mv$, so $v=v_0/13$.",
+    "hints": [
+      "Consider the entire three-cart system.",
+      "All carts finish at one speed."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2015",
+        "source_problem": "7"
+      }
+    ]
+  },
+  {
+    "statement": "In an isolated collision a 0.650 kg ball at 5.00 m/s strikes a resting 0.750 kg ball. The latter leaves at 4.00 m/s and the final paths are perpendicular. Find the lighter ball's final speed in m/s.",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "1.92",
+      "B": "2.32",
+      "C": "3.00",
+      "D": "4.64"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The missing momentum is $\\sqrt{(0.65\\times5)^2-(0.75\\times4)^2}=1.25$ kg m/s. Dividing by 0.650 kg gives 1.92 m/s.",
+    "hints": [
+      "Draw the momentum triangle.",
+      "The original momentum is the hypotenuse."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2015",
+        "source_problem": "9"
+      }
+    ]
+  },
+  {
+    "statement": "A 0.650 kg ball moving at 5.00 m/s strikes a stationary 0.750 kg ball in isolation. The heavier ball emerges at 4.00 m/s perpendicular to the lighter one's final motion. For initial total kinetic energy $K_i$, which range contains the change $\\Delta K=K_f-K_i$?",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$-K_i<\\Delta K<0$",
+      "B": "$\\Delta K=-K_i$",
+      "C": "$\\Delta K=0$",
+      "D": "$\\Delta K>0$"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "For final momenta $p_1,p_2$, conservation gives $p_i^2=p_1^2+p_2^2$. Write $p=p_2$. Thus $\\Delta K=(p^2/2)(1/0.750-1/0.650)<0$. Both still move so the loss is less than $K_i$.",
+    "hints": [
+      "Use the right angle to relate squared momenta.",
+      "Write each kinetic energy as $p^2/(2m)$."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2015",
+        "source_problem": "10"
+      }
+    ]
+  },
+  {
+    "statement": "A sphere floats with two thirds of its volume submerged in water. It is placed in oil of density three quarters that of water. What fraction becomes submerged?",
+    "subject": "fluids",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$1/2$",
+      "B": "$3/4$",
+      "C": "$8/9$",
+      "D": "$2/3$"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Water gives $\\rho_s=2\\rho_w/3$. In oil the fraction is $(2/3)/(3/4)=8/9$, so it still floats.",
+    "hints": [
+      "The sphere's density is unchanged.",
+      "Submerged fraction equals object density divided by fluid density."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2015",
+        "source_problem": "11"
+      }
+    ]
+  },
+  {
+    "statement": "Two 5 kg beads on a smooth massless horizontal rod rotate at 4 rad/s about its centre. They are each 1.5 m from the centre, held there by one light cord joining them along the rod. Find the tension in N.",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "60",
+      "B": "240",
+      "C": "120",
+      "D": "480"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "For one bead $T=mr\\omega^2=5(1.5)(4^2)=120$ N. The same tension acts at both ends.",
+    "hints": [
+      "Isolate a single bead.",
+      "The tension provides its entire radial force."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2015",
+        "source_problem": "14"
+      }
+    ]
+  },
+  {
+    "statement": "Two 5 kg beads rotate on a smooth massless horizontal rod about its centre at 4 rad/s, initially 1.5 m from the axis each. A motor slowly draws both inward to radius 0.50 m without external torque. What work does it do in J?",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "180",
+      "B": "360",
+      "C": "1620",
+      "D": "1440"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Inertia falls from 22.5 to 2.5 kg m$^2$ and angular momentum stays at 90 kg m$^2$/s. Work is the kinetic energy increase $1620-180=1440$ J.",
+    "hints": [
+      "Conserve angular momentum while inertia changes.",
+      "Use $K=L^2/(2I)$ before and after."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2015",
+        "source_problem": "15"
+      }
+    ]
+  },
+  {
+    "statement": "A 0.50 kg mass moves in one dimension. Potential energy has a stationary maximum of 15 J at 1 cm and a global minimum of $-10$ J at 3 cm. Its slope at 2 cm is about $-20$ J/cm. Which claim is false?",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Equilibrium is possible at 1 cm",
+      "B": "The minimum total energy is minus 10 J",
+      "C": "Acceleration at 2 cm is about 4 cm per second squared",
+      "D": "At total energy zero the largest possible kinetic energy is 10 J"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The slope gives about 2000 N, so acceleration is about 4000 m/s$^2$, far larger than claimed. Stationary points allow equilibrium and $K=E-U$ gives the other energy bounds.",
+    "hints": [
+      "Force is minus the potential gradient.",
+      "Convert joules per centimetre to joules per metre."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2015",
+        "source_problem": "16"
+      }
+    ]
+  },
+  {
+    "statement": "A thin solid flywheel of fixed shape and material density $\\rho$ spins at its tensile strength limit $\\sigma$. Up to a dimensionless shape factor, how does maximum stored rotational energy per unit mass scale?",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$\\sigma/\\rho$",
+      "B": "$\\rho/\\sigma$",
+      "C": "$\\sqrt{\\sigma/\\rho}$",
+      "D": "$\\sigma\\rho$"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "Stress from rotation scales as $\\rho\\omega^2r^2$. At failure $\\omega^2r^2$ scales as $\\sigma/\\rho$, as does the energy per unit mass.",
+    "hints": [
+      "Specific energy has dimensions of squared speed.",
+      "Compare tensile stress to density times rim speed squared."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2015",
+        "source_problem": "17"
+      }
+    ]
+  },
+  {
+    "statement": "For positive data a plot of $\\log y$ against $x$ is a straight line of nonzero slope, while $y$ against $x$ and $\\log y$ against $\\log x$ are curved. Which model fits for constants $a,b$?",
+    "subject": "experimental_physics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$y=ax+b$",
+      "B": "$y=ax^b$",
+      "C": "$y=a\\log x+b$",
+      "D": "$y=ae^{bx}$"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Writing $\\ln y=c+bx$ gives $y=e^ce^{bx}$. The intercept determines the prefactor $a=e^c$.",
+    "hints": [
+      "Write the equation of the straight plot.",
+      "Exponentiate both sides."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2015",
+        "source_problem": "18"
+      }
+    ]
+  },
+  {
+    "statement": "A vertical U-tube of uniform bore contains a total length $L$ of water. The free surfaces are displaced oppositely by a small distance and released. Ignoring viscosity and capillarity, find the oscillation frequency.",
+    "subject": "shm",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$\\sqrt{2g/L}/(2\\pi)$",
+      "B": "$\\sqrt{g/L}/(2\\pi)$",
+      "C": "$\\sqrt{g/(2L)}/(2\\pi)$",
+      "D": "$\\sqrt{2g/L}$"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "For area $A$ and density $\\rho$, $\\rho AL\\ddot{x}=-2\\rho gAx$. Thus $\\omega^2=2g/L$ and the frequency is $\\omega/(2\\pi)$.",
+    "hints": [
+      "The water levels differ by twice the displacement.",
+      "All water in the tube accelerates together."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2015",
+        "source_problem": "19"
+      }
+    ]
+  },
+  {
+    "statement": "A uniform U-tube holds a water column of total length $L$. Oil of density half that of water forms a column of length $L$ in one vertical arm. Both arms are open. What is the vertical difference between the free surfaces at equilibrium?",
+    "subject": "fluids",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$L/3$",
+      "B": "$L/2$",
+      "C": "$3L/4$",
+      "D": "$L/4$"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The water surface rises $L/2$ above interface level because $\\rho_w gh=(\\rho_w/2)gL$. Oil extends $L$ above it, leaving a difference of $L/2$.",
+    "hints": [
+      "Compare pressure on the two sides at the oil-water interface height.",
+      "Find the water height equivalent to the oil column."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2015",
+        "source_problem": "20"
+      }
+    ]
+  },
+  {
+    "statement": "A ball is launched vertically upward at 50 m/s from the ground. Each instantaneous bounce returns nine tenths of the impact speed. With $g=10$ m/s$^2$ and no drag, what total airborne time in seconds does the ideal sequence approach?",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "71",
+      "B": "100",
+      "C": "141",
+      "D": "200"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The first flight takes $2(50)/10=10$ s. The infinite sum is $10/(1-0.9)=100$ s.",
+    "hints": [
+      "Find the duration of the first complete flight.",
+      "Subsequent flight times form a geometric sequence."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2015",
+        "source_problem": "21"
+      }
+    ]
+  },
+  {
+    "statement": "A 6 kg block rests in equilibrium on a vertical spring of stiffness 72 N/m. A 2 kg lump falls 5 m from rest and sticks to it. Using $g=10$ m/s$^2$, find the maximum distance in metres below the block's original position, ignoring damping.",
+    "subject": "shm",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "0.28",
+      "B": "1.16",
+      "C": "0.88",
+      "D": "1.7"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The lump hits at 10 m/s, giving a common speed of 2.5 m/s. About the new equilibrium the amplitude is $\\sqrt{(20/72)^2+(2.5/3)^2}$. Add the shift to obtain 1.16 m.",
+    "hints": [
+      "Use momentum for the brief impact, then find the new equilibrium.",
+      "The equilibrium shifts down by $20/72$ m and angular frequency becomes 3 rad/s."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2015",
+        "source_problem": "23"
+      }
+    ]
+  },
+  {
+    "statement": "Two steel strings of equal length have radii $r$ and $4r$. Each is tensioned to just below the same breaking stress. Neglect stretch and bending stiffness. Find the thin string's fundamental frequency divided by the thick one's.",
+    "subject": "waves_optics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "4",
+      "D": "16"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "For area $A$, limiting speed is $\\sqrt{\\sigma A/(\\rho A)}=\\sqrt{\\sigma/\\rho}$. Equal lengths therefore give equal frequencies and ratio 1.",
+    "hints": [
+      "Breaking tension is proportional to area.",
+      "Linear mass density has the same area dependence."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2015",
+        "source_problem": "24"
+      }
+    ]
+  },
+  {
+    "statement": "Two equal carts of mass $m$ lie between fixed walls on a frictionless line. Three identical springs of stiffness $k$ connect wall, cart, cart and wall in sequence. Find the angular frequency of equal opposite displacements divided by that of equal in-phase displacements.",
+    "subject": "shm",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$\\sqrt{3}$",
+      "B": "$2$",
+      "C": "$3$",
+      "D": "$\\sqrt{2}$"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The restoring stiffness per cart is $k$ in phase and $k+2k=3k$ out of phase. The angular frequency ratio is $\\sqrt{3k/k}=\\sqrt{3}$.",
+    "hints": [
+      "The middle spring is unstretched in the in-phase mode.",
+      "For opposite displacements it changes length by twice either displacement."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2015",
+        "source_problem": "25"
+      }
+    ]
+  },
+  {
+    "statement": "A laser has wavelength 632.8 nm. Which factor does the prefix nano represent?",
+    "subject": "experimental_physics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$10^{-3}$",
+      "B": "$10^{-6}$",
+      "C": "$10^{-9}$",
+      "D": "$10^{-12}$"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "One micrometre is $10^{-6}$ m. Dividing by 1000 gives $10^{-9}$ m per nanometre.",
+    "hints": [
+      "Nano is smaller than micro.",
+      "A thousand nanometres make a micrometre."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "1"
+      }
+    ]
+  },
+  {
+    "statement": "What physical quantity is measured in light-years?",
+    "subject": "experimental_physics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Distance",
+      "B": "Time",
+      "C": "Speed",
+      "D": "Energy"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "A light-year is how far light travels in vacuum during a year. Speed times time has dimensions of length.",
+    "hints": [
+      "Consider a light pulse in vacuum.",
+      "Multiply its speed by one year."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "4"
+      }
+    ]
+  },
+  {
+    "statement": "A particle of positive mass has nonzero velocity. Which vector always points in the same direction as its linear momentum in classical mechanics?",
+    "subject": "mechanics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Velocity",
+      "B": "Acceleration",
+      "C": "Net force",
+      "D": "Position relative to the origin"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "Since $\\mathbf{p}=m\\mathbf{v}$ with $m>0$, momentum is parallel to velocity regardless of the acceleration.",
+    "hints": [
+      "Use the definition of momentum.",
+      "Multiplication by a positive scalar preserves direction."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "5"
+      }
+    ]
+  },
+  {
+    "statement": "A 1.50 m string is fixed at both ends and vibrates at its second harmonic. Find the wavelength in metres.",
+    "subject": "waves_optics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "3.00",
+      "B": "2.25",
+      "C": "1.50",
+      "D": "0.75"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The second harmonic contains two half wavelengths. Thus $L=2\\lambda/2$ and $\\lambda=1.50$ m.",
+    "hints": [
+      "Both ends are nodes.",
+      "Count the half wavelengths between them."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "6"
+      }
+    ]
+  },
+  {
+    "statement": "Two identical point charges 0.50 m apart repel with 3.00 N. Find the magnitude of either charge in microcoulombs using $k=9.0\\times10^9$ in SI.",
+    "subject": "electromagnetism",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "12.9",
+      "B": "4.17",
+      "C": "1.67",
+      "D": "9.13"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "$q=\\sqrt{Fr^2/k}=\\sqrt{3(0.50)^2/(9\\times10^9)}$ C, about 9.13 microcoulombs.",
+    "hints": [
+      "Write Coulomb's law with the same charge twice.",
+      "Take the square root before converting units."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "7"
+      }
+    ]
+  },
+  {
+    "statement": "What do the letters LED mean in the name of a solid-state lamp?",
+    "subject": "electromagnetism",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Low-energy discharge",
+      "B": "Light-emitting diode",
+      "C": "Light energy divider",
+      "D": "Linear electron device"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "A forward-biased light-emitting diode releases energy as photons when carriers recombine.",
+    "hints": [
+      "The device is a semiconductor junction.",
+      "Light comes from electron-hole recombination."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "8"
+      }
+    ]
+  },
+  {
+    "statement": "A simple pendulum swings through a maximum angle of 4 degrees from vertical with period 2.0 s. Estimate its length in metres using $g=10$ m/s$^2$.",
+    "subject": "shm",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "0.5",
+      "B": "1.6",
+      "C": "3.2",
+      "D": "1.0"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "$L=g(T/2\\pi)^2=10/\\pi^2$ m, about 1.0 m.",
+    "hints": [
+      "The amplitude allows the small-angle approximation.",
+      "Solve $T=2\\pi\\sqrt{L/g}$ for length."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "9"
+      }
+    ]
+  },
+  {
+    "statement": "What evidence did the ATLAS and CMS teams announce at the Large Hadron Collider in July 2012?",
+    "subject": "modern_physics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "The first gravitational waves",
+      "B": "A new particle consistent with the Higgs boson",
+      "C": "Direct detection of dark matter",
+      "D": "The discovery of the top quark"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The two experiments reported a new boson near 125 GeV in mass-energy, consistent with the predicted Higgs boson.",
+    "hints": [
+      "The new particle was a boson.",
+      "Its proposed role relates to the origin of elementary-particle masses."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "11"
+      }
+    ]
+  },
+  {
+    "statement": "Approximately how long does the Moon take to spin once about its axis relative to distant stars?",
+    "subject": "gravitation",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "One day",
+      "B": "One week",
+      "C": "One month",
+      "D": "One year"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Synchronous rotation makes the spin period equal to the sidereal orbital period of about 27 days, close to one month.",
+    "hints": [
+      "The Moon keeps roughly the same face toward Earth.",
+      "How much must it turn during one orbit?"
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "12"
+      }
+    ]
+  },
+  {
+    "statement": "Which length has the most significant digits as written?",
+    "subject": "experimental_physics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "6.75 m",
+      "B": "2.0005 m",
+      "C": "$4.67\\times10^9$ m",
+      "D": "0.000000012 m"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The value 2.0005 has five significant digits. The other counts are three for 6.75, three for 4.67 times a power of ten and two for the small decimal.",
+    "hints": [
+      "Ignore zeros that only locate the decimal point.",
+      "Zeros between two nonzero digits count."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "13"
+      }
+    ]
+  },
+  {
+    "statement": "A position graph connects these $(t,x)$ pairs by straight lines in SI units. The points are $(0,8),(3,8),(5,0),(6,0),(8,-8),(9,-8),(10,10)$. What total distance in metres is traveled?",
+    "subject": "mechanics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "2",
+      "B": "18",
+      "C": "26",
+      "D": "34"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The three moving segments cover 8 m, 8 m and 18 m, giving 34 m total.",
+    "hints": [
+      "Flat portions add no distance.",
+      "Add absolute changes in position."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "17"
+      }
+    ]
+  },
+  {
+    "statement": "Which motions necessarily involve acceleration? I is straight motion with increasing speed, II is circular motion with constant nonzero speed and III is circular motion with decreasing speed.",
+    "subject": "mechanics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "I, II and III",
+      "B": "I and III only",
+      "C": "II only",
+      "D": "I only"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "I and III have tangential acceleration from changing speed. II has centripetal acceleration because the velocity direction changes.",
+    "hints": [
+      "Velocity includes direction.",
+      "A change in either speed or direction suffices."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "18"
+      }
+    ]
+  },
+  {
+    "statement": "Whose Nobel Prize in Physics specifically recognized discovery of the law of the photoelectric effect?",
+    "subject": "modern_physics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Isaac Newton",
+      "B": "Marie Curie",
+      "C": "Albert Einstein",
+      "D": "Stephen Hawking"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Einstein's treatment led to $K_{\\max}=hf-\\phi$. His 1921 Nobel Prize explicitly recognized the law of the photoelectric effect.",
+    "hints": [
+      "Think of the 1905 light-quantum hypothesis.",
+      "Photon energy $hf$ pays the work function and supplies kinetic energy."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "19"
+      }
+    ]
+  },
+  {
+    "statement": "Iodine-131 with atomic number 53 decays to xenon-131 with atomic number 54. Apart from a neutral antineutrino, what particle is emitted?",
+    "subject": "modern_physics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Proton",
+      "B": "Electron",
+      "C": "Positron",
+      "D": "Alpha particle"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The emitted particle must carry charge $-e$ and zero nucleon number. This is an electron from beta-minus decay.",
+    "hints": [
+      "The mass number stays constant.",
+      "Balance charge when the nucleus gains one positive unit."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "21"
+      }
+    ]
+  },
+  {
+    "statement": "Two resistors of resistance $R$ form a series pair. A third $R$ is connected across that pair and a fourth $R$ in series with the resulting network. Find the equivalent resistance.",
+    "subject": "electromagnetism",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$5R/2$",
+      "B": "$5R/3$",
+      "C": "$4R/3$",
+      "D": "$3R/5$"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The parallel combination is $2R^2/(3R)=2R/3$. Adding the last resistor gives $5R/3$.",
+    "hints": [
+      "Reduce the innermost series pair first.",
+      "Combine $2R$ and $R$ in parallel."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "22"
+      }
+    ]
+  },
+  {
+    "statement": "An 11.0 g object stays fixed on a disk 30 cm from its axis. From rest the disk accelerates at 4.50 rad/s$^2$. At one third of a second, find the net force magnitude on the object in millinewtons.",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "7.43",
+      "B": "14.9",
+      "C": "22.3",
+      "D": "16.6"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "The angular speed is 1.50 rad/s. The force magnitude in N is $0.011(0.30)\\sqrt{4.50^2+1.50^4}=0.0166$, or 16.6 mN.",
+    "hints": [
+      "Both angular acceleration and angular speed matter.",
+      "Combine $r\\alpha$ and $r\\omega^2$ perpendicularly."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "23"
+      }
+    ]
+  },
+  {
+    "statement": "Which description captures Huygens's construction for the propagation of a wavefront?",
+    "subject": "waves_optics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Every ray travels along the existing wavefront",
+      "B": "Each point emits secondary wavelets",
+      "C": "Only the edges of an opening emit waves",
+      "D": "Every point on the front is stationary forever"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "Huygens treated every point on a front as a source of secondary wavelets. Their common envelope gives the advancing front.",
+    "hints": [
+      "Think about reconstructing the next front from the last one.",
+      "The later front is an envelope of many small waves."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "24"
+      }
+    ]
+  },
+  {
+    "statement": "A steady incompressible ideal fluid flows into a narrower section of a horizontal pipe. How do its speed and static pressure change?",
+    "subject": "fluids",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Speed rises, pressure falls",
+      "B": "Both rise",
+      "C": "Speed rises, pressure stays fixed",
+      "D": "Speed falls, pressure rises"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "Smaller area requires greater speed by $Av=\\mathrm{constant}$. Bernoulli's equation then requires a lower static pressure.",
+    "hints": [
+      "Volume flow rate is conserved.",
+      "At fixed height the sum of static and dynamic pressure is constant."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "25"
+      }
+    ]
+  },
+  {
+    "statement": "A horizontal ray traveling left in air strikes a glass face that slopes down to the right by 20 degrees. Glass lies below the face and has higher refractive index. Which way does the transmitted ray go?",
+    "subject": "waves_optics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Up and left",
+      "B": "Horizontally left",
+      "C": "Down and left",
+      "D": "Down and right"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The inward normal points down and left. The transmitted ray lies between this normal and the original leftward direction, so it goes down and left.",
+    "hints": [
+      "Draw the normal pointing into the glass.",
+      "Refraction into higher index bends the ray toward that normal."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "27"
+      }
+    ]
+  },
+  {
+    "statement": "A falling object is caught and brought uniformly to rest by a person. The stopping time and force are unspecified. What must be true of the magnitude $a$ of its acceleration while stopping?",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "It must equal $g$",
+      "B": "It must exceed $g$",
+      "C": "It can be smaller than, equal to or greater than $g$",
+      "D": "It must be below $g$"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "For upward force $F$, $a=F/m-g$. Stopping requires $F>mg$, but values below, at or above $2mg$ are possible, giving all three comparisons.",
+    "hints": [
+      "The net acceleration points upward.",
+      "Compare the applied force with twice the weight."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "28"
+      }
+    ]
+  },
+  {
+    "statement": "Two electrons start at the negative plate of a uniform parallel-plate capacitor with equal speeds. One heads straight toward the positive plate and one starts 30 degrees off that direction. Both reach the positive plate. Neglect mutual interaction. Compare arrival speeds.",
+    "subject": "electromagnetism",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "The straight electron is faster",
+      "B": "Equal",
+      "C": "The angled electron is faster",
+      "D": "The ordering depends on plate spacing"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "Each electron gains kinetic energy $e\\Delta V$ across the same voltage rise. They have equal final kinetic energies and masses, so speeds match.",
+    "hints": [
+      "Electrostatic work is path independent.",
+      "The initial kinetic energies and potential differences match."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "29"
+      }
+    ]
+  },
+  {
+    "statement": "From rest at $t=0$, a particle has acceleration $8\\sin(2\\pi t/5)$ in SI units. At what time in the first 10 seconds, including the endpoint, is its displacement from the start greatest?",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "10 s only",
+      "B": "5 s only",
+      "C": "5 s and 10 s",
+      "D": "2.5 s and 7.5 s"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "With $\\omega=2\\pi/5$, $v=(8/\\omega)(1-\\cos\\omega t)$ is nonnegative. The brief stops do not reverse motion, so displacement is largest only at 10 s.",
+    "hints": [
+      "Integrate acceleration from zero.",
+      "Check whether the velocity ever becomes negative."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "32"
+      }
+    ]
+  },
+  {
+    "statement": "Which SI base units describe sound intensity, defined as transmitted power per unit area?",
+    "subject": "waves_optics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$\\mathrm{kg/s^3}$",
+      "B": "$\\mathrm{kg/(m\\,s^2)}$",
+      "C": "$\\mathrm{kg\\,m^2/s^2}$",
+      "D": "$\\mathrm{kg\\,m/s^3}$"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "A watt is $\\mathrm{kg\\,m^2/s^3}$. Area cancels both powers of length, leaving $\\mathrm{kg/s^3}$.",
+    "hints": [
+      "Expand one watt into base units.",
+      "Divide by square metres."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "34"
+      }
+    ]
+  },
+  {
+    "statement": "A small circular loop carrying counterclockwise current lies inside a larger concentric conducting loop in the page. At fixed source voltage the inner resistance increases. What is the inner loop's field direction at a point between loops, and which way do electrons move along the top of the outer loop from left X to right Y?",
+    "subject": "electromagnetism",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Into page, Y to X",
+      "B": "Out of page, X to Y",
+      "C": "Into page, X to Y",
+      "D": "Out of page, Y to X"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Between loops the return field points into the page. The outer loop induces counterclockwise conventional current to maintain outward flux. Electrons move clockwise, hence rightward along the top.",
+    "hints": [
+      "The field outside the driven loop returns opposite to its central field.",
+      "The net outward flux through the larger loop decreases. Electron flow opposes conventional current."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "35"
+      }
+    ]
+  },
+  {
+    "statement": "An atomic electron has principal quantum number $n=5$. Across all allowed orbital states at this $n$, how many distinct values can the orbital magnetic quantum number take?",
+    "subject": "modern_physics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "5",
+      "B": "11",
+      "C": "9",
+      "D": "25"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The largest $l$ is 4. Its range from $-4$ to 4 includes every value from smaller $l$, so there are nine distinct possibilities.",
+    "hints": [
+      "Find the largest allowed orbital angular momentum quantum number.",
+      "For a given $l$, the integer $m_l$ runs from $-l$ through $l$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "36"
+      }
+    ]
+  },
+  {
+    "statement": "A single thin glass lens in air forms an enlarged image of a real object. With ordinary spherical convex or concave lenses, what can you conclude?",
+    "subject": "waves_optics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Convex lens, real or virtual image",
+      "B": "Convex lens, real image only",
+      "C": "Concave lens, virtual image only",
+      "D": "Either lens, real image only"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "A convex lens gives an enlarged virtual image inside the focal length or an enlarged real one between one and two focal lengths. A concave lens cannot magnify this real object.",
+    "hints": [
+      "A diverging lens gives a reduced image for a real object.",
+      "Compare object distances just inside and just outside a positive focal length."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "37"
+      }
+    ]
+  },
+  {
+    "statement": "An ideal battery feeds bulb 1 in series with a parallel network. One branch contains bulb 2 alone and the other bulbs 3 and 4 in series. Closing a switch puts bulb 5 in parallel with bulb 4 only. All bulbs have identical constant resistance. Which original bulbs brighten?",
+    "subject": "electromagnetism",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "4 only",
+      "B": "1 and 3",
+      "C": "3 and 4",
+      "D": "1, 3 and 4"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "Total current rises, brightening 1. Network voltage falls from $2V/5$ to $3V/8$, dimming 2. Bulb 3 rises from $V/5$ to $V/4$, whereas 4 falls to $V/8$. Only 1 and 3 brighten.",
+    "hints": [
+      "Reduce the branches before and after closing.",
+      "The resistance of the network after bulb 1 changes from $2R/3$ to $3R/5$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "38"
+      }
+    ]
+  },
+  {
+    "statement": "A thin ring and uniform solid disk of equal mass and radius roll without slipping down the same nonhorizontal incline. Which experiences greater static friction magnitude?",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Ring",
+      "B": "Disk",
+      "C": "Equal and nonzero",
+      "D": "Both zero"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "With $b=I/(MR^2)$ the friction is $Mg\\sin\\theta\\,b/(1+b)$. The ring has $b=1$ and disk $b=1/2$, so the ring needs greater friction.",
+    "hints": [
+      "Friction provides the torque for rolling.",
+      "Use $f=I a/R^2$ and $Ma=Mg\\sin\\theta-f$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "39"
+      }
+    ]
+  },
+  {
+    "statement": "A thin ring and uniform solid disk of equal mass and radius start rolling without slipping down one incline. Find the ring's angular acceleration divided by the disk's.",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$1/2$",
+      "B": "$2$",
+      "C": "$4/3$",
+      "D": "$3/4$"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "For the ring $a=g\\sin\\theta/2$, and for the disk $a=2g\\sin\\theta/3$. Equal radii leave the same ratio $(1/2)/(2/3)=3/4$.",
+    "hints": [
+      "Angular acceleration equals downhill acceleration divided by radius.",
+      "Use $a=g\\sin\\theta/(1+I/(MR^2))$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "40"
+      }
+    ]
+  },
+  {
+    "statement": "What is the largest theoretical efficiency of an engine operating between 273 and 546 degrees Celsius? Approximate the Kelvin offset as 273.",
+    "subject": "thermodynamics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$1/3$",
+      "B": "$2/3$",
+      "C": "$1/4$",
+      "D": "$1/2$"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The cold and hot temperatures are 546 K and 819 K. Maximum efficiency is $1-546/819=1/3$.",
+    "hints": [
+      "Convert both reservoirs to absolute temperature.",
+      "Use the reversible limit $1-T_c/T_h$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "41"
+      }
+    ]
+  },
+  {
+    "statement": "A stationary body breaks into masses $3M,4M,5M$. The first goes northwest at speed $V$, the second southwest and the third due east. Both diagonal directions are 45 degrees from west. Find the third speed.",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$3V/5$",
+      "B": "$3V/(5\\sqrt{2})$",
+      "C": "$3\\sqrt{2}V/5$",
+      "D": "$7V/(5\\sqrt{2})$"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Each diagonal fragment has momentum magnitude $3MV$. Their westward components sum to $6MV/\\sqrt{2}$. Divide by $5M$ to find the eastward speed $3\\sqrt{2}V/5$.",
+    "hints": [
+      "Use zero total northward momentum.",
+      "The two diagonal momenta must have equal magnitudes."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "42"
+      }
+    ]
+  },
+  {
+    "statement": "A 1 kg projectile leaves a cliff at speed $V$ and 30 degrees above horizontal. Its velocity at impact points 45 degrees below horizontal. Ignoring air drag, find the magnitude of the impulse in flight in N s if $V$ is in m/s.",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$(\\sqrt{3}+1)V/2$",
+      "B": "$(\\sqrt{3}-1)V/2$",
+      "C": "$V/2$",
+      "D": "$\\sqrt{3}V/2$"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The vertical component changes from $V/2$ to $-\\sqrt{3}V/2$. Multiplication by 1 kg gives impulse magnitude $(\\sqrt{3}+1)V/2$ in N s.",
+    "hints": [
+      "The horizontal velocity is constant.",
+      "At impact the downward speed component equals the horizontal component."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "43"
+      }
+    ]
+  },
+  {
+    "statement": "An initially uncharged 2.20 F capacitor is connected in series with 10 ohms across an ideal 12 V battery. After how many seconds is the capacitor voltage three times the resistor voltage?",
+    "subject": "electromagnetism",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "22.0",
+      "B": "24.2",
+      "C": "30.5",
+      "D": "36.0"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "$V_R=12e^{-t/(RC)}=3$ V gives $t=RC\\ln4=22\\ln4=30.5$ s.",
+    "hints": [
+      "The two voltage drops sum to the supply.",
+      "The resistor voltage must have fallen to one quarter of its initial value."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "45"
+      }
+    ]
+  },
+  {
+    "statement": "Which quark flavour was the last of these to be established experimentally?",
+    "subject": "modern_physics",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Charm",
+      "B": "Up",
+      "C": "Top",
+      "D": "Strange"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The top quark was confirmed at Fermilab in 1995. It completed the set of six quark flavours.",
+    "hints": [
+      "Consider which required the highest collision energies.",
+      "The discovery was made at the Tevatron."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "46"
+      }
+    ]
+  },
+  {
+    "statement": "Model Earth as a uniform sphere of mass $6\\times10^{24}$ kg and radius $6.4\\times10^6$ m spinning once in 86400 s. Which listed value best estimates its spin angular momentum in kg m$^2$/s?",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$10^{38}$",
+      "B": "$10^{34}$",
+      "C": "$10^{30}$",
+      "D": "$10^{26}$"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The inertia is about $9.8\\times10^{37}$ kg m$^2$. The angular speed is $7.27\\times10^{-5}$ rad/s, so angular momentum is about $7.1\\times10^{33}$ in SI units.",
+    "hints": [
+      "Use spin about Earth's own axis.",
+      "Multiply $2MR^2/5$ by $2\\pi/T$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "47"
+      }
+    ]
+  },
+  {
+    "statement": "Two electrons have momenta in a 2 to 1 magnitude ratio. The slower travels at $1.20\\times10^8$ m/s. Find the faster speed in units of $10^8$ m/s for $c=3.00\\times10^8$ m/s.",
+    "subject": "modern_physics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "2.40",
+      "B": "2.24",
+      "C": "2.67",
+      "D": "1.97"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "Solving gives $\\beta_f=2(0.4)/\\sqrt{1+3(0.4)^2}=0.658$ approximately. Multiplication by $c$ gives about $1.97\\times10^8$ m/s.",
+    "hints": [
+      "Use relativistic momentum, which scales as $\\gamma v$.",
+      "Writing $\\beta=v/c$, double $\\beta/\\sqrt{1-\\beta^2}$ from $\\beta=0.4$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "49"
+      }
+    ]
+  },
+  {
+    "statement": "Mercury of density 13.6 g/cm$^3$ initially stands level in a U-tube open to air. Left and right areas are 6.50 and 15.0 cm$^2$. Pour 800 g of water into the left side. Neglect capillarity. How far does the right mercury surface rise in cm?",
+    "subject": "fluids",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "1.96",
+      "B": "2.74",
+      "C": "3.92",
+      "D": "4.92"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "Pressure balance requires $13.6(x+y)=800/6.50$ in centimetre-gram units after cancelling gravity. Thus $x=800/[13.6(6.50+15.0)]=2.74$ cm.",
+    "hints": [
+      "Let the right rise be $x$ and left drop be $y$.",
+      "Volume balance gives $15x=6.50y$. Use the pressure head $x+y$."
+    ],
+    "sources": [
+      {
+        "source": "PhysicsBowl 2013",
+        "source_problem": "50"
+      }
+    ]
+  },
+  {
+    "statement": "A car follows a level circular path at constant speed, turning right. Using the driver's directions to describe ground-frame vectors, where do orbital angular momentum about the circle centre and acceleration point, respectively?",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Up and right",
+      "B": "Down and right",
+      "C": "Down and left",
+      "D": "Up and left"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "Clockwise motion gives downward angular momentum. Centripetal acceleration points to the centre on the driver's right.",
+    "hints": [
+      "Viewed from above, is the motion clockwise?",
+      "Apply the right-hand rule to $\\mathbf{r}\\times\\mathbf{p}$."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2014",
+        "source_problem": "1"
+      }
+    ]
+  },
+  {
+    "statement": "A body floats with one fifth of its volume above water. A downward force of 3 N holds it just completely immersed. Find its volume in litres for water density 1000 kg/m$^3$ and $g=10$ m/s$^2$.",
+    "subject": "fluids",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "0.3",
+      "B": "0.6",
+      "C": "3.0",
+      "D": "1.5"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "$0.2(1000)(10)V=3$ gives $V=0.0015$ cubic metre, or 1.5 litres.",
+    "hints": [
+      "Only the newly immersed fraction increases buoyancy.",
+      "The extra displaced water weighs 3 N."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2014",
+        "source_problem": "3"
+      }
+    ]
+  },
+  {
+    "statement": "A stationary body breaks into moving fragments in isolation. In classical mechanics, what is the largest fragment count guaranteeing each property? I. Known fragment masses and total kinetic energy fix every individual kinetic energy. II. All momenta are collinear. III. All momenta are coplanar.",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "2, 3, 3",
+      "B": "3, 2, 3",
+      "C": "2, 2, 3",
+      "D": "2, 2, 4"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Two momenta are equal and opposite, fixing the energy split via $K=p^2/(2m)$. Three can form a triangle with variable energy split. Four can sum to zero in three dimensions without being coplanar. The limits are 2, 2, 3.",
+    "hints": [
+      "The momentum vectors must sum to zero.",
+      "Two close a line segment, three close a triangle."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2014",
+        "source_problem": "4"
+      }
+    ]
+  },
+  {
+    "statement": "A unicyclist rounds a level circular track of radius 30 m at 10 m/s. Neglect the rider's height compared with the radius. How many degrees inward from vertical must the rider lean for balance if $g=10$ m/s$^2$?",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "9.5",
+      "B": "30",
+      "C": "18.4",
+      "D": "71.6"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "$\\tan\\theta=v^2/(rg)=100/300=1/3$. Thus $\\theta=18.4^\\circ$.",
+    "hints": [
+      "The ground reaction must pass through the centre of mass.",
+      "Take the ratio of centripetal force to weight."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2014",
+        "source_problem": "5"
+      }
+    ]
+  },
+  {
+    "statement": "A 2 kg point block travels at 5 m/s inside a stationary 10 kg box of length 5 m. Both slide on frictionless horizontal surfaces. The block bounces along the box length with restitution 0.90. Which value in metres is closest to its ground-frame displacement after 60 s?",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "0",
+      "B": "50",
+      "C": "100",
+      "D": "200"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The centre of mass moves $60(2)(5)/12=50$ m. The block's change in position relative to that centre is less than 5 m. Thus 50 m is the closest estimate.",
+    "hints": [
+      "Use the centre of mass to avoid tracking each impact.",
+      "The block cannot get more than one box length from the centre of mass."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2014",
+        "source_problem": "6"
+      }
+    ]
+  },
+  {
+    "statement": "A uniform metre stick balances horizontally on a pivot at the 30 cm mark when 50 g is attached at 20 cm. What is the stick mass in grams?",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "50",
+      "B": "75",
+      "C": "25",
+      "D": "100"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The added mass acts 10 cm to the left and the stick 20 cm to the right. Torque balance gives $50(10)=m(20)$, so $m=25$ g.",
+    "hints": [
+      "The stick's weight acts at the 50 cm mark.",
+      "Compare lever arms about the pivot."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2014",
+        "source_problem": "7"
+      }
+    ]
+  },
+  {
+    "statement": "A mass on a uniform vertical spring oscillates with period $T_0$. One half of that spring is used with the same mass on a smooth incline, parallel to the slope. What is the new period?",
+    "subject": "shm",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$T_0/2$",
+      "B": "$T_0$",
+      "C": "$\\sqrt{2}T_0$",
+      "D": "$T_0/\\sqrt{2}$"
+    },
+    "correct_option": "D",
+    "final_answer": "D",
+    "official_solution": "A half spring has stiffness $2k$. The period becomes $2\\pi\\sqrt{m/(2k)}=T_0/\\sqrt{2}$, independent of slope.",
+    "hints": [
+      "The two halves originally acted in series.",
+      "The constant component of gravity shifts only the equilibrium."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2014",
+        "source_problem": "8"
+      }
+    ]
+  },
+  {
+    "statement": "A 5 kg object starts at $+1$ m/s. Its net force varies linearly from zero to 3 N over the first 3 s, then linearly to 1 N at 7 s. Find its velocity at 7 s in m/s.",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "2.45",
+      "B": "2.50",
+      "C": "3.50",
+      "D": "12.5"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The impulse is $3(3)/2+4(3+1)/2=12.5$ N s. Add $12.5/5$ to the initial velocity to get 3.50 m/s.",
+    "hints": [
+      "Integrate the force as areas.",
+      "The first area is triangular and the second trapezoidal."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2014",
+        "source_problem": "9"
+      }
+    ]
+  },
+  {
+    "statement": "A model car tethered at radius 3 m starts at 1 rad/s and gains angular speed at 4 rad/s$^2$. Its string breaks as radial acceleration exceeds 243 m/s$^2$. Find time in seconds to the threshold.",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "1",
+      "B": "3",
+      "C": "2",
+      "D": "4"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The threshold angular speed is $\\sqrt{243/3}=9$ rad/s. It takes $(9-1)/4=2$ s.",
+    "hints": [
+      "Use radial acceleration, excluding the tangential part.",
+      "Solve $r\\omega^2=243$."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2014",
+        "source_problem": "10"
+      }
+    ]
+  },
+  {
+    "statement": "A mass oscillates on a horizontal ideal spring with no friction. Taking spring potential energy $U$ as zero at equilibrium, what does a plot of kinetic energy $K$ against $U$ trace?",
+    "subject": "shm",
+    "difficulty": 1,
+    "problem_type": "mcq",
+    "options": {
+      "A": "A line segment of slope minus one",
+      "B": "A line of slope plus one",
+      "C": "A parabola through the origin",
+      "D": "A horizontal segment"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "Conservation gives $K=E-U$ for $0\\leq U\\leq E$. The graph connects $(0,E)$ to $(E,0)$.",
+    "hints": [
+      "The total mechanical energy stays fixed.",
+      "Write $K$ as a function of $U$."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2014",
+        "source_problem": "11"
+      }
+    ]
+  },
+  {
+    "statement": "A vehicle of mass $m$ delivers constant useful power $P$ through an ideal continuously variable transmission. With sufficient grip and negligible resistance, find the maximum sustained uphill speed on a 30 degree grade.",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$2P/(mg)$",
+      "B": "$P/(2mg)$",
+      "C": "$P/(mg)$",
+      "D": "$\\sqrt{3}P/(mg)$"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "Uphill traction must be $mg\\sin30^\\circ=mg/2$. Hence $v=P/(mg/2)=2P/(mg)$.",
+    "hints": [
+      "At steady speed balance the downhill component of weight.",
+      "Use power equal to tractive force times speed."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2014",
+        "source_problem": "15"
+      }
+    ]
+  },
+  {
+    "statement": "A spherical uniform dust cloud of radius $R$ has surface gravity $g_0$. It expands uniformly to radius $2R$ without losing mass. What is the new gravitational acceleration magnitude at the original radius $R$?",
+    "subject": "gravitation",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$g_0/4$",
+      "B": "$g_0/2$",
+      "C": "$g_0/8$",
+      "D": "$g_0$"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "At radius $R$ the enclosed mass is now $M/8$. The distance is unchanged, so the shell theorem gives $GM/(8R^2)=g_0/8$.",
+    "hints": [
+      "Use only mass enclosed at the observation radius.",
+      "The expanded volume is eight times larger."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2014",
+        "source_problem": "17"
+      }
+    ]
+  },
+  {
+    "statement": "Scale A suspends a box and a pulley fixed to it. A cord tied to the box passes over this pulley and down to scale B, which is pulled downward externally. At rest A reads 30 N and B reads 20 N. If B is pulled to 30 N in a new equilibrium, what does A read in N?",
+    "subject": "mechanics",
+    "difficulty": 2,
+    "problem_type": "mcq",
+    "options": {
+      "A": "35",
+      "B": "40",
+      "C": "45",
+      "D": "50"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The suspended weight is $30-20=10$ N. Scale A must balance that weight plus the new 30 N pull, giving 40 N.",
+    "hints": [
+      "Treat box, pulley and cord as one system.",
+      "The rope forces within that system cancel."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2014",
+        "source_problem": "18"
+      }
+    ]
+  },
+  {
+    "statement": "A helicopter flies right at constant speed, trailing a perfectly flexible uniform cable with no load on its lower end. Assume uniform horizontal drag per unit length to the left and steady shape. How does the cable hang?",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Vertically",
+      "B": "Straight down and back at a fixed angle",
+      "C": "Curving backward then vertical at the bottom",
+      "D": "Straight down and forward"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The tension balances weight and drag of everything below the cut. Their ratio is independent of the length below, so the tangent direction is constant and the cable trails straight back and down.",
+    "hints": [
+      "Consider any length below a chosen point.",
+      "Weight and drag both scale with that length."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2014",
+        "source_problem": "19"
+      }
+    ]
+  },
+  {
+    "statement": "A space station begins at rest with mass $M$ concentrated on a ring of radius $R$. Two opposite tangential thrusters, each exerting force $T$ at the rim, spin it in the same sense. How long until radial acceleration at the rim is $g$?",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$M\\sqrt{gR}/T$",
+      "B": "$M\\sqrt{gR}/(2T)$",
+      "C": "$2M\\sqrt{gR}/T$",
+      "D": "$M\\sqrt{gR}/(4T)$"
+    },
+    "correct_option": "B",
+    "final_answer": "B",
+    "official_solution": "The required speed is $\\sqrt{g/R}$. Divide by angular acceleration $2T/(MR)$ to obtain $M\\sqrt{gR}/(2T)$.",
+    "hints": [
+      "Find the required angular speed.",
+      "Total torque is $2TR$ and inertia is $MR^2$."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2014",
+        "source_problem": "20"
+      }
+    ]
+  },
+  {
+    "statement": "Masses $M>m$ hang on opposite ends of a light cord over a freely turning pulley with no slip. Pulley A is a uniform disk of radius $R$ and mass $M+m$. Pulley B is the same disk with its central region of radius $R/2$ removed. Find the acceleration ratio $a_A/a_B$.",
+    "subject": "mechanics",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$47/48$",
+      "B": "$31/32$",
+      "C": "$15/16$",
+      "D": "$9/16$"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "$a=(M-m)g/(M+m+I/R^2)$. In units of $M+m$ the denominators are $1+1/2$ and $1+15/32$. Their inverse ratio gives $a_A/a_B=47/48$.",
+    "hints": [
+      "Pulley inertia contributes $I/R^2$ to effective mass.",
+      "Removing half the radius removes one sixteenth of the original inertia."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2014",
+        "source_problem": "21"
+      }
+    ]
+  },
+  {
+    "statement": "Two bodies orbit their common centre of mass in circles. A little mass is transferred from the smaller to the larger while their separation stays fixed and the final orbits remain circular. What is unchanged?",
+    "subject": "gravitation",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "Mutual force",
+      "B": "Smaller body's distance from the centre of mass",
+      "C": "Orbital period",
+      "D": "Larger body's orbital speed"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "The period satisfies $T^2=4\\pi^2R^3/[G(M+m)]$. Separation and total mass are fixed. The product of masses and each body's orbital radius change.",
+    "hints": [
+      "Use the relative circular orbit.",
+      "Which mass combination enters Kepler's period formula?"
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2014",
+        "source_problem": "22"
+      }
+    ]
+  },
+  {
+    "statement": "An astronaut of mass 100 kg in free space releases a 10 kg ball. Both initially share a velocity and their separation speed just after release is 50 m/s. Find the impulse magnitude on the astronaut in N s.",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "455",
+      "B": "500",
+      "C": "4500",
+      "D": "550"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "The separation speed is $J(1/100+1/10)=50$ m/s, so $J=454.55$ N s, about 455 N s.",
+    "hints": [
+      "Use their initial rest frame.",
+      "Equal and opposite impulses give speeds $J/100$ and $J/10$."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2014",
+        "source_problem": "23"
+      }
+    ]
+  },
+  {
+    "statement": "A 100 kg astronaut carries a 10 kg ball at 10 m/s in an inertial frame. The ball can be released in any direction at 50 m/s relative to the astronaut after separation. What maximum angle in degrees can the astronaut's velocity turn?",
+    "subject": "mechanics",
+    "difficulty": 4,
+    "problem_type": "mcq",
+    "options": {
+      "A": "24.4",
+      "B": "30.0",
+      "C": "27.0",
+      "D": "45.0"
+    },
+    "correct_option": "C",
+    "final_answer": "C",
+    "official_solution": "Recoil has magnitude $50(10)/110=4.545$ m/s. The circle has this radius and centre 10 m/s from the origin, so the maximum angle is $\\arcsin(4.545/10)=27.0^\\circ$.",
+    "hints": [
+      "Find the magnitude of the astronaut's change of velocity by conservation of momentum.",
+      "The possible final velocity tips form a circle. Draw a tangent from the velocity origin."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2014",
+        "source_problem": "24"
+      }
+    ]
+  },
+  {
+    "statement": "A block starts at rest at height $h_1$ on a smooth ramp, slides down and climbs a rough ramp inclined at $\\theta$ with kinetic friction coefficient $\\mu$. Assume a smooth transition with no energy loss. What vertical height does it reach on the second ramp?",
+    "subject": "mechanics",
+    "difficulty": 3,
+    "problem_type": "mcq",
+    "options": {
+      "A": "$h_1/(1+\\mu\\cot\\theta)$",
+      "B": "$h_1/(1+\\mu\\tan\\theta)$",
+      "C": "$h_1/(1+\\mu)$",
+      "D": "$h_1(1-\\mu\\cot\\theta)$"
+    },
+    "correct_option": "A",
+    "final_answer": "A",
+    "official_solution": "Energy balance gives $mgh_1=mgh_2+\\mu mg\\cos\\theta\\,h_2/\\sin\\theta$. Hence $h_2=h_1/(1+\\mu\\cot\\theta)$.",
+    "hints": [
+      "The rough distance traveled is $h_2/\\sin\\theta$.",
+      "Add gravitational energy and friction work magnitude."
+    ],
+    "sources": [
+      {
+        "source": "F=ma 2014",
+        "source_problem": "25"
+      }
+    ]
+  }
+]

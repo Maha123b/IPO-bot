@@ -1,34 +1,50 @@
 # Standalone physics question bank
 
-The bank contains 1110 multiple-choice questions, each with four options, one keyed answer, two progressive hints, a worked solution, a topic, a difficulty and the source paper and number. The first 749 are unchanged. The two latest batches add 361 from ten papers, including 101 after the 1009 release.
+The bank contains 1290 multiple-choice questions, each with four options, one keyed answer, two progressive hints, a worked solution, a topic, a difficulty and the source paper and number. The first 1110 entries are unchanged. This release adds 180 questions from six papers.
 
 ## Import once
 
 - **Empty bank.** The bot loads [problems.json](../problems.json) when initializing an empty database. The matching SQL export is a snapshot for an empty schema. Do not apply it over an existing database.
 - **Exactly 405 standalone entries.** Import [after-405.json](after-405.json) once to reach 578, then follow the next step.
 - **Exactly 578 standalone entries.** Import [after-578.json](after-578.json) once to reach 749, then follow the next step.
-- **Exactly 749 standalone entries.** An administrator can attach [from-749-to-1110.json](from-749-to-1110.json) to `/import_bulk` once. This includes both batches. Skip all other imports.
-- **Exactly 1009 standalone entries.** If you already imported [after-749.json](after-749.json), use only [after-1009.json](after-1009.json) with `/import_bulk`.
+- **Exactly 749 standalone entries.** An administrator can attach [from-749-to-1110.json](from-749-to-1110.json) to `/import_bulk` once. This reaches 1110. Continue with the 1110 step.
+- **Exactly 1009 standalone entries.** If you already imported [after-749.json](after-749.json), use [after-1009.json](after-1009.json) to reach 1110 with `/import_bulk`.
+- **Exactly 1110 standalone entries.** Import [after-1110.json](after-1110.json) once using `/import_bulk`. This brings the total to 1290.
 - **Earlier PDF entries, a mixed bank or uncertain history.** Follow the [offline upgrade guide](UPGRADE.md). It prepares a separate database copy and flags conflicts. Keep a backup. The bulk command appends and does not deduplicate.
 
 ## Coverage
 
 | Competition | Earlier | Added | Total | Still linked with an answer letter |
 | --- | ---: | ---: | ---: | ---: |
-| PhysicsBowl | 323 | 98 | 421 | 452 |
-| NSEP | 267 | 150 | 417 | 147 |
-| F=ma | 159 | 113 | 272 | 222 |
-| Total | 749 | 361 | 1110 | 821 |
+| PhysicsBowl | 421 | 125 | 546 | 327 |
+| NSEP | 417 | 0 | 417 | 147 |
+| F=ma | 272 | 55 | 327 | 167 |
+| Total | 1110 | 180 | 1290 | 641 |
 
 The question inventory came from [PhysicsCoach](https://physicscoach.ai/) and [PhO Xiv](https://phoxiv.org/). These are text adaptations. Diagrams are described where possible, assumptions are made explicit and options may be reordered or reduced. Use the answer in this bank for grading. The bot uses worked explanations written for this collection.
 
 For F=ma 2022B question 23, the solution text and marked answer disagree. We used the ellipse in option C, which matches the derivation and marked key.
 
-We compared new source numbers and answer keys, checked similar question wording across papers, and tested import, grading and math rendering locally. The scripts cannot establish the physical correctness of every solution or detect every paraphrase. Run `python past_papers/verify.py` on a fresh checkout with the bot dependencies installed to check the seed data and all four incremental imports and the direct upgrade from 749 in temporary databases.
+We compared new source numbers and answer keys, checked similar question wording across papers, and tested import, grading and math rendering locally. The scripts cannot establish the physical correctness of every solution or detect every paraphrase. Run `python past_papers/verify.py` on a fresh checkout with the bot dependencies installed to check the seed data and all five incremental imports and the direct upgrade from 749 in temporary databases.
 
 ### Review notes for this update
 
-The [numerical checks](numeric_checks.py) compare all 126 plain-number answers in the two batches with calculations or reference values. Each keyed option must be the unique closest match.
+We converted 180 of 194 remaining entries with a single answer letter across these papers. All 180 have a [source and answer record](keys-after-1110.json) with the paper, published solutions, original key and mapping of option E to a four-choice slot. The [numerical checks](numeric_checks.py) cover all 63 new answers written as plain numbers, plus 126 from the preceding two batches. Each must be the unique closest option.
+
+| Paper | Added | Held back | Similar question or topic |
+| --- | ---: | --- | --- |
+| PhysicsBowl 2015 | 46 | 11, 12 | Measurement precision in PhysicsBowl 2016 Q4 and momentum from kinetic energy in PhysicsBowl 2025 Q21 |
+| PhysicsBowl 2014 | 42 | 1, 3, 5, 9 | SI prefixes, free fall and scalars in PhysicsBowl 2018 Q1, Q22 and Q3, and pendulum length in PhysicsBowl 2026 Q3 |
+| PhysicsBowl 2013 | 37 | 10, 16, 31, 48 | Vertical throw in PhysicsBowl 2015 Q5, friction in 2024 Q8, isothermal expansion in 2026 Q29 and heat inputs in 2019 Q42 |
+| F=ma 2016 | 15 | None | All 25 questions are now standalone, including 10 from the earlier bank |
+| F=ma 2015 | 20 | 3, 13, 22 | Aircraft power in NSEP 2019 Q2, pendulum acceleration in F=ma 2023 Q2 and rolling energy in F=ma 2021 Q21 |
+| F=ma 2014 | 20 | 14 | Translational energy of an unwinding disk in PhysicsBowl 2025 Q36 |
+
+The 14 close variants remain in the linked inventory below. Counts refer to the available single-answer inventory. Some original papers also contain questions outside that inventory.
+
+PhysicsBowl 2015 Q28 uses 52.5 J from the unrounded collision speed. Q43 asks for the magnitude because the sign is unspecified. F=ma 2015 Q5 uses the 150 m line-of-sight distance in the diagram. Q23 uses 1.16 m for the displacement from the original equilibrium. In both Q28 and Q23 the numerical choices were refined while keeping the keyed slot. F=ma 2014 Q19 assumes uniform drag per length on an unloaded cable. F=ma 2016 Q15 uses the long-spring limit and Q20 asks for the threshold where sliding and tipping coincide.
+
+### Review notes for the 749 to 1110 upgrade
 
 Of 109 letter-keyed entries in the latest two papers, 101 were converted. These eight remain in the inventory.
 
@@ -66,14 +82,14 @@ Numbers in the last column are candidates for review. Some are duplicates, depen
 | F=ma 2010 | — | — | 1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
 | F=ma 2011 | — | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20, 21, 22, 23, 24, 25 |
 | F=ma 2012 | — | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25 |
-| F=ma 2014 | — | — | 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
-| F=ma 2015 | — | — | 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
-| F=ma 2016 | 1, 2, 3, 9, 11, 12, 16, 18, 24, 25 | — | 4, 5, 6, 7, 8, 10, 13, 14, 15, 17, 19, 20, 21, 22, 23 |
-| F=ma 2017 | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 | — |
-| F=ma 2018A | — | 1, 3, 4, 5, 6, 7, 8, 9, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 | 2, 12 |
-| F=ma 2018B | — | 1, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 21, 22, 23, 24, 25 | 19 |
-| F=ma 2019A | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 24, 25 | — |
-| F=ma 2019B | — | 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20, 22, 23, 24, 25 | 21 |
+| F=ma 2014 | — | 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 15, 17, 18, 19, 20, 21, 22, 23, 24, 25 | 14 |
+| F=ma 2015 | — | 1, 2, 4, 5, 6, 7, 9, 10, 11, 14, 15, 16, 17, 18, 19, 20, 21, 23, 24, 25 | 3, 13, 22 |
+| F=ma 2016 | 1, 2, 3, 9, 11, 12, 16, 18, 24, 25 | 4, 5, 6, 7, 8, 10, 13, 14, 15, 17, 19, 20, 21, 22, 23 | — |
+| F=ma 2017 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 | — | — |
+| F=ma 2018A | 1, 3, 4, 5, 6, 7, 8, 9, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 | — | 2, 12 |
+| F=ma 2018B | 1, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 21, 22, 23, 24, 25 | — | 19 |
+| F=ma 2019A | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 24, 25 | — | — |
+| F=ma 2019B | 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20, 22, 23, 24, 25 | — | 21 |
 | F=ma 2020A | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19, 20, 22, 23, 24, 25 | — | — |
 | F=ma 2020B | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 21, 22, 23, 24, 25 | — | 19 |
 | F=ma 2021 | 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 20, 21, 23, 24 | — | 3, 11, 16, 17, 19, 22, 25 |
@@ -84,9 +100,9 @@ Numbers in the last column are candidates for review. Some are duplicates, depen
 | F=ma 2025 | 12, 16, 18, 19, 20, 21, 22, 23 | — | 1, 3, 4, 5, 6, 7, 8, 9, 10, 13, 14, 15, 17, 24, 25 |
 | F=ma 2026 | 1, 2, 4, 5, 6, 8, 9, 10, 11, 12, 13, 15, 21, 24 | — | 3, 7, 16, 18, 19, 20, 22, 23, 25 |
 | NSEP 2015 P105 | 1, 2, 3, 4, 5, 6, 7, 8, 11, 12, 13, 14, 15, 17, 18, 20, 21, 22, 23, 24, 25, 26, 27, 32, 33 | — | — |
-| NSEP 2016 P160 | — | 1, 2, 4, 5, 6, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19, 20, 21, 22, 24, 25, 26, 27, 28, 30, 31, 32, 34, 35, 36, 38, 39, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58 | 29, 33, 37, 59, 60 |
-| NSEP 2017 P160 | — | 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20, 21, 22, 23, 24, 25, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 38, 39, 40, 41, 42, 43, 45, 47, 49, 50, 51, 52, 53, 54, 56, 57, 58, 59 | 18, 26, 55 |
-| NSEP 2018 P160 | — | 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 14, 15, 16, 17, 18, 20, 21, 22, 23, 24, 25, 26, 28, 29, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 43, 44, 45, 46, 47, 48, 49, 51, 52, 53, 54, 55, 56, 59, 60 | 5, 12, 13, 19, 30, 31, 57, 58 |
+| NSEP 2016 P160 | 1, 2, 4, 5, 6, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19, 20, 21, 22, 24, 25, 26, 27, 28, 30, 31, 32, 34, 35, 36, 38, 39, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58 | — | 29, 33, 37, 59, 60 |
+| NSEP 2017 P160 | 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20, 21, 22, 23, 24, 25, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 38, 39, 40, 41, 42, 43, 45, 47, 49, 50, 51, 52, 53, 54, 56, 57, 58, 59 | — | 18, 26, 55 |
+| NSEP 2018 P160 | 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 14, 15, 16, 17, 18, 20, 21, 22, 23, 24, 25, 26, 28, 29, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 43, 44, 45, 46, 47, 48, 49, 51, 52, 53, 54, 55, 56, 59, 60 | — | 5, 12, 13, 19, 30, 31, 57, 58 |
 | NSEP 2019 61 | 1, 2, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 25, 26, 27, 28, 29, 30, 31, 32, 33, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 47, 48, 49, 50, 51, 53, 54, 55, 56, 57, 58, 59, 60 | — | 3, 13, 46, 52 |
 | NSEP 2020 61 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24 | — | — |
 | NSEP 2021 61 | 1, 2, 3, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24 | — | 4, 11 |
@@ -102,11 +118,11 @@ Numbers in the last column are candidates for review. Some are duplicates, depen
 | PhysicsBowl 2010 | — | — | 1, 3, 5, 7, 9, 11, 12, 13, 15, 16, 17, 18, 19, 21, 23, 24, 25, 26, 27, 29, 30, 31, 32, 33, 34, 35, 36, 37, 39, 40, 42, 43, 45, 46, 47, 49 |
 | PhysicsBowl 2011 | — | — | 1, 2, 3, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 40, 41, 42, 43, 44, 45, 46, 47, 49, 50 |
 | PhysicsBowl 2012 | — | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50 |
-| PhysicsBowl 2013 | — | — | 1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 16, 17, 18, 19, 21, 22, 23, 24, 25, 27, 28, 29, 31, 32, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 45, 46, 47, 48, 49, 50 |
-| PhysicsBowl 2014 | — | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50 |
-| PhysicsBowl 2015 | — | — | 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 47, 48, 49, 50 |
-| PhysicsBowl 2016 | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50 | — |
-| PhysicsBowl 2017 | — | 1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50 | 2 |
+| PhysicsBowl 2013 | — | 1, 4, 5, 6, 7, 8, 9, 11, 12, 13, 17, 18, 19, 21, 22, 23, 24, 25, 27, 28, 29, 32, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 45, 46, 47, 49, 50 | 10, 16, 31, 48 |
+| PhysicsBowl 2014 | — | 2, 4, 6, 7, 8, 10, 11, 12, 13, 14, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50 | 1, 3, 5, 9 |
+| PhysicsBowl 2015 | — | 1, 2, 4, 5, 6, 7, 8, 9, 10, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 47, 48, 49, 50 | 11, 12 |
+| PhysicsBowl 2016 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50 | — | — |
+| PhysicsBowl 2017 | 1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50 | — | 2 |
 | PhysicsBowl 2018 | 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50 | — | 9, 36 |
 | PhysicsBowl 2019 | 1, 2, 3, 4, 5, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 27, 28, 29, 31, 32, 33, 39, 40, 41, 42, 43, 45, 46, 47, 48, 49, 50 | — | 10, 24, 25, 26, 30, 34, 35, 36, 37, 38, 44 |
 | PhysicsBowl 2021 | 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 21, 22, 23, 27, 28, 29, 30, 32, 34, 35, 36, 37, 38, 39, 40, 41, 42, 45, 46, 47, 48, 49, 50 | — | 4, 18, 20, 24, 25, 26, 31, 33, 43, 44 |
@@ -118,7 +134,7 @@ Numbers in the last column are candidates for review. Some are duplicates, depen
 
 ### Long-form papers
 
-The earlier self-check inventory contains 1057 further linked entries, listed below. They need independent solutions, answer criteria, hints and sometimes diagrams before conversion. Together with the 821 letter-keyed candidates, that makes 1878 linked entries outside this bank. The inventory does not cover every question ever published. It excludes other catalog records rejected during collection.
+The earlier self-check inventory contains 1057 further linked entries, listed below. They need independent solutions, answer criteria, hints and sometimes diagrams before conversion. Together with the 641 letter-keyed candidates, that makes 1698 linked entries outside this bank. The inventory does not cover every question ever published. It excludes other catalog records rejected during collection.
 
 | Paper | Self-check identifiers |
 | --- | --- |
@@ -328,7 +344,7 @@ The earlier self-check inventory contains 1057 further linked entries, listed be
 
 ### Other records held for review
 
-These earlier screening results are separate from the 1878 linked entries. They include potential duplicates and inaccessible or unverified records. They should not be counted as additional unique questions.
+These earlier screening results are separate from the 1698 linked entries. They include potential duplicates and inaccessible or unverified records. They should not be counted as additional unique questions.
 
 | Reason | Records |
 | --- | ---: |
