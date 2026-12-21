@@ -4,6 +4,8 @@ The bank contains 1372 multiple-choice questions, each with four options, one ke
 
 ## Import once
 
+Check the **Problems** count in `/db_backup_status` as an administrator. A missing ID alone does not tell you whether the bank is empty. If the count is zero on an already running bot, attach the full [problems.json](../problems.json) to `/import_bulk` once. Test with `!search 1 10` and the problem ID in the import confirmation.
+
 - **Empty bank.** The bot loads [problems.json](../problems.json) when initializing an empty database. The matching SQL export is a snapshot for an empty schema. Do not apply it over an existing database.
 - **Exactly 405 standalone entries.** Import [after-405.json](after-405.json) once to reach 578, then follow the next step.
 - **Exactly 578 standalone entries.** Import [after-578.json](after-578.json) once to reach 749, then follow the next step.
@@ -11,7 +13,7 @@ The bank contains 1372 multiple-choice questions, each with four options, one ke
 - **Exactly 1009 standalone entries.** If you already imported [after-749.json](after-749.json), use [after-1009.json](after-1009.json) to reach 1110 with `/import_bulk`.
 - **Exactly 1110 standalone entries.** Import [after-1110.json](after-1110.json) once using `/import_bulk`. This brings the total to 1290.
 - **Exactly 1290 standalone entries.** Import [after-1290.json](after-1290.json) once using `/import_bulk`. This brings the total to 1372.
-- **Earlier PDF entries, a mixed bank or uncertain history.** Follow the [offline upgrade guide](UPGRADE.md). It prepares a separate database copy and flags conflicts. Keep a backup. The bulk command appends and does not deduplicate.
+- **Earlier PDF entries, a mixed bank or uncertain history.** Follow the [offline upgrade guide](UPGRADE.md). It prepares a separate database copy and flags conflicts. Keep a backup. This version of `/import_bulk` rejects the entire upload on a repeated named source and problem number. Unnumbered and Original entries lack this protection. Older versions can append duplicates.
 
 ## Latest additions
 

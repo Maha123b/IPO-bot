@@ -73,6 +73,18 @@
     - SQL dump:         problems.sql  (auto-synced on changes)
     - Diagram images:   assets/diagrams/
 
+  Check the problem bank:
+    - On first startup, an empty database loads problems.json from
+      the folder containing bot.py. Look for "Problem bank ready"
+      in the console. An admin can check /db_backup_status in Discord.
+    - If the count is zero, use /import_bulk once with the full
+      problems.json from this fork. Try !problem 1 on a fresh install
+      or use the ID shown by the import command, then !search 1 10.
+    - If the count is positive, use past_papers/README.md for upgrades.
+      Keep the existing temp/nsep.db and back it up before upgrading.
+    - If /help times out, try !help. Check connection latency and
+      make sure only one copy of the bot is running with your token.
+
 
 5. GIT SETUP (VERSION CONTROL)
 -----------------------------------------------------------

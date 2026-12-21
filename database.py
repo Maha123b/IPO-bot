@@ -337,8 +337,8 @@ CREATE INDEX IF NOT EXISTS idx_problem_sources_lookup
 
 # ── Connection & Initialization ──────────────────────────────────────────────
 
-async def init_db():
-    """Create all tables, set persistent storage PRAGMAs, and run safe migrations."""
+async def init_db() -> int:
+    """Initialize storage, seed an empty bank and return the problem count."""
     async with _lock:
         async with aiosqlite.connect(DB_PATH) as db:
             await db.execute("PRAGMA journal_mode = WAL")
@@ -429,9 +429,10 @@ async def init_db():
             await db.commit()
 
     if p_count == 0 and PROBLEMS_JSON_PATH.exists():
-        await import_problems_from_json()
+        return await import_problems_from_json()
     elif not PROBLEMS_JSON_PATH.exists() or not PROBLEMS_SQL_PATH.exists():
         await sync_problems_to_files()
+    return p_count
 
 
 async def get_conn() -> aiosqlite.Connection:
@@ -2376,7 +2377,9 @@ async def export_problems_to_sql(filepath: Path | str | None = None, problems_da
     return sql_content
 
 
-async def import_problems_from_json_with_ids(filepath: Path | str | None = None) -> list[int]:
+async def import_problems_from_json_with_ids(
+    filepath: Path | str | None = None, *, reject_duplicate_sources: bool = False
+) -> list[int]:
     """Imports problems from a JSON file into SQLite, returning the list of inserted problem IDs."""
     target_path = Path(filepath) if filepath else PROBLEMS_JSON_PATH
     if not target_path.exists():
@@ -2427,6 +2430,10 @@ async def import_problems_from_json_with_ids(filepath: Path | str | None = None)
                     source_problem=item.get("source_problem"),
                 )
                 source, source_problem = source_pairs[0]
+
+                if reject_duplicate_sources:
+                    # Check inside the import transaction so a conflict rolls back the entire upload.
+                    await _check_duplicate_sources_conn(con, source_pairs)
 
                 requested_id = item.get("id")
                 use_explicit_id = False

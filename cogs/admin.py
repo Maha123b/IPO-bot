@@ -211,14 +211,21 @@ class AdminCog(commands.Cog, name="Admin"):
 
         try:
             await file.save(temp_path)
-            success_count = await db.import_problems_from_json(temp_path)
-            log_event("ADMIN", f"Bulk imported {success_count} problems from {file.filename} by {interaction.user}")
-            await interaction.followup.send(f"Imported {success_count} problems from JSON.", ephemeral=True)
+            ids = await db.import_problems_from_json_with_ids(temp_path, reject_duplicate_sources=True)
         except Exception as e:
-            await interaction.followup.send(f"Import failed: {e}", ephemeral=True)
+            return await interaction.followup.send(f"Import failed: {e}", ephemeral=True)
         finally:
             if os.path.exists(temp_path):
                 os.remove(temp_path)
+
+        if not ids:
+            return await interaction.followup.send(
+                "No problems imported. Check that the JSON contains a nonempty list of problems.", ephemeral=True
+            )
+        log_event("ADMIN", f"Bulk imported {len(ids)} problems from {file.filename} by {interaction.user}")
+        await interaction.followup.send(
+            f"Imported {len(ids)} problems from JSON. Try `!problem {ids[0]}`.", ephemeral=True
+        )
 
     @app_commands.command(name="export_problems", description="Export problems to local JSON and SQL files (Admin only)")
     @app_commands.default_permissions(administrator=True)
@@ -252,6 +259,7 @@ class AdminCog(commands.Cog, name="Admin"):
     async def db_backup_status_cmd(self, interaction: discord.Interaction):
         if not self._is_admin(interaction.user):
             return await interaction.response.send_message("Admin only.", ephemeral=True)
+        await interaction.response.defer(ephemeral=True, thinking=True)
         async with db._lock:
             async with db._connect() as con:
                 cur = await con.execute("SELECT name FROM sqlite_master WHERE type='table';")
@@ -267,7 +275,7 @@ class AdminCog(commands.Cog, name="Admin"):
         embed.add_field(name="Local Diagrams", value=str(diag_count), inline=True)
         embed.add_field(name="Daily Backups", value=f"{backup_count} snapshot(s) in `backups/`", inline=True)
         embed.add_field(name="Storage Mode", value="Local Only", inline=False)
-        await interaction.response.send_message(embed=embed, ephemeral=True)
+        await interaction.edit_original_response(embed=embed)
 
     @app_commands.command(name="deleteproblem", description="Permanently delete a problem by its ID")
     @app_commands.default_permissions(administrator=True)

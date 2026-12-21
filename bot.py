@@ -34,8 +34,6 @@ async def on_ready():
             log_event("GATEWAY", f"Reconnected as {bot.user}")
             return
         bot._startup_done = True
-        log_event("STARTUP", "Initializing database and startup tasks")
-        await db.init_db()
         await db.cleanup_stale_duels()
         member_ids = [
             str(m.id)
@@ -155,6 +153,12 @@ async def on_command_error(ctx, error):
 async def on_app_command_error(interaction: discord.Interaction, error: discord.app_commands.AppCommandError):
     orig = getattr(error, "original", error)
     cmd_name = interaction.command.qualified_name if interaction.command else "unknown"
+    if isinstance(orig, discord.NotFound) and orig.code == 10062:
+        # Discord has invalidated this interaction. A second response will fail too.
+        age = (discord.utils.utcnow() - interaction.created_at).total_seconds()
+        log_event("SLASH", f"Discord rejected /{cmd_name} (10062, age {age:.1f}s). "
+                  "Check connection latency and whether multiple bot instances are running.", level="WARNING")
+        return
     tb = "".join(traceback.format_exception(type(orig), orig, orig.__traceback__))
     log_event("ERROR", f"Slash cmd /{cmd_name} by {interaction.user} ({interaction.user.id}) failed: {orig}\n{tb[-900:]}", level="ERROR")
     msg = f"Command failed: {orig}"
@@ -552,12 +556,11 @@ def _build_command_help_embed(raw_name: str, user: discord.abc.User | discord.Me
 @bot.tree.command(name="help", description="Show commands or detailed help for one command")
 @discord.app_commands.describe(command="Optional command name (e.g. search, addproblem, mock)")
 async def slash_help(interaction: discord.Interaction, command: str = None):
-    if command:
-        res = _build_command_help_embed(command, interaction.user)
-        if isinstance(res, str):
-            return await interaction.response.send_message(res, ephemeral=True)
-        return await interaction.response.send_message(embed=res, ephemeral=True)
-    await interaction.response.send_message(embed=_build_help_embed(), ephemeral=True)
+    await interaction.response.defer(ephemeral=True, thinking=True)
+    result = _build_command_help_embed(command, interaction.user) if command else _build_help_embed()
+    if isinstance(result, str):
+        return await interaction.edit_original_response(content=result)
+    await interaction.edit_original_response(embed=result)
 
 
 @bot.command(name="help")
@@ -573,6 +576,13 @@ async def cmd_help(ctx, command: str = None):
 
 @bot.event
 async def setup_hook():
+    # Finish seeding before the gateway can deliver commands or member events.
+    count = await db.init_db()
+    if count:
+        log_event("STARTUP", f"Problem bank ready with {count} problems")
+    else:
+        log_event("STARTUP", "Problem bank is empty. Check problems.json or use /import_bulk as an admin.",
+                  level="WARNING")
     # Load all cogs
     initial_extensions = ['cogs.duel', 'cogs.problems', 'cogs.admin', 'cogs.profile']
     for ext in initial_extensions:

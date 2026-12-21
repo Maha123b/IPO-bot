@@ -1732,6 +1732,13 @@ async def send_problem_presentation(send_target, problem: dict, followup_target=
 
 # ── Problem Cog ──────────────────────────────────────────────────────────────
 
+async def _missing_problem_message(fallback: str) -> str:
+    _, total = await db.list_problem_v2(limit=0)
+    if total:
+        return fallback
+    return "The problem bank is empty. Ask an admin to upload `problems.json` with `/import_bulk`."
+
+
 class ProblemCog(commands.Cog, name="Problems"):
     def __init__(self, bot):
         self.bot = bot
@@ -1861,7 +1868,8 @@ class ProblemCog(commands.Cog, name="Problems"):
     async def request_problem(self, interaction: discord.Interaction, problem_id: int):
         problem = await db.get_problem(problem_id)
         if not problem:
-            return await interaction.response.send_message(f"Problem #{problem_id} not found.", ephemeral=True)
+            msg = await _missing_problem_message(f"Problem #{problem_id} not found. Try `!problems` to browse.")
+            return await interaction.response.send_message(msg, ephemeral=True)
         await interaction.response.defer()
         await send_problem_presentation(interaction.channel, problem, followup_target=interaction.followup)
 
@@ -2177,7 +2185,8 @@ class ProblemCog(commands.Cog, name="Problems"):
         problem_id = int(raw_id)
         problem = await db.get_problem(problem_id)
         if not problem:
-            return await ctx.send(f"Problem #{problem_id} not found.")
+            msg = await _missing_problem_message(f"Problem #{problem_id} not found. Try `!problems` to browse.")
+            return await ctx.send(msg)
         await send_problem_presentation(ctx, problem)
 
     @commands.command(name="cproblem")
@@ -2247,10 +2256,11 @@ class ProblemCog(commands.Cog, name="Problems"):
 
         if not problem:
             topic_str = f" in topic `{topic}`" if topic else ""
-            return await ctx.send(
+            msg = await _missing_problem_message(
                 f"No problems found{topic_str} with difficulty D{lower_limit}-D{upper_limit}. "
                 "Try widening the range or run `!problems` to browse."
             )
+            return await ctx.send(msg)
 
         await send_problem_presentation(ctx, problem)
 
@@ -2300,7 +2310,8 @@ class ProblemCog(commands.Cog, name="Problems"):
         )
 
         if not problem:
-            return await interaction.response.send_message("No problems found matching your criteria. Try expanding the difficulty range.", ephemeral=True)
+            msg = await _missing_problem_message("No problems found matching your criteria. Try expanding the difficulty range.")
+            return await interaction.response.send_message(msg, ephemeral=True)
         await interaction.response.defer()
         await send_problem_presentation(interaction.channel, problem, followup_target=interaction.followup)
 
