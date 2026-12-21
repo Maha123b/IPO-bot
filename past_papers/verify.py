@@ -41,13 +41,15 @@ async def verify():
     manifest = read(HERE / "fingerprints.json")
     # Preserve the complete prior release, including its order and answer keys.
     assert signature(rows[:749]) == "3995664f189eba87d3872f8ff12f6535192d3016106f94011839a33083e0aee8"
-    stages = [(405, 578), (578, 749), (749, 1009)]
+    assert signature(rows[:1009]) == "fb7bffbbf2c89feaff1e35d227efe567632f325cd966aa1c59cca100ec4d0a77"
+    assert read(HERE / "from-749-to-1110.json") == rows[749:]
+    stages = [(405, 578), (578, 749), (749, 1009), (1009, 1110)]
     assert len(rows) == stages[-1][1]
     for start, stop in stages:
         assert read(HERE / f"after-{start}.json") == rows[start:stop]
-    check_numeric_answers(rows[749:1009])
+    check_numeric_answers(rows[749:])
     assert signature(rows) == manifest["standalone"]
-    assert len(manifest["linked"]) == 949
+    assert len(manifest["linked"]) == 1050
     pairs, statements = set(), set()
     for i, row in enumerate(rows, 1):
         source, = row["sources"]
@@ -83,6 +85,12 @@ async def verify():
             assert prepare(copy / "nsep.db", folder / f"repeat-{start}") == {"already_present": len(rows)}
             assert await db.import_problems_from_json(HERE / f"after-{start}.json") == stop - start
             check_database(rows[:stop])
+
+        db.DB_PATH = folder / "direct.db"
+        db.PROBLEMS_JSON_PATH.write_text(json.dumps(rows[:749]), encoding="utf8")
+        await db.init_db()
+        assert await db.import_problems_from_json(HERE / "from-749-to-1110.json") == 361
+        check_database(rows)
 
         db.DB_PATH = folder / "sql.db"
         db.PROBLEMS_JSON_PATH.write_text("[]", encoding="utf8")

@@ -1,13 +1,14 @@
 # Standalone physics question bank
 
-The bank contains 1009 multiple-choice questions, each with four options, one keyed answer, two progressive hints, a worked solution, a topic, a difficulty and the source paper and number. The first 749 are unchanged. This update adds 260 from eight more papers.
+The bank contains 1110 multiple-choice questions, each with four options, one keyed answer, two progressive hints, a worked solution, a topic, a difficulty and the source paper and number. The first 749 are unchanged. The two latest batches add 361 from ten papers, including 101 after the 1009 release.
 
 ## Import once
 
 - **Empty bank.** The bot loads [problems.json](../problems.json) when initializing an empty database. The matching SQL export is a snapshot for an empty schema. Do not apply it over an existing database.
 - **Exactly 405 standalone entries.** Import [after-405.json](after-405.json) once to reach 578, then follow the next step.
 - **Exactly 578 standalone entries.** Import [after-578.json](after-578.json) once to reach 749, then follow the next step.
-- **Exactly 749 standalone entries.** An administrator can attach [after-749.json](after-749.json) to `/import_bulk` once.
+- **Exactly 749 standalone entries.** An administrator can attach [from-749-to-1110.json](from-749-to-1110.json) to `/import_bulk` once. This includes both batches. Skip all other imports.
+- **Exactly 1009 standalone entries.** If you already imported [after-749.json](after-749.json), use only [after-1009.json](after-1009.json) with `/import_bulk`.
 - **Earlier PDF entries, a mixed bank or uncertain history.** Follow the [offline upgrade guide](UPGRADE.md). It prepares a separate database copy and flags conflicts. Keep a backup. The bulk command appends and does not deduplicate.
 
 ## Coverage
@@ -15,19 +16,31 @@ The bank contains 1009 multiple-choice questions, each with four options, one ke
 | Competition | Earlier | Added | Total | Still linked with an answer letter |
 | --- | ---: | ---: | ---: | ---: |
 | PhysicsBowl | 323 | 98 | 421 | 452 |
-| NSEP | 267 | 49 | 316 | 248 |
+| NSEP | 267 | 150 | 417 | 147 |
 | F=ma | 159 | 113 | 272 | 222 |
-| Total | 749 | 260 | 1009 | 922 |
+| Total | 749 | 361 | 1110 | 821 |
 
 The question inventory came from [PhysicsCoach](https://physicscoach.ai/) and [PhO Xiv](https://phoxiv.org/). These are text adaptations. Diagrams are described where possible, assumptions are made explicit and options may be reordered or reduced. Use the answer in this bank for grading. The bot uses worked explanations written for this collection.
 
 For F=ma 2022B question 23, the solution text and marked answer disagree. We used the ellipse in option C, which matches the derivation and marked key.
 
-We compared new source numbers and answer keys, checked similar question wording across papers, and tested import, grading and math rendering locally. The [numerical checks](numeric_checks.py) independently compare the 85 plain-number answers in the 260-question import with calculations or reference values. The scripts cannot establish the physical correctness of every solution or detect every paraphrase. Run `python past_papers/verify.py` on a fresh checkout with the bot dependencies installed to check the seed data and all three incremental imports in temporary databases.
+We compared new source numbers and answer keys, checked similar question wording across papers, and tested import, grading and math rendering locally. The scripts cannot establish the physical correctness of every solution or detect every paraphrase. Run `python past_papers/verify.py` on a fresh checkout with the bot dependencies installed to check the seed data and all four incremental imports and the direct upgrade from 749 in temporary databases.
 
 ### Review notes for this update
 
-Of the 273 letter-keyed entries for these eight papers, 260 were converted. The following 13 are included in the remaining inventory. Some are close variants with different numerical inputs. The comparison list is limited to entries that were in the letter-keyed inventory.
+The [numerical checks](numeric_checks.py) compare all 126 plain-number answers in the two batches with calculations or reference values. Each keyed option must be the unique closest match.
+
+Of 109 letter-keyed entries in the latest two papers, 101 were converted. These eight remain in the inventory.
+
+| Paper | Held back | Reason or similar question |
+| --- | --- | --- |
+| NSEP 2017 P160 | 18, 26, 55 | Logarithmic plots in NSEP 2019 Q27, magnetic flux units in PhysicsBowl 2019 Q27 and current decay in PhysicsBowl 2018 Q48 |
+| NSEP 2016 P160 | 29, 33, 37 | Wire waves in NSEP 2019 Q30, polarizers in NSEP 2026 Q44 and springs in NSEP 2019 Q15 |
+| NSEP 2016 P160 | 59, 60 | The air mass from the annular volume and absolute pressure does not match the key. The effect of tire width depends on the model. |
+
+NSEP 2017 Q11 specifies series aiding, Q19 asks for the primary use of an LED, Q31 specifies neutral buoyancy and Q58 uses mass weighting. NSEP 2016 Q34 specifies a conductor face.
+
+Of the 273 letter-keyed entries for the preceding eight papers, 260 were converted. The following 13 are included in the remaining inventory. Some are close variants with different numerical inputs. The comparison list is limited to entries that were in the letter-keyed inventory.
 
 | Paper | Held back | Reason or similar question |
 | --- | --- | --- |
@@ -71,8 +84,8 @@ Numbers in the last column are candidates for review. Some are duplicates, depen
 | F=ma 2025 | 12, 16, 18, 19, 20, 21, 22, 23 | — | 1, 3, 4, 5, 6, 7, 8, 9, 10, 13, 14, 15, 17, 24, 25 |
 | F=ma 2026 | 1, 2, 4, 5, 6, 8, 9, 10, 11, 12, 13, 15, 21, 24 | — | 3, 7, 16, 18, 19, 20, 22, 23, 25 |
 | NSEP 2015 P105 | 1, 2, 3, 4, 5, 6, 7, 8, 11, 12, 13, 14, 15, 17, 18, 20, 21, 22, 23, 24, 25, 26, 27, 32, 33 | — | — |
-| NSEP 2016 P160 | — | — | 1, 2, 4, 5, 6, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19, 20, 21, 22, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60 |
-| NSEP 2017 P160 | — | — | 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 38, 39, 40, 41, 42, 43, 45, 47, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59 |
+| NSEP 2016 P160 | — | 1, 2, 4, 5, 6, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19, 20, 21, 22, 24, 25, 26, 27, 28, 30, 31, 32, 34, 35, 36, 38, 39, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58 | 29, 33, 37, 59, 60 |
+| NSEP 2017 P160 | — | 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20, 21, 22, 23, 24, 25, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 38, 39, 40, 41, 42, 43, 45, 47, 49, 50, 51, 52, 53, 54, 56, 57, 58, 59 | 18, 26, 55 |
 | NSEP 2018 P160 | — | 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 14, 15, 16, 17, 18, 20, 21, 22, 23, 24, 25, 26, 28, 29, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 43, 44, 45, 46, 47, 48, 49, 51, 52, 53, 54, 55, 56, 59, 60 | 5, 12, 13, 19, 30, 31, 57, 58 |
 | NSEP 2019 61 | 1, 2, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 25, 26, 27, 28, 29, 30, 31, 32, 33, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 47, 48, 49, 50, 51, 53, 54, 55, 56, 57, 58, 59, 60 | — | 3, 13, 46, 52 |
 | NSEP 2020 61 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24 | — | — |
@@ -105,7 +118,7 @@ Numbers in the last column are candidates for review. Some are duplicates, depen
 
 ### Long-form papers
 
-The earlier self-check inventory contains 1057 further linked entries, listed below. They need independent solutions, answer criteria, hints and sometimes diagrams before conversion. Together with the 922 letter-keyed candidates, that makes 1979 linked entries outside this bank. The inventory does not cover every question ever published. It excludes other catalog records rejected during collection.
+The earlier self-check inventory contains 1057 further linked entries, listed below. They need independent solutions, answer criteria, hints and sometimes diagrams before conversion. Together with the 821 letter-keyed candidates, that makes 1878 linked entries outside this bank. The inventory does not cover every question ever published. It excludes other catalog records rejected during collection.
 
 | Paper | Self-check identifiers |
 | --- | --- |
@@ -315,7 +328,7 @@ The earlier self-check inventory contains 1057 further linked entries, listed be
 
 ### Other records held for review
 
-These earlier screening results are separate from the 1979 linked entries. They include potential duplicates and inaccessible or unverified records. They should not be counted as additional unique questions.
+These earlier screening results are separate from the 1878 linked entries. They include potential duplicates and inaccessible or unverified records. They should not be counted as additional unique questions.
 
 | Reason | Records |
 | --- | ---: |
