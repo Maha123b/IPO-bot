@@ -38,10 +38,12 @@ def check_database(rows):
 async def verify():
     rows = read(ROOT / "problems.json")
     delta = read(HERE / "after-405.json")
+    addition = read(HERE / "after-578.json")
     manifest = read(HERE / "fingerprints.json")
-    assert len(rows) == 578 and len(delta) == 173 and rows[405:] == delta
+    assert len(rows) == 749 and len(delta) == 173 and rows[405:578] == delta
+    assert len(addition) == 171 and rows[578:] == addition
     assert signature(rows) == manifest["standalone"]
-    assert len(manifest["linked"]) == 518
+    assert len(manifest["linked"]) == 689
     pairs, statements = set(), set()
     for i, row in enumerate(rows, 1):
         source, = row["sources"]
@@ -71,9 +73,12 @@ async def verify():
         db.DB_PATH = folder / "incremental.db"
         db.PROBLEMS_JSON_PATH.write_text(json.dumps(rows[:405]), encoding="utf8")
         await db.init_db()
-        assert prepare(db.DB_PATH, folder / "upgrade") == {"already_present": 405, "added": 173}
-        assert prepare(folder / "upgrade/nsep.db", folder / "repeat") == {"already_present": 578}
+        assert prepare(db.DB_PATH, folder / "upgrade") == {"already_present": 405, "added": 344}
+        assert prepare(folder / "upgrade/nsep.db", folder / "repeat") == {"already_present": 749}
         assert await db.import_problems_from_json(HERE / "after-405.json") == 173
+        check_database(rows[:578])
+        assert prepare(db.DB_PATH, folder / "upgrade578") == {"already_present": 578, "added": 171}
+        assert await db.import_problems_from_json(HERE / "after-578.json") == 171
         check_database(rows)
 
         db.DB_PATH = folder / "sql.db"
@@ -82,7 +87,7 @@ async def verify():
         with closing(sqlite3.connect(db.DB_PATH)) as connection:
             connection.executescript((ROOT / "problems.sql").read_text(encoding="utf8"))
         check_database(rows)
-    print("578 questions passed seed, restart, incremental import, upgrade, SQL and grading checks.")
+    print("749 questions passed seed, restart, incremental import, upgrade, SQL and grading checks.")
 
 
 if __name__ == "__main__":

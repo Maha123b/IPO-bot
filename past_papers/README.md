@@ -1,25 +1,28 @@
 # Standalone physics question bank
 
-The bank contains 578 multiple-choice questions, each with four options, one keyed answer, two progressive hints, a worked solution, a topic, a difficulty and the source paper and number. The first 405 are unchanged. This update adds 173.
+The bank contains 749 multiple-choice questions, each with four options, one keyed answer, two progressive hints, a worked solution, a topic, a difficulty and the source paper and number. The first 578 are unchanged. This update adds 171.
 
 ## Import once
 
 - **Empty bank.** The bot loads [problems.json](../problems.json) when initializing an empty database. The matching SQL export is a snapshot for an empty schema. Do not apply it over an existing database.
-- **Exactly the previous 405 standalone entries.** An administrator can attach [after-405.json](after-405.json) to `/import_bulk` once.
+- **Exactly 405 standalone entries.** Import [after-405.json](after-405.json) once to reach 578, then follow the next step.
+- **Exactly 578 standalone entries.** An administrator can attach [after-578.json](after-578.json) to `/import_bulk` once.
 - **Earlier PDF entries, a mixed bank or uncertain history.** Follow the [offline upgrade guide](UPGRADE.md). It prepares a separate database copy and flags conflicts. Keep a backup. The bulk command appends and does not deduplicate.
 
 ## Coverage
 
 | Competition | Earlier | Added | Total | Still linked with an answer letter |
 | --- | ---: | ---: | ---: | ---: |
-| PhysicsBowl | 197 | 78 | 275 | 598 |
-| NSEP | 134 | 81 | 215 | 349 |
-| F=ma | 74 | 14 | 88 | 406 |
-| Total | 405 | 173 | 578 | 1353 |
+| PhysicsBowl | 275 | 48 | 323 | 550 |
+| NSEP | 215 | 52 | 267 | 297 |
+| F=ma | 88 | 71 | 159 | 335 |
+| Total | 578 | 171 | 749 | 1182 |
 
-The question inventory came from [PhysicsCoach](https://physicscoach.ai/) and [PhO Xiv](https://phoxiv.org/). These are text adaptations. Diagrams are described where possible, assumptions are made explicit and options may be reordered or reduced. Use the answer in this bank for grading. The explanations are written for the bot. They are not official marking schemes.
+The question inventory came from [PhysicsCoach](https://physicscoach.ai/) and [PhO Xiv](https://phoxiv.org/). These are text adaptations. Diagrams are described where possible, assumptions are made explicit and options may be reordered or reduced. Use the answer in this bank for grading. The bot uses worked explanations written for this collection.
 
-We compared new source numbers and answer keys, checked similar question wording across papers, and tested import, grading and math rendering locally. The scripts cannot establish the physical correctness of every solution or detect every paraphrase. Run `python past_papers/verify.py` on a fresh checkout with the bot dependencies installed to check the seed data and the two-stage import in temporary databases.
+For F=ma 2022B question 23, the solution text and marked answer disagree. We used the ellipse in option C, which matches the derivation and marked key.
+
+We compared new source numbers and answer keys, checked similar question wording across papers, and tested import, grading and math rendering locally. The scripts cannot establish the physical correctness of every solution or detect every paraphrase. Run `python past_papers/verify.py` on a fresh checkout with the bot dependencies installed to check the seed data and both incremental imports in temporary databases.
 
 ### Standalone and letter-keyed inventory by paper
 
@@ -39,11 +42,11 @@ Numbers in the last column are candidates for review. Some are duplicates, depen
 | F=ma 2018B | — | — | 1, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
 | F=ma 2019A | — | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 24, 25 |
 | F=ma 2019B | — | — | 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20, 21, 22, 23, 24, 25 |
-| F=ma 2020A | — | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19, 20, 22, 23, 24, 25 |
-| F=ma 2020B | — | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
-| F=ma 2021 | — | 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 20, 21, 23, 24 | 3, 11, 16, 17, 19, 22, 25 |
+| F=ma 2020A | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19, 20, 22, 23, 24, 25 | — |
+| F=ma 2020B | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 21, 22, 23, 24, 25 | 19 |
+| F=ma 2021 | 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 20, 21, 23, 24 | — | 3, 11, 16, 17, 19, 22, 25 |
 | F=ma 2022A | 1, 2, 3, 5, 6, 10, 11, 15, 16, 24, 25 | — | 7, 8, 9, 12, 13, 14, 17, 18, 19, 20, 21, 22, 23 |
-| F=ma 2022B | — | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| F=ma 2022B | — | 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 | 7 |
 | F=ma 2023 | 2, 4, 6, 8, 9, 10, 11, 12, 13, 16, 19, 20, 21, 25 | — | 1, 3, 5, 7, 14, 17, 18, 22, 23, 24 |
 | F=ma 2024 | 1, 2, 4, 5, 6, 8, 9, 10, 11, 14, 15, 18, 19, 21, 22, 23, 24 | — | 3, 7, 12, 13, 16, 17, 20, 25 |
 | F=ma 2025 | 12, 16, 18, 19, 20, 21, 22, 23 | — | 1, 3, 4, 5, 6, 7, 8, 9, 10, 13, 14, 15, 17, 24, 25 |
@@ -52,10 +55,10 @@ Numbers in the last column are candidates for review. Some are duplicates, depen
 | NSEP 2016 P160 | — | — | 1, 2, 4, 5, 6, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19, 20, 21, 22, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60 |
 | NSEP 2017 P160 | — | — | 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 38, 39, 40, 41, 42, 43, 45, 47, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59 |
 | NSEP 2018 P160 | — | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 43, 44, 45, 46, 47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60 |
-| NSEP 2019 61 | — | — | 1, 2, 3, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 25, 26, 27, 28, 29, 30, 31, 32, 33, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60 |
-| NSEP 2020 61 | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24 | — |
-| NSEP 2021 61 | — | 1, 2, 3, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24 | 4, 11 |
-| NSEP 2022 61 | — | 1, 2, 4, 5, 6, 8, 9, 10, 11, 12, 13, 15, 16, 18, 19, 20, 21, 22, 25, 28, 31, 32, 33, 34, 35, 36, 38, 39, 40, 41, 42, 43, 44, 45, 46, 48 | 3, 7, 17, 23, 24, 26, 27, 29, 30, 37 |
+| NSEP 2019 61 | — | 1, 2, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 25, 26, 27, 28, 29, 30, 31, 32, 33, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 47, 48, 49, 50, 51, 53, 54, 55, 56, 57, 58, 59, 60 | 3, 13, 46, 52 |
+| NSEP 2020 61 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24 | — | — |
+| NSEP 2021 61 | 1, 2, 3, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24 | — | 4, 11 |
+| NSEP 2022 61 | 1, 2, 4, 5, 6, 8, 9, 10, 11, 12, 13, 15, 16, 18, 19, 20, 21, 22, 25, 28, 31, 32, 33, 34, 35, 36, 38, 39, 40, 41, 42, 43, 44, 45, 46, 48 | — | 3, 7, 17, 23, 24, 26, 27, 29, 30, 37 |
 | NSEP 2023 61 | 1, 5, 8, 9, 10, 11, 12, 14, 17, 18, 20, 22, 23, 26, 28, 30, 34, 35, 36, 38, 39, 41, 43, 48 | — | 2, 3, 4, 6, 7, 13, 15, 16, 19, 24, 25, 27, 29, 31, 32, 37, 40, 42, 44, 45, 46, 47 |
 | NSEP 2024 61 | 5, 6, 9, 14, 15, 17, 19, 22, 24, 25, 26, 27, 30, 32, 36, 37, 39, 40, 42, 44, 45, 48 | — | 1, 2, 4, 8, 10, 12, 16, 18, 20, 21, 23, 31, 33, 35, 38, 41, 43 |
 | NSEP 2024 65 | — | — | 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 47, 48 |
@@ -72,9 +75,9 @@ Numbers in the last column are candidates for review. Some are duplicates, depen
 | PhysicsBowl 2015 | — | — | 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 47, 48, 49, 50 |
 | PhysicsBowl 2016 | — | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50 |
 | PhysicsBowl 2017 | — | — | 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50 |
-| PhysicsBowl 2018 | — | — | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50 |
-| PhysicsBowl 2019 | — | 1, 2, 3, 4, 5, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 27, 28, 29, 31, 32, 33, 39, 40, 41, 42, 43, 45, 46, 47, 48, 49, 50 | 10, 24, 25, 26, 30, 34, 35, 36, 37, 38, 44 |
-| PhysicsBowl 2021 | — | 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 21, 22, 23, 27, 28, 29, 30, 32, 34, 35, 36, 37, 38, 39, 40, 41, 42, 45, 46, 47, 48, 49, 50 | 4, 18, 20, 24, 25, 26, 31, 33, 43, 44 |
+| PhysicsBowl 2018 | — | 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50 | 9, 36 |
+| PhysicsBowl 2019 | 1, 2, 3, 4, 5, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 27, 28, 29, 31, 32, 33, 39, 40, 41, 42, 43, 45, 46, 47, 48, 49, 50 | — | 10, 24, 25, 26, 30, 34, 35, 36, 37, 38, 44 |
+| PhysicsBowl 2021 | 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 21, 22, 23, 27, 28, 29, 30, 32, 34, 35, 36, 37, 38, 39, 40, 41, 42, 45, 46, 47, 48, 49, 50 | — | 4, 18, 20, 24, 25, 26, 31, 33, 43, 44 |
 | PhysicsBowl 2022 | 1, 3, 4, 5, 6, 7, 10, 13, 14, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 29, 31, 33, 34, 36, 37, 39, 40, 41, 42, 44, 45, 47, 49 | — | 2, 8, 9, 11, 12, 15, 28, 30, 32, 35, 38, 43, 46, 48, 50 |
 | PhysicsBowl 2023 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 17, 18, 19, 21, 23, 24, 25, 26, 27, 29, 30, 31, 32, 33, 34, 36, 37, 38, 39, 41, 42, 44, 45, 46, 47, 49, 50 | — | 12, 16, 20, 22, 28, 35, 40, 43, 48 |
 | PhysicsBowl 2024 | 3, 4, 6, 7, 8, 10, 11, 12, 13, 14, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 36, 38, 39, 44, 45, 47, 48, 49, 50 | — | 1, 5, 15, 35, 37, 40, 41, 42, 43, 46 |
@@ -83,7 +86,7 @@ Numbers in the last column are candidates for review. Some are duplicates, depen
 
 ### Long-form papers
 
-The earlier self-check inventory contains 1057 further linked entries, listed below. They need independent solutions, answer criteria, hints and sometimes diagrams before conversion. Together with the 1353 letter-keyed candidates, that makes 2410 linked entries outside this bank. The inventory does not cover every question ever published. It excludes other catalog records rejected during collection.
+The earlier self-check inventory contains 1057 further linked entries, listed below. They need independent solutions, answer criteria, hints and sometimes diagrams before conversion. Together with the 1182 letter-keyed candidates, that makes 2239 linked entries outside this bank. The inventory does not cover every question ever published. It excludes other catalog records rejected during collection.
 
 | Paper | Self-check identifiers |
 | --- | --- |
@@ -293,7 +296,7 @@ The earlier self-check inventory contains 1057 further linked entries, listed be
 
 ### Other records held for review
 
-These earlier screening results are separate from the 2410 linked entries. They include potential duplicates and inaccessible or unverified records. They should not be counted as additional unique questions.
+These earlier screening results are separate from the 2239 linked entries. They include potential duplicates and inaccessible or unverified records. They should not be counted as additional unique questions.
 
 | Reason | Records |
 | --- | ---: |
