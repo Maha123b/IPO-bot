@@ -1,0 +1,282 @@
+{
+  "IPhO 2025": {
+    "paper": "https://cdn.phoxiv.org/olympiads/ipho/2025/T1.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/ipho/2025/T1_S.pdf",
+    "parts": [
+      "T1.A.1",
+      "T1.A.2",
+      "T1.A.3",
+      "T1.A.4"
+    ]
+  },
+  "EuPhO 2025": {
+    "paper": "https://cdn.phoxiv.org/olympiads/eupho/2025_T.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/eupho/2025_T_S.pdf",
+    "parts": [
+      "T1.a",
+      "T1.b"
+    ]
+  },
+  "APhO 2024": {
+    "paper": "https://cdn.phoxiv.org/olympiads/apho/2024_T.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/apho/2024_T_S.pdf",
+    "parts": [
+      "T1.A.2",
+      "T1.A.3",
+      "T1.A.4"
+    ]
+  },
+  "NBPhO 2025": {
+    "paper": "https://cdn.phoxiv.org/olympiads/nbpho/2025.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/nbpho/2025_S.pdf",
+    "parts": [
+      "1.i",
+      "1.ii",
+      "1.iii"
+    ]
+  },
+  "USAPhO 2025": {
+    "paper": "https://cdn.phoxiv.org/olympiads/usapho/2025.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/usapho/2025_S.pdf",
+    "parts": [
+      "A1.a",
+      "A1.b"
+    ]
+  },
+  "USAPhO Quarterfinals 2009": {
+    "paper": "https://cdn.phoxiv.org/olympiads/usapho-q/2009/problems.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/usapho-q/2009/solutions.pdf",
+    "parts": [
+      "1.a",
+      "1.b"
+    ]
+  },
+  "USA TST 2022": {
+    "paper": "https://cdn.phoxiv.org/olympiads/usatst/2022_T.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/usatst/2022_T_S.pdf",
+    "parts": [
+      "T1.1"
+    ]
+  },
+  "BAUPC 2004": {
+    "paper": "https://cdn.phoxiv.org/olympiads/baupc/2004/problems.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/baupc/2004/solutions.pdf",
+    "parts": [
+      "1.a",
+      "1.b"
+    ]
+  },
+  "Eotvos 2024": {
+    "paper": "https://cdn.phoxiv.org/olympiads/eotvos/2024/problems_en.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/eotvos/2024_S.pdf",
+    "parts": [
+      "3.a"
+    ]
+  },
+  "GPhO 2022": {
+    "paper": "https://cdn.phoxiv.org/olympiads/gpho/2022/theory.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/gpho/2022/theory_solutions.pdf",
+    "parts": [
+      "T1.A.1",
+      "T1.A.3",
+      "T1.A.4"
+    ]
+  },
+  "WoPhO Selection 2013": {
+    "paper": "https://cdn.phoxiv.org/olympiads/wopho/2013/1/problem.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/wopho/2013/1/solution.pdf",
+    "parts": [
+      "1.a",
+      "1.d",
+      "1.e"
+    ]
+  },
+  "ISPhO 2025": {
+    "paper": "https://cdn.phoxiv.org/olympiads/ispho/2025/T1/problemsolution.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/ispho/2025/T1/problemsolution.pdf",
+    "parts": [
+      "T1.B1",
+      "T1.B2"
+    ]
+  },
+  "IZhO 2025": {
+    "paper": "https://cdn.phoxiv.org/olympiads/izho/2025_T.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/izho/2025_T_S.pdf",
+    "parts": [
+      "T1.1.speed",
+      "T1.2.moles"
+    ]
+  },
+  "Australian Physics Olympiad 2025": {
+    "paper": "https://cdn.phoxiv.org/olympiads/aupho/2025/problems.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/aupho/2025/solutions.pdf",
+    "parts": [
+      "1.b",
+      "2.a",
+      "2.b",
+      "2.c"
+    ]
+  },
+  "RMPh 2024": {
+    "paper": "https://cdn.phoxiv.org/olympiads/rmph/2024/T1/problem.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/rmph/2024/T1/solution.pdf",
+    "parts": [
+      "T1.1a",
+      "T1.1b"
+    ]
+  },
+  "INPhO 2025": {
+    "paper": "https://cdn.phoxiv.org/olympiads/inpho/2025.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/inpho/2025_S.pdf",
+    "parts": [
+      "1.a",
+      "1.b"
+    ]
+  },
+  "Singapore TST 2025": {
+    "paper": "https://cdn.phoxiv.org/olympiads/spot/2025.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/spot/2025_S.pdf",
+    "parts": [
+      "1.a",
+      "1.b"
+    ]
+  },
+  "CPhO Finals 2024": {
+    "paper": "https://cdn.phoxiv.org/olympiads/cpho-f/2024/problems_en.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/cpho-f/2024/solutions_en.pdf",
+    "parts": [
+      "1.2"
+    ]
+  },
+  "OPhO Open 2025": {
+    "paper": "https://cdn.phoxiv.org/olympiads/opho/2025/open_round.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/opho/2025/open_round_solutions.pdf",
+    "parts": [
+      "1",
+      "6"
+    ]
+  },
+  "Brazil TST 2025": {
+    "paper": "https://cdn.phoxiv.org/olympiads/brtst/2025/problems_en.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/brtst/2025/solutions_en.pdf",
+    "parts": [
+      "T1.A.2",
+      "T1.A.3"
+    ]
+  },
+  "Brazil SOIF Test 1 2025": {
+    "paper": "https://cdn.phoxiv.org/olympiads/soif/2025/problems_exam_1.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/soif/2025/solutions_exam_1.pdf",
+    "parts": [
+      "1.a",
+      "1.b",
+      "1.c"
+    ]
+  },
+  "SJPO 2024": {
+    "paper": "https://cdn.phoxiv.org/olympiads/sjpo/2024.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/sjpo/2024_S.pdf",
+    "parts": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  "SPhO 2025": {
+    "paper": "https://cdn.phoxiv.org/olympiads/spho/2025/problems.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/spho/2025/solutions.pdf",
+    "parts": [
+      "1.i",
+      "1.iii"
+    ]
+  },
+  "BPhO Round 1 2024": {
+    "paper": "https://cdn.phoxiv.org/olympiads/bpho-r1/2024_1.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/bpho-r1/2024_1_S.pdf",
+    "parts": [
+      "S1.1b",
+      "S1.1c"
+    ]
+  },
+  "BPhO Round 2 2023": {
+    "paper": "https://cdn.phoxiv.org/olympiads/bpho-r2/2023.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/bpho-r2/2023_S.pdf",
+    "parts": [
+      "1.a",
+      "1.d.i"
+    ]
+  },
+  "RUPHO-W 2025": {
+    "paper": "https://cdn.phoxiv.org/olympiads/rupho-w/2025/T1.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/rupho-w/2025/T1_S.pdf",
+    "parts": [
+      "T1.A1",
+      "T1.A2",
+      "T1.A3"
+    ]
+  },
+  "RUPHO-X 2025": {
+    "paper": "https://cdn.phoxiv.org/olympiads/rupho-x/2025/T1.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/rupho-x/2025/T1_S.pdf",
+    "parts": [
+      "T1.A1",
+      "T1.A2"
+    ]
+  },
+  "RUPHO-Y 2025": {
+    "paper": "https://cdn.phoxiv.org/olympiads/rupho-y/2025/T1/problem_en.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/rupho-y/2025/T1/solution_en.pdf",
+    "parts": [
+      "T1.A1",
+      "T1.A2",
+      "T1.A3"
+    ]
+  },
+  "All-Ukrainian Grade 11 2025": {
+    "paper": "https://cdn.phoxiv.org/olympiads/upho/2025.pdf",
+    "solution": null,
+    "parts": [
+      "1.1",
+      "1.3"
+    ]
+  },
+  "KPhC Round 1 2022": {
+    "paper": "https://cdn.phoxiv.org/olympiads/kphc/2022_1.pdf",
+    "solution": null,
+    "parts": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "Balkan Physics Olympiad 2025": {
+    "paper": "https://cdn.phoxiv.org/olympiads/bapho/2025/problems.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/bapho/2025/solutions.pdf",
+    "parts": [
+      "1.a",
+      "1.b",
+      "1.c"
+    ]
+  },
+  "Physics Brawl Online 2025": {
+    "paper": "https://cdn.phoxiv.org/olympiads/brawl/2025/solutions.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/brawl/2025/solutions.pdf",
+    "parts": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  "Cuba Grade 10 Day 1 2024": {
+    "paper": "https://cdn.phoxiv.org/olympiads/cupho/2024/problems_day_1_10mo_es.pdf",
+    "solution": "https://cdn.phoxiv.org/olympiads/cupho/2024/solutions_and_ms_es.pdf",
+    "parts": [
+      "3.threshold",
+      "3.top",
+      "3.peg"
+    ]
+  }
+}

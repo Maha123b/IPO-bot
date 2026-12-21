@@ -44,7 +44,8 @@ async def verify():
     assert signature(rows[:1009]) == "fb7bffbbf2c89feaff1e35d227efe567632f325cd966aa1c59cca100ec4d0a77"
     assert read(HERE / "from-749-to-1110.json") == rows[749:1110]
     assert signature(rows[:1110]) == "9ac1a9fe3ff0b951e0f48a8783c2872a8d607dd7c41d31dab399d7fef8086932"
-    stages = [(405, 578), (578, 749), (749, 1009), (1009, 1110), (1110, 1290)]
+    assert signature(rows[:1290]) == "5439bb05cfbaff5eb57c560b9b242d4e239d0220b981dde02fb5b2110d6ccc33"
+    stages = [(405, 578), (578, 749), (749, 1009), (1009, 1110), (1110, 1290), (1290, 1372)]
     assert len(rows) == stages[-1][1]
     for start, stop in stages:
         assert read(HERE / f"after-{start}.json") == rows[start:stop]
@@ -60,6 +61,10 @@ async def verify():
         source, = row["sources"]
         assert expected.pop((source["source"], source["source_problem"])) == row["correct_option"]
     assert not expected
+    provenance = read(HERE / "sources-after-1290.json")
+    assert [(s, n) for s, info in provenance.items() for n in info["parts"]] == [
+        (r["sources"][0]["source"], r["sources"][0]["source_problem"]) for r in rows[1290:1372]
+    ]
     check_numeric_answers(rows[749:])
     assert signature(rows) == manifest["standalone"]
     assert len(manifest["linked"]) == 1230
@@ -105,6 +110,8 @@ async def verify():
         assert await db.import_problems_from_json(HERE / "from-749-to-1110.json") == 361
         check_database(rows[:1110])
         assert await db.import_problems_from_json(HERE / "after-1110.json") == 180
+        check_database(rows[:1290])
+        assert await db.import_problems_from_json(HERE / "after-1290.json") == 82
         check_database(rows)
 
         db.DB_PATH = folder / "sql.db"

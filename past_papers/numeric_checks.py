@@ -1,7 +1,7 @@
 """Recompute the scalar answers added after the first 749 questions in the units each question requests."""
 from fractions import Fraction
 from math import (
-    acos, asin, atan, cos, degrees, exp, log, pi, radians, sin, sqrt, tan,
+    acos, asin, atan, cos, degrees, exp, log, log10, pi, radians, sin, sqrt, tan,
 )
 
 
@@ -79,6 +79,65 @@ def expected_values():
         60: (4 - 0.7) * 80 * 2.5 / (6 - 3),
     }
     return {
+        "IPhO 2025": {
+            "T1.A.3": -511000/137**2/2,
+        },
+        "NBPhO 2025": {
+            "1.i": 2000*pi*sqrt((4*pi*.01**3*7800/3)/(2*2e11*pi*.0005**2/.1)),
+            "1.ii": 1e6*.02/sqrt(2e11/7800),
+        },
+        "USAPhO Quarterfinals 2009": {
+            "1.b": 110*.7**2/(4*pi**2),
+        },
+        "GPhO 2022": {
+            "T1.A.1": 230000*220e6*365.24*86400/(2*pi*3.09e19),
+        },
+        "WoPhO Selection 2013": {
+            "1.d": 1/sqrt(100),
+        },
+        "ISPhO 2025": {
+            "T1.B1": 4.5e-10/(9e-18*6e5),
+            "T1.B2": 106.5-95.5,
+        },
+        "IZhO 2025": {
+            "T1.2.moles": 27/7,
+        },
+        "Australian Physics Olympiad 2025": {
+            "2.b": log10(80/16/1000/5),
+            "2.c": 14*.08/.001,
+        },
+        "INPhO 2025": {
+            "1.b": .15*(2*9.8*1.39/(4*pi*145.25/190)**2-.0136**2)/(1+16/145.25),
+        },
+        "OPhO Open 2025": {
+            "6": 1000*sqrt(2*.0728/(1000*9.8)),
+        },
+        "Brazil TST 2025": {
+            "T1.A.2": 67*pi/18,
+            "T1.A.3": 28*log(2)/(3*pi*1.81e-5*.095*3600),
+        },
+        "BPhO Round 1 2024": {
+            "S1.1b": 8300*3.26*365*1440/(8*240e6),
+            "S1.1c": 9.81/12.81,
+        },
+        "KPhC Round 1 2022": {
+            "2": 6*(1-.5)/(1+.5),
+            "3": 2/(1/8+1/2),
+        },
+        "Balkan Physics Olympiad 2025": {
+            "1.a": 6000/(3600+60+24),
+            "1.b": 25000/20810,
+        },
+        "Physics Brawl Online 2025": {
+            "1": 75/(2*pi),
+            "2": (1+25/(pi*3.5))/(1+25/(pi*6.5)),
+            "3": 1.8/.4,
+            "4": 2*sqrt(2*.1525/9.81),
+        },
+        "Cuba Grade 10 Day 1 2024": {
+            "3.top": sqrt(2*9.8*.30),
+            "3.peg": sqrt(2*9.8*.75),
+        },
         "PhysicsBowl 2015": {
             2: 2*7.5/12,
             6: 20*1609/3600,

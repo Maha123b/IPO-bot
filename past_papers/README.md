@@ -1,6 +1,6 @@
 # Standalone physics question bank
 
-The bank contains 1290 multiple-choice questions, each with four options, one keyed answer, two progressive hints, a worked solution, a topic, a difficulty and the source paper and number. The first 1110 entries are unchanged. This release adds 180 questions from six papers.
+The bank contains 1372 multiple-choice questions, each with four options, one keyed answer, two progressive hints, a worked solution, a topic, a difficulty and the source paper and number. The first 1290 entries are unchanged. This release adds 82 selected questions and subparts from 33 papers.
 
 ## Import once
 
@@ -10,9 +10,52 @@ The bank contains 1290 multiple-choice questions, each with four options, one ke
 - **Exactly 749 standalone entries.** An administrator can attach [from-749-to-1110.json](from-749-to-1110.json) to `/import_bulk` once. This reaches 1110. Continue with the 1110 step.
 - **Exactly 1009 standalone entries.** If you already imported [after-749.json](after-749.json), use [after-1009.json](after-1009.json) to reach 1110 with `/import_bulk`.
 - **Exactly 1110 standalone entries.** Import [after-1110.json](after-1110.json) once using `/import_bulk`. This brings the total to 1290.
+- **Exactly 1290 standalone entries.** Import [after-1290.json](after-1290.json) once using `/import_bulk`. This brings the total to 1372.
 - **Earlier PDF entries, a mixed bank or uncertain history.** Follow the [offline upgrade guide](UPGRADE.md). It prepares a separate database copy and flags conflicts. Keep a backup. The bulk command appends and does not deduplicate.
 
-## Coverage
+## Latest additions
+
+The [source record](sources-after-1290.json) lists paper and solution URLs for each selection. Some source numbers include a descriptive suffix to identify the step being asked. Older PDF prompts covering a whole problem can remain alongside individual steps in mixed databases.
+
+The checks recompute the 27 plain numerical answers in this batch. The All-Ukrainian and KPhC selections use independent derivations. The SPhO solution is unofficial and the SJPO solution comes from an external source. The RUPHO-Y T1.A2 calculation uses the squared diameter in the optimum expression.
+
+| Paper | Added | Question numbers and parts |
+| --- | ---: | --- |
+| IPhO 2025 | 4 | T1.A.1, T1.A.2, T1.A.3, T1.A.4 |
+| EuPhO 2025 | 2 | T1.a, T1.b |
+| APhO 2024 | 3 | T1.A.2, T1.A.3, T1.A.4 |
+| NBPhO 2025 | 3 | 1.i, 1.ii, 1.iii |
+| USAPhO 2025 | 2 | A1.a, A1.b |
+| USAPhO Quarterfinals 2009 | 2 | 1.a, 1.b |
+| USA TST 2022 | 1 | T1.1 |
+| BAUPC 2004 | 2 | 1.a, 1.b |
+| Eotvos 2024 | 1 | 3.a |
+| GPhO 2022 | 3 | T1.A.1, T1.A.3, T1.A.4 |
+| WoPhO Selection 2013 | 3 | 1.a, 1.d, 1.e |
+| ISPhO 2025 | 2 | T1.B1, T1.B2 |
+| IZhO 2025 | 2 | T1.1.speed, T1.2.moles |
+| Australian Physics Olympiad 2025 | 4 | 1.b, 2.a, 2.b, 2.c |
+| RMPh 2024 | 2 | T1.1a, T1.1b |
+| INPhO 2025 | 2 | 1.a, 1.b |
+| Singapore TST 2025 | 2 | 1.a, 1.b |
+| CPhO Finals 2024 | 1 | 1.2 |
+| OPhO Open 2025 | 2 | 1, 6 |
+| Brazil TST 2025 | 2 | T1.A.2, T1.A.3 |
+| Brazil SOIF Test 1 2025 | 3 | 1.a, 1.b, 1.c |
+| SJPO 2024 | 5 | 2, 3, 4, 5, 6 |
+| SPhO 2025 | 2 | 1.i, 1.iii |
+| BPhO Round 1 2024 | 2 | S1.1b, S1.1c |
+| BPhO Round 2 2023 | 2 | 1.a, 1.d.i |
+| RUPHO-W 2025 | 3 | T1.A1, T1.A2, T1.A3 |
+| RUPHO-X 2025 | 2 | T1.A1, T1.A2 |
+| RUPHO-Y 2025 | 3 | T1.A1, T1.A2, T1.A3 |
+| All-Ukrainian Grade 11 2025 | 2 | 1.1, 1.3 |
+| KPhC Round 1 2022 | 3 | 1, 2, 3 |
+| Balkan Physics Olympiad 2025 | 3 | 1.a, 1.b, 1.c |
+| Physics Brawl Online 2025 | 4 | 1, 2, 3, 4 |
+| Cuba Grade 10 Day 1 2024 | 3 | 3.threshold, 3.top, 3.peg |
+
+## Coverage through 1290
 
 | Competition | Earlier | Added | Total | Still linked with an answer letter |
 | --- | ---: | ---: | ---: | ---: |
@@ -25,9 +68,9 @@ The question inventory came from [PhysicsCoach](https://physicscoach.ai/) and [P
 
 For F=ma 2022B question 23, the solution text and marked answer disagree. We used the ellipse in option C, which matches the derivation and marked key.
 
-We compared new source numbers and answer keys, checked similar question wording across papers, and tested import, grading and math rendering locally. The scripts cannot establish the physical correctness of every solution or detect every paraphrase. Run `python past_papers/verify.py` on a fresh checkout with the bot dependencies installed to check the seed data and all five incremental imports and the direct upgrade from 749 in temporary databases.
+We compared new source numbers and answer keys, checked similar question wording across papers, and tested import, grading and math rendering locally. The scripts cannot establish the physical correctness of every solution or detect every paraphrase. Run `python past_papers/verify.py` on a fresh checkout with the bot dependencies installed to check the seed data and all six incremental imports and the direct upgrade from 749 in temporary databases.
 
-### Review notes for this update
+### Review notes for the 1110 to 1290 upgrade
 
 We converted 180 of 194 remaining entries with a single answer letter across these papers. All 180 have a [source and answer record](keys-after-1110.json) with the paper, published solutions, original key and mapping of option E to a four-choice slot. The [numerical checks](numeric_checks.py) cover all 63 new answers written as plain numbers, plus 126 from the preceding two batches. Each must be the unique closest option.
 

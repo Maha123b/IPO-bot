@@ -1,5 +1,5 @@
 -- NSEP Bot Problems Readable SQL Dump
--- Generated at: 2026-12-21 14:46:01
+-- Generated at: 2026-12-21 15:04:45
 -- You can inspect or execute these statements in any SQLite/SQL viewer.
 
 BEGIN TRANSACTION;
@@ -11613,5 +11613,743 @@ INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VAL
 INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1290, 1, 'The rough distance traveled is $h_2/\sin\theta$.');
 INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1290, 2, 'Add gravitational energy and friction work magnitude.');
 INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1290, 'F=ma 2014', '25');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1291, 'In a classical hydrogen model a proton is fixed and an electron of mass $m$ moves in a circle of radius $r$. With Coulomb constant $k$ and elementary charge $e$, find the speed.', 'A', 'modern_physics', 2, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'Equate $ke^2/r^2$ to $mv^2/r$. Taking the positive square root gives $v=\sqrt{ke^2/(mr)}$.', 'A', NULL, NULL, NULL, 0, NULL, NULL, 'IPhO 2025', 'T1.A.1');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1291, 'A', '$\sqrt{ke^2/(mr)}$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1291, 'B', '$ke^2/(mr)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1291, 'C', '$\sqrt{2ke^2/(mr)}$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1291, 'D', '$\sqrt{ke^2/(2mr)}$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1291, 1, 'Identify the inward force.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1291, 2, 'The radial acceleration is $v^2/r$.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1291, 'IPhO 2025', 'T1.A.1');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1292, 'A circular hydrogen orbit satisfies $mvr=n\hbar$ and $mv^2r=\alpha\hbar c$. Which pair gives the ground-state radius and speed?', 'A', 'modern_physics', 3, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'Division gives $v=\alpha c$. Back substitution into $mvr=\hbar$ gives $r=\hbar/(\alpha mc)$.', 'A', NULL, NULL, NULL, 0, NULL, NULL, 'IPhO 2025', 'T1.A.2');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1292, 'A', '$\hbar/(\alpha mc),\ \alpha c$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1292, 'B', '$\hbar/(mc),\ c$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1292, 'C', '$\hbar/(\alpha^2mc),\ \alpha^2c$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1292, 'D', '$\alpha\hbar/(mc),\ c/\alpha$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1292, 1, 'Set the principal quantum number to one.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1292, 2, 'Divide the force-balance relation by the angular momentum relation.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1292, 'IPhO 2025', 'T1.A.2');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1293, 'A hydrogen ground-state electron has orbital speed $\alpha c$ in a circular Coulomb orbit. Using zero energy at infinity, find the mechanical energy in eV for $\alpha=1/137$ and $mc^2=511000$ eV.', 'D', 'modern_physics', 3, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', '$E=-K=-mc^2\alpha^2/2$ gives about $-13.6$ eV. The negative sign indicates binding.', 'D', NULL, NULL, NULL, 0, NULL, NULL, 'IPhO 2025', 'T1.A.3');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1293, 'A', '-6.8');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1293, 'B', '13.6');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1293, 'C', '-27.2');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1293, 'D', '-13.6');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1293, 1, 'Coulomb attraction provides centripetal force.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1293, 2, 'The potential energy equals minus twice the kinetic energy.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1293, 'IPhO 2025', 'T1.A.3');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1294, 'Model a proton in the electron frame as a charge $e$ circulating at speed $\alpha c$ around a circle of radius $r$. Find the magnetic field magnitude at the centre in the current-loop approximation.', 'B', 'electromagnetism', 3, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'The current is charge divided by period, $I=e\alpha c/(2\pi r)$. Inserting it gives $B=\mu_0e\alpha c/(4\pi r^2)$.', 'B', NULL, NULL, NULL, 0, NULL, NULL, 'IPhO 2025', 'T1.A.4');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1294, 'A', '$\mu_0e\alpha c/(4\pi r)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1294, 'B', '$\mu_0e\alpha c/(4\pi r^2)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1294, 'C', '$\mu_0e\alpha c/(2\pi r^2)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1294, 'D', '$\mu_0e\alpha c/(8\pi r^2)$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1294, 1, 'Find the time for one revolution.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1294, 2, 'A circular loop produces $\mu_0I/(2r)$ at its centre.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1294, 'IPhO 2025', 'T1.A.4');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1295, 'A vertical polished cylinder of radius $a$ reflects parallel sunlight onto a floor. At distance $r\gg a$, let $\theta$ be the horizontal deflection angle from the incident direction. The incident strip coordinate is $b=a\cos(\theta/2)$ and the radial scale is unchanged by reflection. What is the extra illuminance divided by direct illuminance for $0<\theta<\pi$?', 'B', 'waves_optics', 4, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'The strip width is $(a/2)\sin(\theta/2)d\theta$. Dividing by the receiving arc length gives $a\sin(\theta/2)/(2r)$.', 'B', NULL, NULL, NULL, 0, NULL, NULL, 'EuPhO 2025', 'T1.a');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1295, 'A', '$a\cos(\theta/2)/(2r)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1295, 'B', '$a\sin(\theta/2)/(2r)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1295, 'C', '$a\sin(\theta/2)/r$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1295, 'D', '$a^2/r^2$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1295, 1, 'Conserve light in a narrow bundle.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1295, 2, 'Compare the magnitude of $db$ with the arc length $r\,d\theta$.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1295, 'EuPhO 2025', 'T1.a');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1296, 'A horizontal obstruction creates a dark ring in light reflected from a vertical cylinder of radius $a$. A ray has horizontal travel $l=R_0+a\sin(\theta/2)$ after reflection, and its outward radial direction cosine at reflection is $\sin(\theta/2)$. For $a\ll R_0$, find the first-order excess of landing radius over $R_0$.', 'B', 'waves_optics', 4, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', '$R^2=a^2+l^2+2al\sin(\theta/2)$ gives $R^2\simeq R_0^2+4aR_0\sin(\theta/2)$. Taking the square root yields excess $2a\sin(\theta/2)$.', 'B', NULL, NULL, NULL, 0, NULL, NULL, 'EuPhO 2025', 'T1.b');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1296, 'A', '$a\sin(\theta/2)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1296, 'B', '$2a\sin(\theta/2)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1296, 'C', '$2a\cos(\theta/2)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1296, 'D', '$a^2/R_0$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1296, 1, 'Add the cylinder radius vector to the reflected path.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1296, 2, 'Expand the squared length through terms linear in $a$.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1296, 'EuPhO 2025', 'T1.b');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1297, 'A tiny fountain nozzle at height $h$ ejects water at speed $v$ and elevation $\theta$. Ignoring air drag, what is height above ground at horizontal distance $x$? Write $u=\tan\theta$ and $b=gx^2/(2v^2)$.', 'B', 'mechanics', 2, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'Insert $t=x/(v\cos\theta)$ into $h+vt\sin\theta-gt^2/2$. The result is $h+xu-b(1+u^2)$.', 'B', NULL, NULL, NULL, 0, NULL, NULL, 'APhO 2024', 'T1.A.2');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1297, 'A', '$h+xu-b$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1297, 'B', '$h+xu-b(1+u^2)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1297, 'C', '$h+xu-bu^2$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1297, 'D', '$h+xu-b/(1+u^2)$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1297, 1, 'Find time from horizontal motion.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1297, 2, 'Use $\sec^2\theta=1+\tan^2\theta$.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1297, 'APhO 2024', 'T1.A.2');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1298, 'Fountain jets leave height $h$ at all elevations from horizontal to vertical, at speed $v$ without drag. For $x>0$, the height at a fixed distance is $h+xu-gx^2(1+u^2)/(2v^2)$ where $u$ is the tangent of elevation. Find the upper envelope where it lies above ground.', 'D', 'mechanics', 4, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'Setting $x-gx^2u/v^2=0$ gives $u=v^2/(gx)$. Substitution gives $h+v^2/(2g)-gx^2/(2v^2)$.', 'D', NULL, NULL, NULL, 0, NULL, NULL, 'APhO 2024', 'T1.A.3');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1298, 'A', '$h+v^2/(2g)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1298, 'B', '$h+v^2/(2g)-gx^2/v^2$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1298, 'C', '$h+v^2/g-gx^2/(2v^2)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1298, 'D', '$h+v^2/(2g)-gx^2/(2v^2)$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1298, 1, 'Treat the height as a quadratic in $u$.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1298, 2, 'Its maximum occurs where the derivative with respect to $u$ vanishes.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1298, 'APhO 2024', 'T1.A.3');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1299, 'Water leaves a point sprayer at height $h>0$ with horizontal speed $u$ and upward speed $w$. Neglecting drag, how far horizontally does it travel before reaching the ground?', 'B', 'mechanics', 3, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'The equation $h+wt-gt^2/2=0$ gives $t=(w+\sqrt{w^2+2gh})/g$. Horizontal speed stays $u$, so multiply by $u$.', 'B', NULL, NULL, NULL, 0, NULL, NULL, 'APhO 2024', 'T1.A.4');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1299, 'A', '$2uw/g$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1299, 'B', '$u(w+\sqrt{w^2+2gh})/g$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1299, 'C', '$u(\sqrt{w^2+2gh}-w)/g$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1299, 'D', '$u\sqrt{2h/g}$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1299, 1, 'Set vertical position equal to zero.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1299, 2, 'Select the positive root of the time equation.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1299, 'APhO 2024', 'T1.A.4');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1300, 'Two steel spheres of radius 1 cm are joined by a 10 cm rod of diameter 1 mm. Use density 7800 kg/m$^3$ and Young modulus $2\times10^{11}$ Pa. Neglect rod mass and sphere deformation. Find the free longitudinal oscillation period in ms.', 'C', 'shm', 4, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'The sphere mass is $4\pi(0.01)^3(7800)/3=0.0327$ kg. Half-rod stiffness is $3.14\times10^6$ N/m. Thus $2\pi\sqrt{m/k}$ is about 0.64 ms.', 'C', NULL, NULL, NULL, 0, NULL, NULL, 'NBPhO 2025', '1.i');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1300, 'A', '0.32');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1300, 'B', '0.91');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1300, 'C', '0.64');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1300, 'D', '1.28');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1300, 1, 'Symmetry keeps the midpoint fixed.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1300, 2, 'Each sphere is attached to a half-length rod of stiffness $2YA/L$.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1300, 'NBPhO 2025', '1.i');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1301, 'Estimate the duration of a steel ball''s impact on a steel wall as the time for a longitudinal disturbance to cross its diameter. Use radius 1 cm, density 7800 kg/m$^3$ and wave speed $\sqrt{Y/\rho}$ with $Y=2\times10^{11}$ Pa. Answer in microseconds.', 'C', 'waves_optics', 3, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'The speed is about 5064 m/s. A 0.020 m crossing takes $3.95\times10^{-6}$ s, about four microseconds.', 'C', NULL, NULL, NULL, 0, NULL, NULL, 'NBPhO 2025', '1.ii');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1301, 'A', '0.4');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1301, 'B', '400');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1301, 'C', '4');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1301, 'D', '40');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1301, 1, 'Convert the diameter to metres.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1301, 2, 'Divide the diameter by wave speed.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1301, 'NBPhO 2025', '1.ii');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1302, 'Two identical balls joined by a relaxed light spring approach a wall along the spring axis. The front ball rebounds elastically in negligible time while the rear still moves toward the wall. For internal oscillation period $T$, when does the front ball next contact the wall?', 'B', 'shm', 3, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'The front ball starts at its equilibrium position with velocity away from the wall. Its displacement is proportional to $\sin(2\pi t/T)$, first returning to zero at $T/2$.', 'B', NULL, NULL, NULL, 0, NULL, NULL, 'NBPhO 2025', '1.iii');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1302, 'A', '$T$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1302, 'B', '$T/2$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1302, 'C', '$T/4$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1302, 'D', '$3T/4$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1302, 1, 'The two velocities just after impact are opposite.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1302, 2, 'The centre stays put until a second impact.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1302, 'NBPhO 2025', '1.iii');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1303, 'A wet animal is modeled as a cylinder of radius $R$ twisting through angle $A\cos(\omega t)$ in radians. Put $u=\omega t$. What is the magnitude of surface acceleration divided by $AR\omega^2$ for $A>0$?', 'A', 'mechanics', 3, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'The components have magnitudes $RA\omega^2\vert\cos u\vert$ and $RA^2\omega^2\sin^2u$. Adding squares and taking the normalized root gives $\sqrt{A^2\sin^4u+\cos^2u}$.', 'A', NULL, NULL, NULL, 0, NULL, NULL, 'USAPhO 2025', 'A1.a');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1303, 'A', '$\sqrt{A^2\sin^4u+\cos^2u}$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1303, 'B', '$A\sin^2u+\cos u$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1303, 'C', '$\sqrt{\sin^2u+\cos^2u}$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1303, 'D', '$\sqrt{A^2\cos^4u+\sin^2u}$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1303, 1, 'Differentiate the angle twice.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1303, 2, 'Tangential and radial acceleration components are perpendicular.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1303, 'USAPhO 2025', 'A1.a');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1304, 'A cylindrical animal of radius $R$ spins to shed water from fur clumps of radius $r\ll R$. Drops have size $r$, density $\rho$ and surface tension $\sigma$. Ignoring gravity and dimensionless factors, how does the threshold angular speed scale?', 'D', 'fluids', 3, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'Balance $\sigma r$ against $\rho r^3R\omega^2$. Solving gives $\omega\sim\sqrt{\sigma/(\rho Rr^2)}$.', 'D', NULL, NULL, NULL, 0, NULL, NULL, 'USAPhO 2025', 'A1.b');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1304, 'A', '$\sqrt{\sigma/(\rho R^2r)}$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1304, 'B', '$\sqrt{\sigma/(\rho r^3)}$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1304, 'C', '$\sqrt{\rho Rr^2/\sigma}$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1304, 'D', '$\sqrt{\sigma/(\rho Rr^2)}$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1304, 1, 'Estimate tension force using contact perimeter.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1304, 2, 'Drop mass scales as $\rho r^3$.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1304, 'USAPhO 2025', 'A1.b');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1305, 'A planet of negligible mass orbits a star in a circle of radius $R$ with period $T$. What stellar mass follows from the orbit?', 'A', 'gravitation', 2, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'Using $v=2\pi R/T$ gives $GM=4\pi^2R^3/T^2$. Divide by $G$ to obtain the mass.', 'A', NULL, NULL, NULL, 0, NULL, NULL, 'USAPhO Quarterfinals 2009', '1.a');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1305, 'A', '$4\pi^2R^3/(GT^2)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1305, 'B', '$2\pi R^3/(GT^2)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1305, 'C', '$GT^2/(4\pi^2R^3)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1305, 'D', '$4\pi^2R^2/(GT^2)$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1305, 1, 'Orbital speed is circumference divided by period.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1305, 2, 'Set $v^2/R=GM/R^2$.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1305, 'USAPhO Quarterfinals 2009', '1.a');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1306, 'In a historical image exercise, model a distant object as orbiting a star in a face-on circle of radius 110 AU. It covers 1.4 AU in two years. Estimate stellar mass in solar masses using Earth''s circular orbit as reference.', 'A', 'gravitation', 3, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'The orbital period is $2\pi(110)/0.7\simeq987$ years. Thus $110^3/987^2$ is about 1.37 solar masses within this model.', 'A', NULL, NULL, NULL, 0, NULL, NULL, 'USAPhO Quarterfinals 2009', '1.b');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1306, 'A', '1.37');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1306, 'B', '2.74');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1306, 'C', '0.70');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1306, 'D', '4.00');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1306, 1, 'Infer the orbital period from the measured arc speed.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1306, 2, 'In AU and years the solar mass ratio is $R^3/T^2$.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1306, 'USAPhO Quarterfinals 2009', '1.b');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1307, 'A beam mixes unpolarized and linearly polarized light. Rotating an ideal analyzer 30 degrees from maximum reduces transmitted intensity by one tenth. Find $(I_{\max}-I_{\min})/(I_{\max}+I_{\min})$.', 'B', 'waves_optics', 3, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'Normalize the maximum to 1. Then $P/4=0.1$, so $P=0.4$ and the minimum is 0.6. The contrast is $0.4/1.6=1/4$.', 'B', NULL, NULL, NULL, 0, NULL, NULL, 'USA TST 2022', 'T1.1');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1307, 'A', '$2/5$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1307, 'B', '$1/4$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1307, 'C', '$1/10$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1307, 'D', '$1/2$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1307, 1, 'Write the transmission as $B+P\cos^2\theta$.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1307, 2, 'The reduction is one quarter of $P$.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1307, 'USA TST 2022', 'T1.1');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1308, 'Snow falls vertically onto a moving sled on frictionless tracks. Compare three strategies at the same elapsed time and constant collection rate. I sweeps snow sideways with zero forward speed relative to the sled. II sweeps it sideways with zero forward ground speed. III keeps the snow. Rank sled speeds from greatest to least.', 'B', 'mechanics', 4, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'II exports zero forward momentum, so speed stays constant. In I each increment leaves at the current speed, giving $M\,dv=-v\,dm$ and fraction $e^{-m/M}$. For positive snowfall this is less than $1/(1+m/M)$ for III.', 'B', NULL, NULL, NULL, 0, NULL, NULL, 'BAUPC 2004', '1.a');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1308, 'A', 'All equal');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1308, 'B', 'II, III, I');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1308, 'C', 'I, III, II');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1308, 'D', 'II, I, III');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1308, 1, 'Track the forward momentum that leaves with the snow.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1308, 2, 'If the starting mass is $M$ and collected mass is $m$, keeping snow gives speed fraction $M/(M+m)$.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1308, 'BAUPC 2004', '1.a');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1309, 'You begin tipping backward about planted feet. During a quick arm movement the external angular impulse about the feet is negligible. Which arm motion counters the backward rotation of your torso?', 'D', 'mechanics', 3, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'To take up backward angular momentum the hands move backward at the top and forward at the bottom. The torso receives an opposing angular impulse as the arms speed up.', 'D', NULL, NULL, NULL, 0, NULL, NULL, 'BAUPC 2004', '1.b');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1309, 'A', 'Swing equal arms oppositely with zero net angular momentum');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1309, 'B', 'Hands backward at the bottom and forward at the top');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1309, 'C', 'Keep both arms still');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1309, 'D', 'Hands forward at the bottom and backward at the top');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1309, 1, 'View the motion from the side.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1309, 2, 'The arms should take up angular momentum in the direction of the fall.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1309, 'BAUPC 2004', '1.b');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1310, 'Four converging lenses on one axis have focal lengths 50, 10, 10 and 50 cm in order. Each outer pair forms an afocal telescope. Choose the three separations in cm so the paraxial transfer equals empty space of the same total length.', 'D', 'waves_optics', 5, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'The first pair leaves height $60u$ and slope $-5u$. After the gap and reversed pair, output height is $(25d-600)u$ with slope $u$. Empty space gives $(120+d)u$, hence $d=30$ cm.', 'D', NULL, NULL, NULL, 0, NULL, NULL, 'Eotvos 2024', '3.a');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1310, 'A', '60, 20, 60');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1310, 'B', '40, 30, 40');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1310, 'C', '60, 60, 60');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1310, 'D', '60, 30, 60');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1310, 1, 'Each afocal pair requires spacing equal to the sum of its focal lengths.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1310, 2, 'For middle spacing $d$, trace a ray starting at zero height with small slope $u$.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1310, 'Eotvos 2024', '3.a');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1311, 'A galaxy''s circular speed rises linearly from zero to 230 km/s at 3 kpc, then stays constant. A star takes 220 million years per orbit. Estimate its orbital radius in kpc using 365.24 days per year and $1$ kpc $=3.09\times10^{19}$ m.', 'C', 'gravitation', 3, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'The core period is about 80 million years, so the star is outside. From $r=vT/(2\pi)$ the radius is $2.54\times10^{20}$ m, about 8.2 kpc.', 'C', NULL, NULL, NULL, 0, NULL, NULL, 'GPhO 2022', 'T1.A.1');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1311, 'A', '5.1');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1311, 'B', '3.0');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1311, 'C', '8.2');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1311, 'D', '16.4');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1311, 1, 'All inner orbits have the same period.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1311, 2, 'Check the period at 3 kpc before using the flat branch.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1311, 'GPhO 2022', 'T1.A.1');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1312, 'A uniform gas sphere of mass $M$ and radius $R$ has zero gravitational potential at infinity. Find potential per unit mass at an interior radius $r$.', 'D', 'gravitation', 4, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'Integrating from $R$ to $r$ gives $\phi=-GM/R+GM(r^2-R^2)/(2R^3)$, which reduces to $-GM(3-r^2/R^2)/(2R)$.', 'D', NULL, NULL, NULL, 0, NULL, NULL, 'GPhO 2022', 'T1.A.3');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1312, 'A', '$-GM/r$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1312, 'B', '$-GMr^2/R^3$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1312, 'C', '$-GM(1+r^2/R^2)/(2R)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1312, 'D', '$-GM(3-r^2/R^2)/(2R)$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1312, 1, 'Match to the exterior potential at the surface.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1312, 2, 'Inside, $d\phi/dr=GMr/R^3$.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1312, 'GPhO 2022', 'T1.A.3');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1313, 'Circular orbital speeds in a spherical galaxy are constant at $v_0$ throughout an outer region. What local density profile there produces this rotation curve?', 'B', 'gravitation', 4, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', '$M(r)=rv_0^2/G$. Since $dM/dr=4\pi r^2\rho$, the local density is $v_0^2/(4\pi Gr^2)$.', 'B', NULL, NULL, NULL, 0, NULL, NULL, 'GPhO 2022', 'T1.A.4');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1313, 'A', '$v_0^2/(4\pi Gr)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1313, 'B', '$v_0^2/(4\pi Gr^2)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1313, 'C', '$3v_0^2/(4\pi Gr^2)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1313, 'D', 'Zero');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1313, 1, 'Find enclosed mass from the circular speed.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1313, 2, 'Differentiate the mass before dividing by shell area.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1313, 'GPhO 2022', 'T1.A.4');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1314, 'A rotating magnetic field of magnitude $B$ turns at $\Omega$ past an $N$-turn rotor of area $A$ and resistance $R$. At small positive slip $s$, flux linkage is $-NBA\sin(s\Omega t)$. Neglect reactance. For torque $NBA I\cos(s\Omega t)$, find mean torque.', 'A', 'electromagnetism', 4, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'Faraday''s law gives $I=NBA s\Omega\cos(s\Omega t)/R$. Multiplication by the torque factor and averaging supplies a factor of one half.', 'A', NULL, NULL, NULL, 0, NULL, NULL, 'WoPhO Selection 2013', '1.a');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1314, 'A', '$(NBA)^2s\Omega/(2R)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1314, 'B', '$(NBA)^2s^2\Omega/(2R)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1314, 'C', '$(NBA)^2s\Omega/R$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1314, 'D', 'Zero');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1314, 1, 'Differentiate flux linkage and divide emf by resistance.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1314, 2, 'Average the squared cosine over a cycle.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1314, 'WoPhO Selection 2013', '1.a');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1315, 'A motor has mean torque $Ks/[1+(10s)^2]$ for positive constant $K$ and slip $0\leq s\leq1$. Which slip gives maximum torque?', 'A', 'electromagnetism', 3, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'The derivative has the sign of $1-100s^2$, changing from positive to negative at $s=0.1$.', 'A', NULL, NULL, NULL, 0, NULL, NULL, 'WoPhO Selection 2013', '1.d');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1315, 'A', '0.1');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1315, 'B', '0.5');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1315, 'C', '0.01');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1315, 'D', '1');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1315, 1, 'Differentiate with respect to slip.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1315, 2, 'The denominator of the derivative is positive.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1315, 'WoPhO Selection 2013', '1.d');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1316, 'An induction motor receives a rotating field of angular speed $\Omega$. Its rotor turns at $\omega=(1-s)\Omega$ and delivers mean torque $T$. The only loss is winding heat at rate $T(\Omega-\omega)$. Find efficiency.', 'D', 'electromagnetism', 3, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'Input is $T\omega+T(\Omega-\omega)=T\Omega$. Output divided by input is $\omega/\Omega=1-s$.', 'D', NULL, NULL, NULL, 0, NULL, NULL, 'WoPhO Selection 2013', '1.e');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1316, 'A', '$s$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1316, 'B', '$(1-s)^2$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1316, 'C', '$1/(1+s)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1316, 'D', '$1-s$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1316, 1, 'Mechanical power equals torque times rotor speed.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1316, 2, 'Add the heat rate to get input power.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1316, 'WoPhO Selection 2013', '1.e');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1317, 'In a chain of magnetic cells the exchange energy depending on cell $i$ is $-Aa\,\mathbf{M}_i\cdot(\mathbf{M}_{i-1}+\mathbf{M}_{i+1})/M_0^2$. The effective field is minus the gradient with respect to $\mathbf{M}_i$ divided by $a^3$. Find its coefficient in tesla multiplying the sum of unit neighbour vectors for $A=4.5\times10^{-10}$ J/m, $M_0=6\times10^5$ A/m and $a=3$ nm.', 'C', 'electromagnetism', 4, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'The coefficient is $A/(a^2 M_0)$. Substitution gives $4.5\times10^{-10}/[9\times10^{-18}(6\times10^5)]=83.33$ T.', 'C', NULL, NULL, NULL, 0, NULL, NULL, 'ISPhO 2025', 'T1.B1');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1317, 'A', '0.83');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1317, 'B', '250');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1317, 'C', '83.33');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1317, 'D', '41.67');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1317, 1, 'The derivative of the dot product leaves the neighbour sum.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1317, 2, 'Replace each neighbour magnetization by $M_0$ times a unit vector.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1317, 'ISPhO 2025', 'T1.B1');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1318, 'In a magnetic simulation the normalized axial magnetization crosses $+0.5$ at cell coordinate 95.5 and $-0.5$ at 106.5. Define the domain wall width by these crossings. What is the width in lattice spacings?', 'B', 'experimental_physics', 2, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'The separation is $106.5-95.5=11$ lattice spacings.', 'B', NULL, NULL, NULL, 0, NULL, NULL, 'ISPhO 2025', 'T1.B2');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1318, 'A', '10');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1318, 'B', '11');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1318, 'C', '101');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1318, 'D', '12');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1318, 1, 'Use the two threshold positions.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1318, 2, 'The positions are interpolated coordinates, not inclusive cell counts.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1318, 'ISPhO 2025', 'T1.B2');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1319, 'A spacecraft with zero Earth-centred orbital energy reaches the Moon''s orbital radius. Ignore lunar gravity initially. If the Moon moves on a circle at speed $u$, what is the spacecraft''s Earth-frame speed there?', 'D', 'gravitation', 3, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'For the Moon $GM/r=u^2$. For the spacecraft $v^2/2=GM/r$, so $v=\sqrt{2}u$.', 'D', NULL, NULL, NULL, 0, NULL, NULL, 'IZhO 2025', 'T1.1.speed');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1319, 'A', '$u/\sqrt{2}$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1319, 'B', '$2u$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1319, 'C', '$u$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1319, 'D', '$\sqrt{2}u$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1319, 1, 'Express $GM/r$ in terms of the Moon''s speed.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1319, 2, 'The spacecraft''s kinetic energy cancels its potential energy.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1319, 'IZhO 2025', 'T1.1.speed');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1320, 'An initially empty limp bag expands to 22.4 L against 1 atm and then holds that volume. It fills rapidly from a large reservoir of diatomic gas at 5 atm and 273 K until pressures equalize. Neglect heat exchange and kinetic energy. How many moles enter if one mole at 273 K and 1 atm occupies 22.4 L?', 'A', 'thermodynamics', 5, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'Balance $7nRT_0/2=5PV/2+P_0V$. Using $P=5P_0$ and $P_0V=RT_0$ for one mole gives $n=27/7$ mol.', 'A', NULL, NULL, NULL, 0, NULL, NULL, 'IZhO 2025', 'T1.2.moles');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1320, 'A', '3.86');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1320, 'B', '3.57');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1320, 'C', '5');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1320, 'D', '1');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1320, 1, 'Each mole delivers enthalpy $7RT_0/2$.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1320, 2, 'The bag''s final internal energy is $5PV/2$, and it does external work $P_0V$.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1320, 'IZhO 2025', 'T1.2.moles');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1321, 'A snail moves forward on glass. In its body frame foot markings move forward during a wave, backward during an interwave and barely move on the rim. Which region can provide traction by remaining stationary on the glass?', 'D', 'mechanics', 2, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'Only the interwave has backward motion relative to the body that can cancel the forward motion relative to glass.', 'D', NULL, NULL, NULL, 0, NULL, NULL, 'Australian Physics Olympiad 2025', '1.b');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1321, 'A', 'Wave');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1321, 'B', 'Rim');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1321, 'C', 'All three');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1321, 'D', 'Interwave');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1321, 1, 'Add snail velocity to each marking''s velocity relative to the body.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1321, 2, 'Stationary contact requires equal and opposite velocities.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1321, 'Australian Physics Olympiad 2025', '1.b');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1322, 'A0 paper has area one square metre. Each subsequent A size halves the preceding sheet across its long dimension and preserves the aspect ratio. What are the ideal short and long sides of A4 in mm to four significant figures?', 'D', 'experimental_physics', 2, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'With short side $x$, $\sqrt{2}x^2=1/16$. The sides are 0.210224 and 0.297302 m, rounding to 210.2 and 297.3 mm.', 'D', NULL, NULL, NULL, 0, NULL, NULL, 'Australian Physics Olympiad 2025', '2.a');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1322, 'A', '210.0 and 297.0');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1322, 'B', '148.7 and 210.2');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1322, 'C', '250.0 and 250.0');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1322, 'D', '210.2 and 297.3');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1322, 1, 'Halving and rotating implies a long-to-short ratio of $\sqrt{2}$.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1322, 2, 'A4 has area $1/16$ square metre.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1322, 'Australian Physics Olympiad 2025', '2.a');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1323, 'A sheet has area $1/16$ square metre and paper surface density 80 grams per square metre. Write its mass as $5\times10^a$ kg. Find $a$.', 'B', 'experimental_physics', 1, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'The mass is $80/16=5$ g, or $5\times10^{-3}$ kg.', 'B', NULL, NULL, NULL, 0, NULL, NULL, 'Australian Physics Olympiad 2025', '2.b');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1323, 'A', '-2');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1323, 'B', '-3');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1323, 'C', '3');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1323, 'D', '-1');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1323, 1, 'Multiply area by surface density.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1323, 2, 'Convert grams to kilograms.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1323, 'Australian Physics Olympiad 2025', '2.b');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1324, 'Fourteen sheets of paper with surface density 80 g/m$^2$ each form a stack measured as 1.0 mm thick. Ignoring air gaps, estimate the central material density in kg/m$^3$.', 'D', 'experimental_physics', 2, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'The areal mass is $14(0.080)=1.12$ kg/m$^2$. Divide by 0.001 m to get 1120 kg/m$^3$.', 'D', NULL, NULL, NULL, 0, NULL, NULL, 'Australian Physics Olympiad 2025', '2.c');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1324, 'A', '80');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1324, 'B', '560');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1324, 'C', '11200');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1324, 'D', '1120');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1324, 1, 'Use the mass of a square metre of the stack.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1324, 2, 'Divide by stack thickness in metres.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1324, 'Australian Physics Olympiad 2025', '2.c');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1325, 'A steady hurricane model has purely radial inward flow at constant density through cylindrical surfaces of fixed height. The speed is $v_0$ at radius $r_0$. Find the outward-positive radial velocity at $r$.', 'D', 'fluids', 2, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'Continuity gives $2\pi rhv_r=-2\pi r_0hv_0$, hence $v_r=-v_0r_0/r$.', 'D', NULL, NULL, NULL, 0, NULL, NULL, 'RMPh 2024', 'T1.1a');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1325, 'A', '$-v_0r/r_0$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1325, 'B', '$v_0r_0/r$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1325, 'C', '$-v_0r_0^2/r^2$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1325, 'D', '$-v_0r_0/r$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1325, 1, 'The same mass per second crosses each cylinder.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1325, 2, 'Cylinder area scales linearly with radius.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1325, 'RMPh 2024', 'T1.1a');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1326, 'An air parcel spirals in a hurricane with radial velocity $-D/r$ and tangential velocity $C/r$, with positive constants $C,D$. Starting at radius $r_1$ at angle zero, find $r(\phi)$.', 'A', 'fluids', 4, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', '$dr/d\phi=(-D/r)/(C/r^2)=-Dr/C$. Integrating gives $\ln(r/r_1)=-D\phi/C$, a logarithmic spiral.', 'A', NULL, NULL, NULL, 0, NULL, NULL, 'RMPh 2024', 'T1.1b');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1326, 'A', '$r_1e^{-D\phi/C}$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1326, 'B', '$r_1/(1+D\phi/C)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1326, 'C', '$r_1e^{-C\phi/D}$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1326, 'D', '$r_1e^{D\phi/C}$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1326, 1, 'Angular velocity is tangential speed divided by radius.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1326, 2, 'Divide radial velocity by angular velocity.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1326, 'RMPh 2024', 'T1.1b');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1327, 'A falling mass $m$ unwinds $n$ turns of string from an axle of radius $r$ through height $h$. It detaches at angular speed $\omega$. The flywheel makes $N$ more turns before stopping. With equal frictional loss each turn and no slip, find its inertia.', 'B', 'experimental_physics', 4, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', '$mgh=mr^2\omega^2/2+(1+n/N)I\omega^2/2$. Rearrangement gives the required inertia.', 'B', NULL, NULL, NULL, 0, NULL, NULL, 'INPhO 2025', '1.a');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1327, 'A', '$m(2gh/\omega^2+r^2)/(1+n/N)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1327, 'B', '$m(2gh/\omega^2-r^2)/(1+n/N)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1327, 'C', '$2mgh/\omega^2$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1327, 'D', '$m(2gh/\omega^2-r^2)/(1+N/n)$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1327, 1, 'Coasting dissipates the rotational energy in $N$ turns.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1327, 2, 'During descent friction takes $n/N$ times the final rotational energy.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1327, 'INPhO 2025', '1.a');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1328, 'A 150 g mass falls 1.39 m while unwinding 16 turns from a flywheel axle of diameter 2.72 cm. After release the wheel coasts 145.25 turns in 190 s under the same constant resisting torque. With no slip and $g=9.8$ m/s$^2$, estimate flywheel inertia in kg m$^2$.', 'D', 'experimental_physics', 4, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'With $N=145.25$, $\omega=9.61$ rad/s. Energy balance gives $I=0.15(2gh/\omega^2-0.0136^2)/(1+16/N)$, about 0.0399 kg m$^2$.', 'D', NULL, NULL, NULL, 0, NULL, NULL, 'INPhO 2025', '1.b');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1328, 'A', '0.0199');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1328, 'B', '0.0798');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1328, 'C', '0.0040');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1328, 'D', '0.0399');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1328, 1, 'Uniform slowing gives release speed $\omega=4\pi N/T$.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1328, 2, 'Include both the falling mass''s kinetic energy and the loss over 16 turns.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1328, 'INPhO 2025', '1.b');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1329, 'A boat releases identical balls in a uniform river at the same depth and same water-relative speed, but different horizontal headings. Assume isotropic drag relative to water, constant depth and no currents apart from uniform flow. What can be concluded without knowing the drag law?', 'B', 'mechanics', 2, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'Gravity and isotropic drag respect this rotation. Trajectories rotate into one another, so times and water-relative range magnitudes agree, although their directions differ.', 'B', NULL, NULL, NULL, 0, NULL, NULL, 'Singapore TST 2025', '1.a');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1329, 'A', 'Straight trajectories in the water frame');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1329, 'B', 'Equal fall times and equal horizontal ranges relative to water');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1329, 'C', 'Equal displacement vectors relative to water');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1329, 'D', 'Equal ranges relative to the bank');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1329, 1, 'Transform to the water frame.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1329, 2, 'A rotation about vertical relates the releases.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1329, 'Singapore TST 2025', '1.a');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1330, 'Balls dropped from a boat of speed $v$ relative to a river flowing at $u$ have identical water-frame horizontal range and fall time regardless of heading. Ground-frame ranges are $a,b,c$ for downstream, upstream and a boat course perpendicular to the banks in the ground frame. Find $v/u$.', 'B', 'mechanics', 4, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', '$c^2=D^2+l^2-2Dl\,u/v$. Since $a^2-b^2=4Dl$ and $a^2+b^2=2(D^2+l^2)$, division gives $(a^2-b^2)/(a^2+b^2-2c^2)$.', 'B', NULL, NULL, NULL, 0, NULL, NULL, 'Singapore TST 2025', '1.b');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1330, 'A', '$(a^2+b^2)/(2c^2)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1330, 'B', '$(a^2-b^2)/(a^2+b^2-2c^2)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1330, 'C', '$(a+b)/(a-b)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1330, 'D', '$(a^2+b^2-2c^2)/(a^2-b^2)$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1330, 1, 'Let drift be $D$ and water-relative range $l$. Then $a=D+l$ and $b$ is their absolute difference.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1330, 2, 'In the crossing case the water-relative heading has upstream projection $u/v$.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1330, 'Singapore TST 2025', '1.b');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1331, 'Imagine a stationary nucleus producing only an electron and a heavy daughter of mass $M$. The electron has kinetic energy $K$ and rest mass $m$. Treat only the daughter nonrelativistically. What is its recoil kinetic energy?', 'B', 'modern_physics', 4, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'From $p^2c^2=(K+mc^2)^2-m^2c^4$, the daughter energy $p^2/(2M)$ becomes $K(K+2mc^2)/(2Mc^2)$.', 'B', NULL, NULL, NULL, 0, NULL, NULL, 'CPhO Finals 2024', '1.2');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1331, 'A', '$mK/M$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1331, 'B', '$K(K+2mc^2)/(2Mc^2)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1331, 'C', '$K^2/(2Mc^2)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1331, 'D', '$(K+mc^2)^2/(2Mc^2)$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1331, 1, 'Momentum magnitudes agree in this two-body model.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1331, 2, 'Use the electron total energy $K+mc^2$.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1331, 'CPhO Finals 2024', '1.2');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1332, 'In a toy model a system of rest mass $M\gg m$ at rest converts into an electron of mass $m$ and oppositely directed radiation. Ignoring other conservation laws, find the leading value of $1-v/c$ for the electron.', 'C', 'modern_physics', 4, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'With $\gamma\simeq M/(2m)$ and $1-\beta\simeq1/(2\gamma^2)$ the deficit is $2(m/M)^2$.', 'C', NULL, NULL, NULL, 0, NULL, NULL, 'OPhO Open 2025', '1');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1332, 'A', '$m/M$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1332, 'B', '$(m/M)^2/2$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1332, 'C', '$2(m/M)^2$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1332, 'D', '$2m/M$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1332, 1, 'The radiation balances the electron momentum.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1332, 2, 'At high energy the electron receives approximately half the available energy.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1332, 'OPhO Open 2025', '1');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1333, 'Approximate a large water drop as a broad flat puddle on a table. Only the top interface contributes surface energy, with tension 0.0728 N/m. At fixed volume, density 1000 kg/m$^3$ and $g=9.8$ m/s$^2$, find the limiting thickness in mm.', 'B', 'fluids', 3, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'Energy per volume is $\gamma/h+\rho gh/2$. Setting its derivative to zero gives $h=\sqrt{2\gamma/(\rho g)}=3.85$ mm.', 'B', NULL, NULL, NULL, 0, NULL, NULL, 'OPhO Open 2025', '6');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1333, 'A', '5.45');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1333, 'B', '3.85');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1333, 'C', '7.70');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1333, 'D', '2.73');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1333, 1, 'Top area is volume divided by thickness.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1333, 2, 'The centre of mass lies at half the thickness.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1333, 'OPhO Open 2025', '6');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1334, 'The original Foucault pendulum has a 67 m wire. Estimate its maximum horizontal excursion in metres at 10 degrees using the linear small-angle approximation.', 'C', 'shm', 2, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', '$x\simeq L\theta=67\pi/18=11.69$ m.', 'C', NULL, NULL, NULL, 0, NULL, NULL, 'Brazil TST 2025', 'T1.A.2');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1334, 'A', '1.02');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1334, 'B', '5.85');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1334, 'C', '11.69');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1334, 'D', '23.39');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1334, 1, 'Horizontal displacement is length times sine of the angle.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1334, 2, 'Use radians in the linear approximation.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1334, 'Brazil TST 2025', 'T1.A.2');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1335, 'A 28 kg pendulum bob of radius 0.095 m experiences only weak Stokes damping $F=-6\pi\eta rv$, with $\eta=1.81\times10^{-5}$ Pa s. In this model find the amplitude half-life in hours.', 'C', 'shm', 4, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', '$\alpha=3\pi\eta r/m$. Thus $m\ln2/(3\pi\eta r)$ is about 1.20 million seconds, or 333 hours.', 'C', NULL, NULL, NULL, 0, NULL, NULL, 'Brazil TST 2025', 'T1.A.3');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1335, 'A', '666');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1335, 'B', '481');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1335, 'C', '333');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1335, 'D', '166');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1335, 1, 'The amplitude decay rate is half the velocity coefficient in the normalized equation of motion.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1335, 2, 'For decay rate $\alpha$, half-life is $\ln2/\alpha$.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1335, 'Brazil TST 2025', 'T1.A.3');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1336, 'Three equal masses in a line are linked in sequence by identical springs of stiffness $k$, with the outer masses also joined to fixed walls by identical springs. For displacements $x_1,x_2,x_3$, find net force on the middle mass.', 'D', 'shm', 2, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'The sum $k(x_1-x_2)+k(x_3-x_2)$ is $k(x_1-2x_2+x_3)$.', 'D', NULL, NULL, NULL, 0, NULL, NULL, 'Brazil SOIF Test 1 2025', '1.a');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1336, 'A', '$-2kx_2$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1336, 'B', '$k(x_1+2x_2+x_3)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1336, 'C', '$k(x_1-x_3)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1336, 'D', '$k(x_1-2x_2+x_3)$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1336, 1, 'The middle mass feels the two interior springs.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1336, 2, 'Write each force using the neighbour''s displacement minus its own.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1336, 'Brazil SOIF Test 1 2025', '1.a');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1337, 'Three masses between fixed walls are joined in a line by four initially relaxed springs of stiffness $k$. All three masses shift the same distance $x$ to the right. What elastic energy is stored?', 'A', 'shm', 3, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'The two outer springs change length by opposite amounts of magnitude $x$. Their energies add to $2(kx^2/2)=kx^2$.', 'A', NULL, NULL, NULL, 0, NULL, NULL, 'Brazil SOIF Test 1 2025', '1.b');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1337, 'A', '$kx^2$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1337, 'B', 'Zero');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1337, 'C', '$2kx^2$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1337, 'D', '$kx^2/2$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1337, 1, 'Examine each change of length.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1337, 2, 'The middle pair of springs retain their natural lengths.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1337, 'Brazil SOIF Test 1 2025', '1.b');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1338, 'Three masses $m$ form a line between fixed walls with four identical connecting springs $k$. What is the lowest normal-mode angular frequency in units of $\sqrt{k/m}$?', 'D', 'shm', 4, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'Eliminating $b$ gives $(2-\lambda)^2=2$. The antisymmetric mode has $\lambda=2$, so the smallest frequency ratio is $\sqrt{2-\sqrt{2}}$.', 'D', NULL, NULL, NULL, 0, NULL, NULL, 'Brazil SOIF Test 1 2025', '1.c');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1338, 'A', '$1$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1338, 'B', '$\sqrt{2}$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1338, 'C', '$\sqrt{2+\sqrt{2}}$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1338, 'D', '$\sqrt{2-\sqrt{2}}$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1338, 1, 'Try symmetric amplitudes $(1,b,1)$.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1338, 2, 'For $\lambda=m\omega^2/k$, use $\lambda=2-b$ and $\lambda b=2b-2$.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1338, 'Brazil SOIF Test 1 2025', '1.c');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1339, 'A northbound train passenger sees a tree receding at speed $v$ and a southbound train approaching at speed $u$. How fast does the tree appear to move to a passenger on the southbound train?', 'C', 'mechanics', 1, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'The northbound speed is $v$, leaving $u-v$ for the southbound train. That is also the tree''s apparent speed there.', 'C', NULL, NULL, NULL, 0, NULL, NULL, 'SJPO 2024', '2');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1339, 'A', '$u-2v$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1339, 'B', '$u+v$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1339, 'C', '$u-v$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1339, 'D', '$\sqrt{u^2+v^2}$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1339, 1, 'The tree is at rest on the ground.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1339, 2, 'The closing speed is the sum of the two ground speeds.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1339, 'SJPO 2024', '2');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1340, 'An object travels straight without reversing under constant acceleration. Its initial and final speeds are $u$ and $v$. Find its speed halfway along the distance.', 'D', 'mechanics', 2, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'Equal distances produce equal changes in squared speed. Thus $w^2-u^2=v^2-w^2$ and $w=\sqrt{(u^2+v^2)/2}$.', 'D', NULL, NULL, NULL, 0, NULL, NULL, 'SJPO 2024', '3');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1340, 'A', '$\sqrt{u^2+v^2}$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1340, 'B', '$\sqrt{uv}$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1340, 'C', '$(u+v)/2$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1340, 'D', '$\sqrt{(u^2+v^2)/2}$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1340, 1, 'Use the equation that eliminates time.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1340, 2, 'Squared speed varies linearly with position.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1340, 'SJPO 2024', '3');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1341, 'A horizontal force $F$ pushes the leftmost of $n>2$ identical blocks in contact on a smooth horizontal floor. How large is the contact force between the rightmost two blocks?', 'C', 'mechanics', 2, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'Each mass $m$ accelerates at $F/(nm)$. The last block has a single horizontal force, $ma=F/n$.', 'C', NULL, NULL, NULL, 0, NULL, NULL, 'SJPO 2024', '4');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1341, 'A', '$F$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1341, 'B', '$F/(n-1)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1341, 'C', '$F/n$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1341, 'D', '$(n-1)F/n$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1341, 1, 'Find the acceleration of the entire row.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1341, 2, 'Isolate only the final block.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1341, 'SJPO 2024', '4');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1342, 'A uniform flexible chain lies on a frictionless table with one quarter hanging over a smooth edge. Find its initial acceleration along the chain on release.', 'D', 'mechanics', 2, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'For total mass $M$, the driving force is $Mg/4$. Dividing by $M$ gives $g/4$.', 'D', NULL, NULL, NULL, 0, NULL, NULL, 'SJPO 2024', '5');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1342, 'A', '$3g/4$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1342, 'B', '$g/3$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1342, 'C', '$g$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1342, 'D', '$g/4$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1342, 1, 'Only the hanging part drives the motion.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1342, 2, 'The entire chain gains speed.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1342, 'SJPO 2024', '5');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1343, 'A uniform chain has one quarter of its length hanging over a smooth table edge. The horizontal surface is rough. What static friction coefficient puts the chain just at the threshold of sliding?', 'B', 'mechanics', 2, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', '$Mg/4=\mu_s(3Mg/4)$ gives $\mu_s=1/3$.', 'B', NULL, NULL, NULL, 0, NULL, NULL, 'SJPO 2024', '6');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1343, 'A', '$3/4$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1343, 'B', '$1/3$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1343, 'C', '$1/2$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1343, 'D', '$1/4$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1343, 1, 'Only the portion on the table supplies normal force.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1343, 2, 'Balance the hanging weight against limiting friction.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1343, 'SJPO 2024', '6');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1344, 'A slope rises at angle $\beta$ above horizontal. A projectile leaves the slope with speed $v$ at angle $\theta$ above horizontal, with $\beta<\theta<90^\circ$. Ignoring drag, find its time to return to the slope.', 'B', 'mechanics', 3, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'The normal displacement is $vt\sin(\theta-\beta)-gt^2\cos\beta/2$. Its nonzero root gives $2v\sin(\theta-\beta)/(g\cos\beta)$.', 'B', NULL, NULL, NULL, 0, NULL, NULL, 'SPhO 2025', '1.i');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1344, 'A', '$2v\sin(\theta+\beta)/g$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1344, 'B', '$2v\sin(\theta-\beta)/(g\cos\beta)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1344, 'C', '$2v\sin\theta/g$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1344, 'D', '$2v\cos(\theta-\beta)/(g\sin\beta)$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1344, 1, 'Resolve motion normal to the incline.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1344, 2, 'The inward acceleration component is $g\cos\beta$.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1344, 'SPhO 2025', '1.i');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1345, 'At fixed launch speed the range along an upward incline of angle $\beta$ is proportional to $\sin(\theta-\beta)\cos\theta$ where $\theta$ is elevation above horizontal. Which elevation maximizes range?', 'B', 'mechanics', 3, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'Twice the product is $\sin(2\theta-\beta)-\sin\beta$. Maximize the first term by setting $2\theta-\beta=90^\circ$.', 'B', NULL, NULL, NULL, 0, NULL, NULL, 'SPhO 2025', '1.iii');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1345, 'A', '$45^\circ$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1345, 'B', '$45^\circ+\beta/2$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1345, 'C', '$45^\circ-\beta/2$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1345, 'D', '$45^\circ+\beta$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1345, 1, 'Convert the product to a sum of sines.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1345, 2, 'Only $\sin(2\theta-\beta)$ depends on launch angle after expansion.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1345, 'SPhO 2025', '1.iii');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1346, 'Earth''s orbital radius is 8 light minutes. The Solar System orbits the Galaxy at 8.3 kpc with period 240 million years. Estimate the ratio of Galactic orbital speed to Earth''s orbital speed. Use 3.26 light years per parsec and 365 days per year.', 'D', 'experimental_physics', 2, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'The ratio is $8300(3.26)(365)(1440)/(8\times240\times10^6)=7.4$ approximately.', 'D', NULL, NULL, NULL, 0, NULL, NULL, 'BPhO Round 1 2024', 'S1.1b');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1346, 'A', '74');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1346, 'B', '0.135');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1346, 'C', '24.1');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1346, 'D', '7.4');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1346, 1, 'Divide circumference by period for each orbit.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1346, 2, 'Convert light years into light minutes.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1346, 'BPhO Round 1 2024', 'S1.1b');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1347, 'A lift speeds up uniformly from rest to 18 m/s upward in 6 s. A mass sits on a vertical spring on its floor. Ignoring transients, find the stationary spring compression divided by that during acceleration. Use $g=9.81$ m/s$^2$.', 'B', 'mechanics', 2, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'Acceleration is 3 m/s$^2$. The force changes from $mg$ to $m(g+3)$, so the ratio is $9.81/12.81=0.766$.', 'B', NULL, NULL, NULL, 0, NULL, NULL, 'BPhO Round 1 2024', 'S1.1c');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1347, 'A', '1.31');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1347, 'B', '0.77');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1347, 'C', '0.31');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1347, 'D', '0.69');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1347, 1, 'Find the effective gravity in the lift.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1347, 2, 'Compression is proportional to the support force.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1347, 'BPhO Round 1 2024', 'S1.1c');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1348, 'Rising spherical bubbles have negligible weight and terminal drag proportional to cross-sectional area times speed squared. When radius quadruples, what happens to terminal speed in the same liquid?', 'D', 'fluids', 2, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'At terminal speed drag equals buoyancy. Thus $v^2$ scales with $R$, so quadrupling the radius doubles the speed.', 'D', NULL, NULL, NULL, 0, NULL, NULL, 'BPhO Round 2 2023', '1.a');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1348, 'A', 'Stays fixed');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1348, 'B', 'Halves');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1348, 'C', 'Quadruples');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1348, 'D', 'Doubles');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1348, 1, 'Buoyancy scales with volume.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1348, 2, 'Balance $R^3$ against $R^2v^2$.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1348, 'BPhO Round 2 2023', '1.a');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1349, 'An ideal op-amp has its noninverting input grounded, signal fed through $R_i$ to the inverting input and a feedback resistor $R_f$ from output to that input. In linear operation what is its voltage gain?', 'D', 'electromagnetism', 3, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'Current continuity gives $V_i/R_i=-V_o/R_f$. Hence $V_o/V_i=-R_f/R_i$.', 'D', NULL, NULL, NULL, 0, NULL, NULL, 'BPhO Round 2 2023', '1.d.i');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1349, 'A', '$-R_i/R_f$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1349, 'B', '$1+R_f/R_i$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1349, 'C', '$R_f/R_i$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1349, 'D', '$-R_f/R_i$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1349, 1, 'The inverting node is at virtual ground.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1349, 2, 'No current enters the ideal input.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1349, 'BPhO Round 2 2023', '1.d.i');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1350, 'A thin tape unwinds from a descending cylinder along a vertical wall. Total mass is $M$. The moving roll has mass $m$ and the rest forms stationary vertical tape of linear density $\lambda$ from the attachment down to the roll centre level. Neglect winding thickness. Find the change of gravitational energy from the fully wound state.', 'A', 'mechanics', 4, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'The free tape has centre at depth $x/2$. Thus $\Delta U=-mgx-(M-m)gx/2=-g(M^2-m^2)/(2\lambda)$.', 'A', NULL, NULL, NULL, 0, NULL, NULL, 'RUPHO-W 2025', 'T1.A1');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1350, 'A', '$-g(M^2-m^2)/(2\lambda)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1350, 'B', '$-gm(M-m)/\lambda$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1350, 'C', '$-gM(M-m)/\lambda$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1350, 'D', '$-g(M-m)^2/(2\lambda)$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1350, 1, 'The descended distance is $x=(M-m)/\lambda$.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1350, 2, 'Only the moving roll descends the full distance on average.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1350, 'RUPHO-W 2025', 'T1.A1');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1351, 'A thin-walled cylinder and remaining wrapped tape together have mass $m$ concentrated at radius $R$. Its centre descends at speed $v$ while the tape unwinds without slip against a stationary vertical segment. Find total kinetic energy, ignoring changes during one revolution.', 'A', 'mechanics', 3, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'Translation contributes $mv^2/2$ and rotation contributes $mR^2(v/R)^2/2$. The stationary tape contributes nothing, giving $mv^2$.', 'A', NULL, NULL, NULL, 0, NULL, NULL, 'RUPHO-W 2025', 'T1.A2');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1351, 'A', '$mv^2$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1351, 'B', '$2mv^2$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1351, 'C', '$mv^2/2$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1351, 'D', '$3mv^2/4$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1351, 1, 'The stationary tape fixes the tangency point''s instantaneous velocity.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1351, 2, 'Use $I=mR^2$ and $\omega=v/R$.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1351, 'RUPHO-W 2025', 'T1.A2');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1352, 'A tape-wrapped roll starts from rest with total mass $M$. When its moving mass is $m$, its kinetic energy is $mv^2$ and gravitational energy released is $g(M^2-m^2)/(2\lambda)$ for tape density $\lambda$. Find $v$ assuming lossless unwinding.', 'B', 'mechanics', 4, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'Divide $mv^2=g(M^2-m^2)/(2\lambda)$ by the instantaneous mass and take the positive square root.', 'B', NULL, NULL, NULL, 0, NULL, NULL, 'RUPHO-W 2025', 'T1.A3');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1352, 'A', '$\sqrt{g(M-m)^2/(2\lambda M)}$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1352, 'B', '$\sqrt{g(M^2-m^2)/(2\lambda m)}$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1352, 'C', '$\sqrt{g(M^2-m^2)/(\lambda m)}$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1352, 'D', '$\sqrt{g(M-m)/\lambda}$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1352, 1, 'The released tape is stationary.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1352, 2, 'Equate energy released to the whole moving roll''s kinetic energy.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1352, 'RUPHO-W 2025', 'T1.A3');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1353, 'A spacecraft at distance $r$ from a spherical planet''s centre descends at speed $v$ at angle $\gamma$ below local horizontal. The surface radius is $R$. What is the speed of its radial projection along the nonrotating surface?', 'A', 'mechanics', 3, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'The angular rate is $v\cos\gamma/r$. Multiplication by the surface radius gives $Rv\cos\gamma/r$.', 'A', NULL, NULL, NULL, 0, NULL, NULL, 'RUPHO-X 2025', 'T1.A1');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1353, 'A', '$Rv\cos\gamma/r$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1353, 'B', '$v\sin\gamma$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1353, 'C', '$Rv\sin\gamma/r$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1353, 'D', '$rv\cos\gamma/R$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1353, 1, 'Find the tangential component of velocity.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1353, 2, 'The craft and projection have the same angular velocity.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1353, 'RUPHO-X 2025', 'T1.A1');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1354, 'A glider at radius $r$ moves with speed $v$ at angle $\gamma$ below local horizontal. Gravity is $g$, lift $L$ points perpendicular to flight toward the sky, and drag is tangential. For mass $m$, find $\dot\gamma$.', 'D', 'mechanics', 4, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'Normal acceleration is $v(\dot\gamma+v\cos\gamma/r)=g\cos\gamma-L/m$. Divide by speed and subtract the local horizontal rotation rate. Both the lift and curvature terms enter with minus signs.', 'D', NULL, NULL, NULL, 0, NULL, NULL, 'RUPHO-X 2025', 'T1.A2');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1354, 'A', '$(g\cos\gamma-L/m)/v+v\cos\gamma/r$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1354, 'B', '$(g\cos\gamma+L/m)/v$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1354, 'C', '$(g\sin\gamma-L/m)/v$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1354, 'D', '$(g\cos\gamma-L/m)/v-v\cos\gamma/r$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1354, 1, 'Project the forces onto the downward trajectory normal.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1354, 2, 'Local horizontal itself turns downward at $v\cos\gamma/r$.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1354, 'RUPHO-X 2025', 'T1.A2');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1355, 'An engine receives heat $Q_1$ and rejects $Q_2$ per cycle before mechanical losses. Its piston travels a distance $D$ each way at constant speed, taking time $\tau$ for the round trip. With drag $-\gamma v$, find useful power for $Q=Q_1-Q_2$.', 'B', 'thermodynamics', 3, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'The gross power is $Q/\tau$. Subtracting $\gamma(2D/\tau)^2$ gives $Q/\tau-4\gamma D^2/\tau^2$.', 'B', NULL, NULL, NULL, 0, NULL, NULL, 'RUPHO-Y 2025', 'T1.A1');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1355, 'A', '$(Q-2\gamma D)/\tau$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1355, 'B', '$Q/\tau-4\gamma D^2/\tau^2$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1355, 'C', '$Q/\tau-\gamma D^2/\tau^2$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1355, 'D', '$Q/\tau+4\gamma D^2/\tau^2$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1355, 1, 'Piston speed magnitude is $2D/\tau$.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1355, 2, 'Drag removes power $\gamma v^2$ on both strokes.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1355, 'RUPHO-Y 2025', 'T1.A1');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1356, 'A piston engine has power $P=Q/\tau-4\gamma D^2/\tau^2$ for positive fixed heat difference $Q$, drag coefficient $\gamma$ and stroke length $D$. Which cycle time maximizes power?', 'C', 'thermodynamics', 3, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', '$P''=(8\gamma D^2-Q\tau)/\tau^3$ changes from positive to negative at $\tau=8\gamma D^2/Q$. The squared length is needed for time units.', 'C', NULL, NULL, NULL, 0, NULL, NULL, 'RUPHO-Y 2025', 'T1.A2');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1356, 'A', '$4\gamma D^2/Q$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1356, 'B', '$8\gamma D/Q$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1356, 'C', '$8\gamma D^2/Q$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1356, 'D', '$2\gamma D^2/Q$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1356, 1, 'Differentiate at fixed $Q$ and $D$.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1356, 2, 'Multiply the derivative by $\tau^3$ to test its sign.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1356, 'RUPHO-Y 2025', 'T1.A2');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1357, 'An engine takes heat $Q_1$ and rejects $Q_2$ each cycle. A mechanical drag loss $B/\tau$ reduces useful work per cycle. At maximum power the cycle duration is $2B/(Q_1-Q_2)$. Find useful efficiency then.', 'B', 'thermodynamics', 3, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'Drag dissipates half the heat difference. The remaining work is $(Q_1-Q_2)/2$, giving efficiency $(Q_1-Q_2)/(2Q_1)$.', 'B', NULL, NULL, NULL, 0, NULL, NULL, 'RUPHO-Y 2025', 'T1.A3');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1357, 'A', '$(Q_1-Q_2)/(2Q_2)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1357, 'B', '$(Q_1-Q_2)/(2Q_1)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1357, 'C', '$Q_2/(2Q_1)$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1357, 'D', '$(Q_1-Q_2)/Q_1$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1357, 1, 'Evaluate drag work at the stated duration.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1357, 2, 'Divide remaining work by heat input.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1357, 'RUPHO-Y 2025', 'T1.A3');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1358, 'Each edge of a tetrahedron is a resistor $R$. With no other components connected, what resistance is measured between vertices A and B?', 'D', 'electromagnetism', 3, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'The direct path $R$ is in parallel with two paths of resistance $2R$. Total conductance is $2/R$, giving $R/2$.', 'D', NULL, NULL, NULL, 0, NULL, NULL, 'All-Ukrainian Grade 11 2025', '1.1');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1358, 'A', '$R/3$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1358, 'B', '$2R/3$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1358, 'C', '$3R/4$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1358, 'D', '$R/2$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1358, 1, 'Swap the other vertices C and D by symmetry.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1358, 2, 'Their connecting edge carries no current.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1358, 'All-Ukrainian Grade 11 2025', '1.1');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1359, 'Current $I$ enters a wire tetrahedron at A and exits at B. All edges are in the same uniform magnetic field $\mathbf{B}$. Ignoring external leads, find the total magnetic force on the network for $\mathbf{d}$ from A to B.', 'C', 'electromagnetism', 4, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'Along any A to B path the displacements telescope to $\mathbf{d}$. Loop currents contribute zero. The path currents sum to $I$, so the force is $I\mathbf{d}\times\mathbf{B}$.', 'C', NULL, NULL, NULL, 0, NULL, NULL, 'All-Ukrainian Grade 11 2025', '1.3');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1359, 'A', '$2I\mathbf{d}\times\mathbf{B}$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1359, 'B', '$I\mathbf{B}\times\mathbf{d}$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1359, 'C', '$I\mathbf{d}\times\mathbf{B}$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1359, 'D', 'Zero for every field direction');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1359, 1, 'The force on a segment depends on its endpoint displacement.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1359, 2, 'Sum the displacement vectors along each current path.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1359, 'All-Ukrainian Grade 11 2025', '1.3');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1360, 'A body starts at speed $v$ and stops over two straight sections. Each section removes equal kinetic energy by a constant opposing force. The first section is half as long as the second. What speed does it have at their junction?', 'B', 'mechanics', 2, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'Since kinetic energy scales as squared speed, $v_j^2=v^2/2$. The first section needs a larger force but the speed ratio is $1/\sqrt{2}$.', 'B', NULL, NULL, NULL, 0, NULL, NULL, 'KPhC Round 1 2022', '1');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1360, 'A', '$v/2$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1360, 'B', '$v/\sqrt{2}$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1360, 'C', '$v/\sqrt{3}$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1360, 'D', '$2v/3$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1360, 1, 'Equal energy losses do not require equal distances.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1360, 2, 'Half the initial kinetic energy remains.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1360, 'KPhC Round 1 2022', '1');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1361, 'In an ideal Atwood machine a 6 kg mass descends while A rises from rest. A''s momentum reaches $2p_0$ at 4 s, when the heavier mass lands. Then A coasts upward with slack string and reaches momentum $p_0$ at 5 s. With $g=10$ m/s$^2$, find A''s mass in kg.', 'D', 'mechanics', 3, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'Initial acceleration is $g/2$. From $(6-m)/(6+m)=1/2$ we get $6=3m$, so A has mass 2 kg.', 'D', NULL, NULL, NULL, 0, NULL, NULL, 'KPhC Round 1 2022', '2');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1361, 'A', '1');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1361, 'B', '4');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1361, 'C', '3');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1361, 'D', '2');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1361, 1, 'Compare the two slopes of momentum versus time.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1361, 2, 'After 4 s only gravity acts, and the earlier slope is half as steep in magnitude.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1361, 'KPhC Round 1 2022', '2');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1362, 'A walkway moves at 3 km/h. A person passes a stationary observer walking with the belt at 5 km/h relative to it, then turns and walks back at the same belt-relative speed. Find the average ground speed over the return trip including both legs, in km/h.', 'C', 'mechanics', 2, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'For leg length $d$, time is $d/8+d/2$. Dividing $2d$ by this time gives 3.2 km/h.', 'C', NULL, NULL, NULL, 0, NULL, NULL, 'KPhC Round 1 2022', '3');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1362, 'A', '4');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1362, 'B', '6');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1362, 'C', '3.2');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1362, 'D', '5');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1362, 1, 'Ground speeds are 8 and 2 km/h.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1362, 2, 'The legs have equal ground lengths, not equal durations.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1362, 'KPhC Round 1 2022', '3');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1363, 'In a lake marathon a swimmer passes 13 km at 3 h 13 min 45 s and 19 km at 4 h 15 min 09 s. Find the average speed between these checkpoints in m/s.', 'D', 'mechanics', 2, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'The section is 6000 m in 3684 s. Division gives 1.63 m/s.', 'D', NULL, NULL, NULL, 0, NULL, NULL, 'Balkan Physics Olympiad 2025', '1.a');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1363, 'A', '1.12');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1363, 'B', '1.09');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1363, 'C', '1.24');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1363, 'D', '1.63');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1363, 1, 'Use differences of both distances and times.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1363, 2, 'The elapsed interval is 1 h 1 min 24 s.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1363, 'Balkan Physics Olympiad 2025', '1.a');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1364, 'A swimmer finishes the 25 km Ohrid marathon in 5 h 46 min 50 s. What was the overall average speed in m/s?', 'A', 'mechanics', 1, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'The total time is $5(3600)+46(60)+50=20810$ s. The average is $25000/20810=1.20$ m/s approximately.', 'A', NULL, NULL, NULL, 0, NULL, NULL, 'Balkan Physics Olympiad 2025', '1.b');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1364, 'A', '1.20');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1364, 'B', '1.63');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1364, 'C', '1.44');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1364, 'D', '1.09');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1364, 1, 'Convert the entire elapsed time into seconds.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1364, 2, 'The total distance is 25000 m.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1364, 'Balkan Physics Olympiad 2025', '1.b');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1365, 'A marathon winner averaged 1.15 m/s for the first 13 km. Of five recorded swimmers the earliest passage at 13 km was after 3 h 13 min 05 s. Can the winner be among these five, treating the given speed as exact?', 'D', 'experimental_physics', 2, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', '$13000/1.15=11304$ s approximately. The earliest listed time is 11585 s, so even that swimmer passed later than the winner.', 'D', NULL, NULL, NULL, 0, NULL, NULL, 'Balkan Physics Olympiad 2025', '1.c');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1365, 'A', 'Yes, the earliest swimmer matches');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1365, 'B', 'No, the winner passed later than all five');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1365, 'C', 'Impossible to tell without final times');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1365, 'D', 'No, the winner passed earlier than all five');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1365, 1, 'Infer the winner''s checkpoint time.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1365, 2, 'Compare with the shortest recorded time.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1365, 'Balkan Physics Olympiad 2025', '1.c');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1366, 'A mower attached by a taut rope circles a post. The rope winds onto the post each turn. If the mower cuts a 75 cm strip, what post radius in cm makes successive passes just meet? Neglect rope thickness.', 'B', 'mechanics', 2, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', '$2\pi r=75$ cm gives $r=75/(2\pi)=11.94$ cm.', 'B', NULL, NULL, NULL, 0, NULL, NULL, 'Physics Brawl Online 2025', '1');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1366, 'A', '7.5');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1366, 'B', '11.94');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1366, 'C', '37.5');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1366, 'D', '23.87');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1366, 1, 'One turn winds one circumference.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1366, 2, 'Match the rope shortening to the strip width.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1366, 'Physics Brawl Online 2025', '1');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1367, 'Two shafts 25 cm apart each carry wheels of radii 3.5 and 6.5 cm. Two uncrossed belts connect equal-sized wheels without slip. Find the ratio of small-belt to large-belt circulation times for common shaft angular speed.', 'B', 'mechanics', 3, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'Time for radius $r$ is $(2d+2\pi r)/(\omega r)$. The ratio is $(1+25/(3.5\pi))/(1+25/(6.5\pi))=1.47$ approximately.', 'B', NULL, NULL, NULL, 0, NULL, NULL, 'Physics Brawl Online 2025', '2');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1367, 'A', '0.68');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1367, 'B', '1.47');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1367, 'C', '1');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1367, 'D', '1.86');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1367, 1, 'Each belt has two straight portions and two semicircles.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1367, 2, 'Belt speed is proportional to wheel radius.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1367, 'Physics Brawl Online 2025', '2');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1368, 'A fixed ideal gas sample reaches 1.8 times its initial absolute temperature while pressure falls to 0.4 of its original value. Find final volume divided by initial volume.', 'C', 'thermodynamics', 1, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'At fixed mole count $V_f/V_i=1.8/0.4=4.5$.', 'C', NULL, NULL, NULL, 0, NULL, NULL, 'Physics Brawl Online 2025', '3');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1368, 'A', '0.72');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1368, 'B', '1.4');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1368, 'C', '4.5');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1368, 'D', '2.25');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1368, 1, 'Use the combined gas law.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1368, 2, 'Volume scales as absolute temperature divided by pressure.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1368, 'Physics Brawl Online 2025', '3');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1369, 'A table-tennis ball bounces at opposite ends of a level table. Its centre must rise at least 15.25 cm above its bounce height at the central net. Neglect spin and drag. Find the limiting minimum flight time between bounces in seconds for $g=9.81$ m/s$^2$.', 'C', 'mechanics', 2, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', '$t=2\sqrt{2H/g}$ with $H=0.1525$ m gives 0.353 s approximately.', 'C', NULL, NULL, NULL, 0, NULL, NULL, 'Physics Brawl Online 2025', '4');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1369, 'A', '0.176');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1369, 'B', '0.499');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1369, 'C', '0.353');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1369, 'D', '0.250');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1369, 1, 'The apex occurs at the net by symmetry.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1369, 2, 'The descent from the minimum apex height is half the flight.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1369, 'Physics Brawl Online 2025', '4');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1370, 'A pendulum of length $L$ starts horizontal and is released from rest. At the bottom its string catches a peg a distance $d$ directly below the pivot. What is the threshold $d/L$ for completing the circle around the peg with the string taut?', 'D', 'mechanics', 3, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'The initial available energy is $mgL$. The limiting top energy is $2mgr+mgr/2$, giving $r=2L/5$ and $d/L=3/5$.', 'D', NULL, NULL, NULL, 0, NULL, NULL, 'Cuba Grade 10 Day 1 2024', '3.threshold');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1370, 'A', '$1/2$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1370, 'B', '$2/5$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1370, 'C', '$4/5$');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1370, 'D', '$3/5$');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1370, 1, 'The shorter circular radius is $r=L-d$.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1370, 2, 'At the top, zero limiting tension requires $v^2=gr$.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1370, 'Cuba Grade 10 Day 1 2024', '3.threshold');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1371, 'A 1.20 m pendulum starts horizontal at rest. As the bob passes the bottom the string catches a peg 0.75 m directly below the pivot. Find the speed at the top of the resulting circle in m/s for $g=9.8$ m/s$^2$.', 'D', 'mechanics', 3, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'The bob is $1.20-2(0.45)=0.30$ m below release height. Conservation of energy gives $\sqrt{2(9.8)(0.30)}=2.42$ m/s.', 'D', NULL, NULL, NULL, 0, NULL, NULL, 'Cuba Grade 10 Day 1 2024', '3.top');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1371, 'A', '3.83');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1371, 'B', '2.10');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1371, 'C', '4.85');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1371, 'D', '2.42');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1371, 1, 'The new radius is 0.45 m.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1371, 2, 'The new top is two radii above the bottom.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1371, 'Cuba Grade 10 Day 1 2024', '3.top');
+
+INSERT OR REPLACE INTO problems (id, latex_text, answer_latex, subject, difficulty, use_count, solve_count, created_by, created_at, problem_type, official_solution, correct_option, numeric_answer, numeric_tolerance, numeric_unit, optical_image_enabled, image_url, solution_image_url, source, source_problem) VALUES (1372, 'A pendulum bob on a 1.20 m string starts horizontal at rest. The string catches a peg 0.75 m below the pivot at the lowest point. What is the bob''s speed in m/s when it first rises to peg height? Use $g=9.8$ m/s$^2$.', 'B', 'mechanics', 2, 0, 0, 'bulk_import', '2026-12-21 15:04:45', 'mcq', 'The net fall is 0.75 m. The speed is $\sqrt{2g(0.75)}=3.83$ m/s.', 'B', NULL, NULL, NULL, 0, NULL, NULL, 'Cuba Grade 10 Day 1 2024', '3.peg');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1372, 'A', '2.42');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1372, 'B', '3.83');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1372, 'C', '4.85');
+INSERT OR REPLACE INTO problem_options (problem_id, option_key, option_text) VALUES (1372, 'D', '2.97');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1372, 1, 'The peg changes the centre of rotation without doing work.');
+INSERT OR REPLACE INTO problem_hints (problem_id, hint_number, hint_text) VALUES (1372, 2, 'Compare the final elevation directly with the release elevation.');
+INSERT OR IGNORE INTO problem_sources (problem_id, source, source_problem) VALUES (1372, 'Cuba Grade 10 Day 1 2024', '3.peg');
 
 COMMIT;
